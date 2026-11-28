@@ -1,102 +1,102 @@
 {
- "generated_at": "2026-11-28T10:10:32.151555+00:00",
+ "generated_at": "2026-11-28T18:49:27.851323+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 16,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 9,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 504: Gateway Time-out",
@@ -106,7 +106,7 @@
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-11-28T10:10:32.151555+00:00",
+   "fetched_at": "2026-11-28T18:49:27.851323+00:00",
    "ok": true,
    "count": 48,
    "error": null,
-   "last_ok": "2026-11-28T10:10:32.151555+00:00"
+   "last_ok": "2026-11-28T18:49:27.851323+00:00"
   }
  ],
  "items": [
@@ -1951,6 +1951,74 @@
    ]
   },
   {
+   "id": "govuk:/guidance/river-thames-current-river-conditions",
+   "kind": "alert",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-28",
+   "extent": "UK",
+   "title": "River Thames: current river conditions",
+   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/river-thames-restrictions-and-closures",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-28",
+   "extent": "UK",
+   "title": "River Thames: restrictions and closures",
+   "sum": "Navigation on the River Thames may be restricted or closed in certain areas. Find out where and when these restrictions and closures are.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/river-thames-restrictions-and-closures",
+   "first_seen": "2026-10-05",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/temporary-disruption-to-some-dwp-online-services",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-28",
+   "extent": "UK",
+   "title": "Temporary disruption to some DWP online services",
+   "sum": "DWP online services are unavailable.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Work and Pensions",
+   "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+   "first_seen": "2026-11-27",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-28",
+   "extent": "UK",
+   "title": "Curriculum overhaul to put reading at its heart",
+   "sum": "Dedicated time for reading for pleasure embedded across primary and secondary to capture a love of reading, with new statutory reading check in year 8\r\n",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Education",
+   "link": "https://www.gov.uk/government/news/curriculum-overhaul-to-put-reading-at-its-heart",
+   "first_seen": "2026-11-28",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/news/pharmacy-shake-up-to-save-patients-repeat-trips-for-medicines",
    "kind": "update",
    "level": "uk",
@@ -1998,6 +2066,23 @@
    ],
    "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
    "link": "https://www.gov.uk/government/publications/water-environment-improvement-fund-projects-for-2026-to-2027",
+   "first_seen": "2026-11-28",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-28",
+   "extent": "UK",
+   "title": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
+   "sum": "Joint statement from the Foreign Secretary Ed Miliband and Attorney General Ellie Reeves on ITLOS's decision on provisional measures relating to the Falkland Islands.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office, Attorney General's Office",
+   "link": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
    "first_seen": "2026-11-28",
    "pdf_checked": true
   },
@@ -2366,23 +2451,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/guidance/river-thames-current-river-conditions",
-   "kind": "alert",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "River Thames: current river conditions",
-   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/consultations/extending-rtfo-eligibility-to-new-development-fuels-and-seeking-evidence-on-low-carbon-fuels-policy",
    "kind": "consult",
    "level": "uk",
@@ -2403,23 +2471,6 @@
    "pdf_checked": true,
    "closes": "2027-02-07",
    "opens": "2026-11-27"
-  },
-  {
-   "id": "govuk:/guidance/river-thames-restrictions-and-closures",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "River Thames: restrictions and closures",
-   "sum": "Navigation on the River Thames may be restricted or closed in certain areas. Find out where and when these restrictions and closures are.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/guidance/river-thames-restrictions-and-closures",
-   "first_seen": "2026-10-05",
-   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/determinations-of-the-uk-ets-carbon-price",
@@ -3727,23 +3778,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/news/temporary-disruption-to-some-dwp-online-services",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "Temporary disruption to some DWP online services",
-   "sum": "Some DWP online services may be temporarily unavailable.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Work and Pensions",
-   "link": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
-   "first_seen": "2026-11-27",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/news/artworks-from-government-buildings-to-transform-classrooms-and-hospital-spaces",
    "kind": "update",
    "level": "uk",
@@ -4101,23 +4135,6 @@
    "pdf": "https://assets.publishing.service.gov.uk/media/6b06c0c5c29db7468056bfbb/Minister_McDonald_Response_to_ASC_AMEC_Recommendations.pdf",
    "pdf_label": "Response to the Animal in Science Committee’s Report on establishing the Alternative Methods Expert Committee (PDF)",
    "pdf_size": 196787,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "Thousands sleeping rough offered a route off the streets",
-   "sum": "New data reveals more than 3,000 people sleeping rough have been offered a route off the streets, just one month after government funding reached local areas.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
-   "link": "https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
-   "first_seen": "2026-11-27",
    "pdf_checked": true
   },
   {
@@ -4677,6 +4694,23 @@
    "opens": "2026-08-06"
   },
   {
+   "id": "govuk:/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-27",
+   "extent": "UK",
+   "title": "Thousands sleeping rough offered a route off the streets",
+   "sum": "New data reveals more than 3,000 people sleeping rough have been offered a route off the streets, just one month after government funding reached local areas.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
+   "link": "https://www.gov.uk/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
+   "first_seen": "2026-11-27",
+   "pdf_checked": true
+  },
+  {
    "id": "pwo:55902:2026-11-27",
    "kind": "update",
    "level": "uk",
@@ -4865,6 +4899,14 @@
    ],
    "first_seen": "2026-11-13",
    "also": [
+    {
+     "id": "pwo:57195:2026-12-02",
+     "kind": "update",
+     "title": "Parliament: Northern Ireland Troubles Bill – second reading",
+     "src": "UK Parliament What's On",
+     "link": "https://whatson.parliament.uk/",
+     "date": "2026-12-02"
+    },
     {
      "id": "pwo:57195:2026-12-02",
      "kind": "update",
@@ -6649,25 +6691,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/employment-tribunal-decisions/d-jones-v-community-transport-swadlincote-6020474-slash-2026",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "D Jones v Community Transport Swadlincote: 6020474/2026",
-   "sum": "Employment Tribunal decision.",
-   "tags": [
-    "28.1"
-   ],
-   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
-   "link": "https://www.gov.uk/employment-tribunal-decisions/d-jones-v-community-transport-swadlincote-6020474-slash-2026",
-   "first_seen": "2026-11-27",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6b08076f1467fac8f01bd747/Donna_Jones_V_Community_Transport_Swadlincote_ULD.pdf",
-   "pdf_label": "D Jones v Community Transport Swadlincote: 6020474/2026 - Partial Strike Out (PDF)",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/cptpp-eu-supply-chain-early-warning-network-terms-of-reference",
    "kind": "record",
    "level": "uk",
@@ -6699,6 +6722,25 @@
    "src": "GOV.UK · Foreign, Commonwealth & Development Office",
    "link": "https://www.gov.uk/government/publications/uk-and-overseas-territories-joint-ministerial-council-2026-communique",
    "first_seen": "2026-11-27",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/d-jones-v-community-transport-swadlincote-6020474-slash-2026",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-27",
+   "extent": "UK",
+   "title": "D Jones v Community Transport Swadlincote: 6020474/2026",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/d-jones-v-community-transport-swadlincote-6020474-slash-2026",
+   "first_seen": "2026-11-27",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b08076f1467fac8f01bd747/Donna_Jones_V_Community_Transport_Swadlincote_ULD.pdf",
+   "pdf_label": "D Jones v Community Transport Swadlincote: 6020474/2026 - Partial Strike Out (PDF)",
    "pdf_checked": true
   },
   {
@@ -22867,6 +22909,14 @@
    "pdf_more": 39,
    "pdf_checked": true,
    "also": [
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-west-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the west of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-west-of-england",
+     "date": "2026-11-27"
+    },
     {
      "id": "govuk:/guidance/applications-and-decisions-for-the-west-of-england",
      "kind": "guidance",
