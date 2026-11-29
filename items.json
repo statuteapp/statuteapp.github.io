@@ -1,102 +1,102 @@
 {
- "generated_at": "2026-11-29T08:36:29.259655+00:00",
+ "generated_at": "2026-11-29T17:39:26.292933+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 16,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 9,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": false,
    "count": 0,
    "error": "ParseError: no element found: line 1, column 0",
@@ -106,7 +106,7 @@
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-11-29T08:36:29.259655+00:00",
+   "fetched_at": "2026-11-29T17:39:26.292933+00:00",
    "ok": true,
    "count": 48,
    "error": null,
-   "last_ok": "2026-11-29T08:36:29.259655+00:00"
+   "last_ok": "2026-11-29T17:39:26.292933+00:00"
   }
  ],
  "items": [
@@ -1955,7 +1955,7 @@
    "kind": "alert",
    "level": "uk",
    "status": "now",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "extent": "UK",
    "title": "River Thames: current river conditions",
    "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
@@ -1965,6 +1965,40 @@
    "src": "GOV.UK · Environment Agency",
    "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
    "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-29",
+   "extent": "UK",
+   "title": "Bird flu (avian influenza): latest situation in England",
+   "sum": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
+   "tags": [
+    "46.4"
+   ],
+   "src": "GOV.UK · Department for Environment, Food & Rural Affairs, Animal and Plant Health Agency",
+   "link": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-29",
+   "extent": "UK",
+   "title": "Major National Curriculum overhaul to “equip young people for their fast-changing future, not some bygone past” with the knowledge, skills, know-how and application they need to succeed in the modern world",
+   "sum": "Modernised curriculum to help young people navigate a fast-changing, technological world, with digital, media and financial literacy embedded throughout and new, compulsory citizenship from primary school.",
+   "tags": [
+    "37.1"
+   ],
+   "src": "GOV.UK · Department for Education",
+   "link": "https://www.gov.uk/government/news/major-national-curriculum-overhaul-to-equip-young-people-for-their-fast-changing-future-not-some-bygone-past-with-the-knowledge-skills-know-how-and-ap",
+   "first_seen": "2026-11-29",
    "pdf_checked": true
   },
   {
@@ -4517,23 +4551,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/publications/skanska-construction-uk-limited-npswr047847-and-npswr047857-applications-made-to-abstract-water-and-impound-water",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "Skanska Construction UK Limited (NPS/WR/047847 and NPS/WR/047857): applications made to abstract water and impound water",
-   "sum": "The Environment Agency has received applications from Skanska Construction UK Limited for licences to abstract and impound water.",
-   "tags": [
-    "47.2"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/government/publications/skanska-construction-uk-limited-npswr047847-and-npswr047857-applications-made-to-abstract-water-and-impound-water",
-   "first_seen": "2026-11-27",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/economic-evidence-to-the-pay-review-bodies-2027-28-pay-round",
    "kind": "update",
    "level": "uk",
@@ -4692,6 +4709,23 @@
    "pdf_checked": true,
    "closes": "2026-09-02",
    "opens": "2026-08-06"
+  },
+  {
+   "id": "govuk:/government/publications/skanska-construction-uk-limited-npswr047847-and-npswr047857-applications-made-to-abstract-water-and-impound-water",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-27",
+   "extent": "UK",
+   "title": "Skanska Construction UK Limited (NPS/WR/047847 and NPS/WR/047857): applications made to abstract water and impound water",
+   "sum": "The Environment Agency has received applications from Skanska Construction UK Limited for licences to abstract and impound water.",
+   "tags": [
+    "47.2"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/government/publications/skanska-construction-uk-limited-npswr047847-and-npswr047857-applications-made-to-abstract-water-and-impound-water",
+   "first_seen": "2026-11-27",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/news/thousands-sleeping-rough-offered-a-route-off-the-streets",
@@ -6680,25 +6714,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/employment-tribunal-decisions/miss-koziol-v-experian-ltd-6016238-slash-2026",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-27",
-   "extent": "UK",
-   "title": "Miss Koziol v Experian Ltd: 6016238/2026",
-   "sum": "Employment Tribunal decision.",
-   "tags": [
-    "28.1"
-   ],
-   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
-   "link": "https://www.gov.uk/employment-tribunal-decisions/miss-koziol-v-experian-ltd-6016238-slash-2026",
-   "first_seen": "2026-11-27",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6b0808bcc29db7468056c0b3/6016238_2026__-_Amea_Koziol_-v-_Experian_Limited_-_Strike_out.pdf",
-   "pdf_label": "Miss Koziol v Experian Ltd: 6016238/2026 - Preliminary (PDF)",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/cptpp-eu-supply-chain-early-warning-network-terms-of-reference",
    "kind": "record",
    "level": "uk",
@@ -6730,6 +6745,25 @@
    "src": "GOV.UK · Foreign, Commonwealth & Development Office",
    "link": "https://www.gov.uk/government/publications/uk-and-overseas-territories-joint-ministerial-council-2026-communique",
    "first_seen": "2026-11-27",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/miss-koziol-v-experian-ltd-6016238-slash-2026",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-11-27",
+   "extent": "UK",
+   "title": "Miss Koziol v Experian Ltd: 6016238/2026",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/miss-koziol-v-experian-ltd-6016238-slash-2026",
+   "first_seen": "2026-11-27",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b0808bcc29db7468056c0b3/6016238_2026__-_Amea_Koziol_-v-_Experian_Limited_-_Strike_out.pdf",
+   "pdf_label": "Miss Koziol v Experian Ltd: 6016238/2026 - Preliminary (PDF)",
    "pdf_checked": true
   },
   {
@@ -7385,23 +7419,6 @@
      "date": "2026-11-26"
     }
    ]
-  },
-  {
-   "id": "govuk:/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-11-26",
-   "extent": "UK",
-   "title": "Bird flu (avian influenza): latest situation in England",
-   "sum": "Find out about the latest bird flu situation in England and guidance for bird keepers and the public.",
-   "tags": [
-    "46.4"
-   ],
-   "src": "GOV.UK · Department for Environment, Food & Rural Affairs, Animal and Plant Health Agency",
-   "link": "https://www.gov.uk/guidance/bird-flu-avian-influenza-latest-situation-in-england",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/winter-sports-stay-safe-on-the-slopes",
