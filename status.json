@@ -3,128 +3,127 @@
   "legislation.gov.uk": {
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 19,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0,
    "last_fail": "2026-10-30T08:29:47.469614+00:00"
   },
   "Bills API": {
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 40,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0,
    "last_fail": "2026-10-23T09:55:34.366072+00:00"
   },
   "GOV.UK": {
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 300,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0
   },
   "Bank holidays": {
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 26,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0
   },
   "Food Standards Agency": {
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 0,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0,
    "last_fail": "2026-10-04T05:46:05.359160+00:00"
   },
   "police.uk": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 1,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0
   },
   "FSA food alerts": {
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 49,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0
   },
   "Environment Agency floods": {
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
-   "ok": false,
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
+   "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
-   "items": 0,
-   "last_ok": "2026-12-17T19:39:34.175486+00:00",
-   "fails": 1,
-   "last_fail": "2026-12-17T23:30:35.080015+00:00",
-   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable"
+   "items": 1,
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
+   "fails": 0,
+   "last_fail": "2026-12-17T23:30:35.080015+00:00"
   },
   "Police neighbourhood": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 13,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0
   },
   "The Gazette": {
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 0,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0,
    "last_fail": "2026-12-04T07:45:39.074594+00:00"
   },
   "Council meetings (Modern.Gov)": {
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": false,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
    "items": 0,
-   "last_fail": "2026-12-17T23:30:35.080015+00:00",
+   "last_fail": "2026-12-18T05:01:58.964573+00:00",
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "fails": 305
+   "fails": 306
   },
   "Parliament What's On": {
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-17T23:30:35.080015+00:00",
+   "last_run": "2026-12-18T05:01:58.964573+00:00",
    "ok": true,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
    "items": 0,
-   "last_ok": "2026-12-17T23:30:35.080015+00:00",
+   "last_ok": "2026-12-18T05:01:58.964573+00:00",
    "fails": 0,
    "last_fail": "2026-11-04T14:18:42.627727+00:00"
   }
@@ -2310,14 +2309,21 @@
     "Environment Agency floods",
     "Council meetings (Modern.Gov)"
    ]
+  },
+  {
+   "at": "2026-12-18T05:01:58.964573+00:00",
+   "items": 4875,
+   "failed": [
+    "Council meetings (Modern.Gov)"
+   ]
   }
  ],
- "generated_at": "2026-12-17T23:30:35.080015+00:00",
- "items": 5031,
+ "generated_at": "2026-12-18T05:01:58.964573+00:00",
+ "items": 4875,
  "by_level": {
-  "nation": 38,
-  "local": 66,
-  "uk": 4927
+  "nation": 36,
+  "local": 64,
+  "uk": 4775
  },
  "by_day": {
   "2029-12-26": {
@@ -2422,6 +2428,9 @@
   "2026-12-21": {
    "local": 1
   },
+  "2026-12-18": {
+   "uk": 4
+  },
   "2026-12-17": {
    "nation": 3,
    "uk": 367,
@@ -2472,10 +2481,6 @@
   "2026-12-04": {
    "nation": 1,
    "uk": 205,
-   "local": 1
-  },
-  "2026-12-03": {
-   "uk": 214,
    "local": 1
   }
  },
