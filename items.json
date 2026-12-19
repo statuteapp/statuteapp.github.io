@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-19T01:09:57.495001+00:00",
+ "generated_at": "2026-12-19T07:43:45.897217+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 13,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
-   "ok": true,
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
+   "ok": false,
    "count": 0,
-   "error": null,
+   "error": "HTTPError: HTTP Error 403: Forbidden",
    "last_ok": "2026-12-19T01:09:57.495001+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-19T01:09:57.495001+00:00",
+   "fetched_at": "2026-12-19T07:43:45.897217+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-19T01:09:57.495001+00:00"
+   "last_ok": "2026-12-19T07:43:45.897217+00:00"
   }
  ],
  "items": [
@@ -23068,6 +23068,14 @@
    "pdf": "https://assets.publishing.service.gov.uk/media/6b1fc9e3b6e89f8fa432d140/Uniphyllin_200mg_Class_2_Recall.pdf",
    "pdf_label": "Class 2 Medicines Recall: Ennogen IP Ltd., UNIPHYLLIN 200mg prolonged release tablets, EL(26)A/54 (PDF)",
    "also": [
+    {
+     "id": "govuk:/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+     "kind": "alert",
+     "title": "National Patient Safety Alert: Class 1 Medicines Recall Notification: Recall of two batches of UNIPHYLLIN 200mg prolonged release tablets, manufactured by Ennogen IP Ltd due to faster than expected drug release, NatPSA/2026/008/MHRA",
+     "src": "GOV.UK · Medicines and Healthcare products Regulatory Agency",
+     "link": "https://www.gov.uk/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
+     "date": "2026-12-18"
+    },
     {
      "id": "govuk:/drug-device-alerts/national-patient-safety-alert-class-1-medicines-recall-recall-of-two-batches-of-uniphyllin-200mg-prolonged-release-tablets-manufactured-by-ennogen-ip-ltd-due-to-faster-than-expected-drug-release-natpsa-slash-2026-slash-008-slash-m",
      "kind": "alert",
