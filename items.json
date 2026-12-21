@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-21T01:05:35.346984+00:00",
+ "generated_at": "2026-12-21T07:09:26.450152+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-20T21:26:05.095887+00:00"
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
+   "ok": true,
+   "count": 3,
+   "error": null,
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 13,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-21T01:05:35.346984+00:00",
+   "fetched_at": "2026-12-21T07:09:26.450152+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-21T01:05:35.346984+00:00"
+   "last_ok": "2026-12-21T07:09:26.450152+00:00"
   }
  ],
  "items": [
@@ -877,6 +877,58 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "leg:uksi/2026/1366/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-21",
+   "extent": "UK",
+   "title": "The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026",
+   "sum": "This Order amends the Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026 (“the Order”).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1366/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1366/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "govuk:/government/publications/discharge-of-charges-pg31",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-21",
+   "extent": "UK",
+   "title": "Discharge of charges (PG31)",
+   "sum": "Guidance about discharges of registered and noted charges, aimed at conveyancers (practice guide 31).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Land Registry",
+   "link": "https://www.gov.uk/government/publications/discharge-of-charges-pg31",
+   "first_seen": "2026-12-21",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/execution-of-deeds",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-21",
+   "extent": "UK",
+   "title": "Execution of deeds (PG8)",
+   "sum": "Advice on the execution of deeds that are to be submitted to HM Land Registry (practice guide 8).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Land Registry",
+   "link": "https://www.gov.uk/government/publications/execution-of-deeds",
+   "first_seen": "2026-12-21",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/guidance/protective-security-for-faith-communities-scheme",
    "kind": "guidance",
    "level": "uk",
@@ -890,6 +942,23 @@
    ],
    "src": "GOV.UK · Home Office",
    "link": "https://www.gov.uk/guidance/protective-security-for-faith-communities-scheme",
+   "first_seen": "2026-12-21",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-21",
+   "extent": "UK",
+   "title": "PM: A route off the streets for everyone who needs it this Christmas",
+   "sum": "People sleeping rough across England will have the offer of a warm, safe place this Christmas, delivering on the Prime Minister’s pledge to offer everyone a route off the streets by Christmas Day.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Prime Minister's Office, No 10",
+   "link": "https://www.gov.uk/government/news/pm-a-route-off-the-streets-for-everyone-who-needs-it-this-christmas",
    "first_seen": "2026-12-21",
    "pdf_checked": true
   },
@@ -924,6 +993,23 @@
    "lng": -0.589009,
    "approx": true,
    "first_seen": "2026-12-01"
+  },
+  {
+   "id": "govuk:/guidance/driving-test-appointments-release-dates-and-finding-earlier-tests",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-21",
+   "extent": "UK",
+   "title": "Driving test appointments: release dates and finding earlier tests",
+   "sum": "Find out when driving test appointments are released, when to search for earlier tests, and how long people wait to take the test.",
+   "tags": [
+    "51.3"
+   ],
+   "src": "GOV.UK · Driver and Vehicle Standards Agency",
+   "link": "https://www.gov.uk/guidance/driving-test-appointments-release-dates-and-finding-earlier-tests",
+   "first_seen": "2026-10-05",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/river-thames-current-river-conditions",
@@ -6339,26 +6425,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/employment-tribunal-decisions/f-bucci-v-defensor-maintenance-ltd-6043166-slash-2026",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "F Bucci v Defensor Maintenance Ltd: 6043166/2026",
-   "sum": "Employment Tribunal decision. ",
-   "tags": [
-    "42.1",
-    "28.1"
-   ],
-   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
-   "link": "https://www.gov.uk/employment-tribunal-decisions/f-bucci-v-defensor-maintenance-ltd-6043166-slash-2026",
-   "first_seen": "2026-12-18",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6b23ca871be320b21c291023/6043166.2026_Franco_Bucci_-v-_Defensor_Maintenance_Limited_Judgment.pdf",
-   "pdf_label": "F Bucci v Defensor Maintenance Ltd: 6043166/2026 - Interim Relief (PDF)",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/guidance/product-liability-in-northern-ireland",
    "kind": "record",
    "level": "uk",
@@ -6390,6 +6456,26 @@
    "src": "GOV.UK · Foreign, Commonwealth & Development Office, Cabinet Office",
    "link": "https://www.gov.uk/guidance/eu-entryexit-system",
    "first_seen": "2026-12-18",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/f-bucci-v-defensor-maintenance-ltd-6043166-slash-2026",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-18",
+   "extent": "UK",
+   "title": "F Bucci v Defensor Maintenance Ltd: 6043166/2026",
+   "sum": "Employment Tribunal decision. ",
+   "tags": [
+    "42.1",
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/f-bucci-v-defensor-maintenance-ltd-6043166-slash-2026",
+   "first_seen": "2026-12-18",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b23ca871be320b21c291023/6043166.2026_Franco_Bucci_-v-_Defensor_Maintenance_Limited_Judgment.pdf",
+   "pdf_label": "F Bucci v Defensor Maintenance Ltd: 6043166/2026 - Interim Relief (PDF)",
    "pdf_checked": true
   },
   {
@@ -22746,23 +22832,6 @@
    "first_seen": "2026-12-15",
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2116dde341e6c3bf72ff21/Ashok_Ghosh_v__1__Judicial_Appointments_Commission__2__Martin_Chamberlain__2026__EAT_193.pdf",
    "pdf_label": "Ashok Ghosh v (1) Judicial Appointments Commission (2) Martin Chamberlain: [2026] EAT 193 (PDF)",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/driving-test-appointments-release-dates-and-finding-earlier-tests",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-15",
-   "extent": "UK",
-   "title": "Driving test appointments: release dates and finding earlier tests",
-   "sum": "Find out when driving test appointments are released, when to search for earlier tests, and how long people wait to take the test.",
-   "tags": [
-    "51.3"
-   ],
-   "src": "GOV.UK · Driver and Vehicle Standards Agency",
-   "link": "https://www.gov.uk/guidance/driving-test-appointments-release-dates-and-finding-earlier-tests",
-   "first_seen": "2026-10-05",
    "pdf_checked": true
   },
   {
