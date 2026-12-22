@@ -3,127 +3,128 @@
   "legislation.gov.uk": {
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 18,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0,
    "last_fail": "2026-10-30T08:29:47.469614+00:00"
   },
   "Bills API": {
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 40,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0,
    "last_fail": "2026-10-23T09:55:34.366072+00:00"
   },
   "GOV.UK": {
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 300,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0
   },
   "Bank holidays": {
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 26,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0
   },
   "Food Standards Agency": {
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
-   "items": 0,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "items": 30,
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0,
    "last_fail": "2026-10-04T05:46:05.359160+00:00"
   },
   "police.uk": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 1,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0
   },
   "FSA food alerts": {
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 50,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0
   },
   "Environment Agency floods": {
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
-   "ok": true,
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
+   "ok": false,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
-   "items": 3,
+   "items": 0,
    "last_ok": "2026-12-22T00:22:44.821453+00:00",
-   "fails": 0,
-   "last_fail": "2026-12-21T01:05:35.346984+00:00"
+   "fails": 1,
+   "last_fail": "2026-12-22T07:28:30.788380+00:00",
+   "error": "TimeoutError: The read operation timed out"
   },
   "Police neighbourhood": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 12,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0
   },
   "The Gazette": {
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 0,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0,
    "last_fail": "2026-12-19T07:43:45.897217+00:00"
   },
   "Council meetings (Modern.Gov)": {
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": false,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
    "items": 0,
-   "last_fail": "2026-12-22T00:22:44.821453+00:00",
+   "last_fail": "2026-12-22T07:28:30.788380+00:00",
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "fails": 323
+   "fails": 324
   },
   "Parliament What's On": {
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-22T00:22:44.821453+00:00",
+   "last_run": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
    "items": 2,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00",
+   "last_ok": "2026-12-22T07:28:30.788380+00:00",
    "fails": 0,
    "last_fail": "2026-12-18T17:38:31.369525+00:00"
   }
@@ -2438,14 +2439,22 @@
    "failed": [
     "Council meetings (Modern.Gov)"
    ]
+  },
+  {
+   "at": "2026-12-22T07:28:30.788380+00:00",
+   "items": 4728,
+   "failed": [
+    "Environment Agency floods",
+    "Council meetings (Modern.Gov)"
+   ]
   }
  ],
- "generated_at": "2026-12-22T00:22:44.821453+00:00",
- "items": 4696,
+ "generated_at": "2026-12-22T07:28:30.788380+00:00",
+ "items": 4728,
  "by_level": {
   "nation": 35,
-  "local": 65,
-  "uk": 4596
+  "local": 95,
+  "uk": 4598
  },
  "by_day": {
   "2029-12-26": {
@@ -2550,8 +2559,12 @@
   "2026-12-24": {
    "local": 1
   },
+  "2026-12-22": {
+   "uk": 3,
+   "local": 30
+  },
   "2026-12-21": {
-   "uk": 241,
+   "uk": 240,
    "local": 4
   },
   "2026-12-20": {
@@ -2853,7 +2866,7 @@
     "postcode": "SL1 6AA",
     "lat": 51.5199599,
     "lng": -0.6475998,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 10,
      "structural": 5,
@@ -3235,23 +3248,6 @@
     },
     "right_to_reply": ""
    },
-   "1999552": {
-    "name": "ALTFOOD",
-    "type": "Mobile caterer",
-    "rating": "AwaitingInspection",
-    "date": "",
-    "addr": "",
-    "postcode": "",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
-    },
-    "right_to_reply": ""
-   },
    "1634615": {
     "name": "Always Growing Pre-School",
     "type": "Hospitals/Childcare/Caring Premises",
@@ -3363,7 +3359,7 @@
     "postcode": "SL1 1HL",
     "lat": 51.5091233,
     "lng": -0.5947916,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 10,
      "structural": 10,
@@ -3397,7 +3393,7 @@
     "postcode": "SL3 7UB",
     "lat": 51.5023564,
     "lng": -0.5558959,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": null,
      "structural": null,
@@ -3461,7 +3457,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2025-08-07",
-    "addr": "110 STOKE ROAD SLOUGH SL2 5AP",
+    "addr": "110 Stoke Road Slough SL2 5AP",
     "postcode": "SL2 5AP",
     "lat": 51.5157245,
     "lng": -0.5911148,
@@ -3626,6 +3622,23 @@
     },
     "right_to_reply": ""
    },
+   "2027518": {
+    "name": "Antz Kidz Activity Centre",
+    "type": "Hospitals/Childcare/Caring Premises",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "St Johns Church Stoke Poges Lane Slough SL1 3LW",
+    "postcode": "SL1 3LW",
+    "lat": null,
+    "lng": null,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
+    },
+    "right_to_reply": ""
+   },
    "1970464": {
     "name": "ANTZ KIDZ Activity Centre Limited",
     "type": "Hospitals/Childcare/Caring Premises",
@@ -3646,17 +3659,34 @@
    "1787280": {
     "name": "Antz Kidz Activity Centre Ltd",
     "type": "Hospitals/Childcare/Caring Premises",
-    "rating": "5",
-    "date": "2025-02-18",
+    "rating": "AwaitingInspection",
+    "date": "",
     "addr": "72 BUCKINGHAM AVENUE SLOUGH SL1 4PN",
     "postcode": "SL1 4PN",
     "lat": 51.5213394,
     "lng": -0.621672,
     "pending": false,
     "scores": {
-     "hygiene": 0,
-     "structural": 0,
-     "management": 0
+     "hygiene": null,
+     "structural": null,
+     "management": null
+    },
+    "right_to_reply": ""
+   },
+   "2027516": {
+    "name": "Anu's home food business",
+    "type": "Other catering premises",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "",
+    "postcode": "",
+    "lat": null,
+    "lng": null,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -3669,7 +3699,7 @@
     "postcode": "SL1 3LF",
     "lat": 51.5199553,
     "lng": -0.6004972,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 5,
      "structural": 5,
@@ -4071,23 +4101,6 @@
    "1999551": {
     "name": "BADIViTA",
     "type": "Distributors/Transporters",
-    "rating": "AwaitingInspection",
-    "date": "",
-    "addr": "",
-    "postcode": "",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
-    },
-    "right_to_reply": ""
-   },
-   "1963387": {
-    "name": "Bake & Cook Co",
-    "type": "Other catering premises",
     "rating": "AwaitingInspection",
     "date": "",
     "addr": "",
@@ -4685,8 +4698,8 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2025-06-11",
-    "addr": "AKZONOBEL DECORATIVE PAINTS WEXHAM ROAD SLOUGH SL2 5DB",
-    "postcode": "SL2 5DB",
+    "addr": "Akzonobel Decorative Paints Wexham Road Slough SL2 5DS",
+    "postcode": "SL2 5DS",
     "lat": null,
     "lng": null,
     "pending": false,
@@ -5037,23 +5050,6 @@
     },
     "right_to_reply": ""
    },
-   "1963389": {
-    "name": "Bryan's World Flavours",
-    "type": "Other catering premises",
-    "rating": "AwaitingInspection",
-    "date": "",
-    "addr": "",
-    "postcode": "",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
-    },
-    "right_to_reply": ""
-   },
    "1617336": {
     "name": "Bubbo Bubble Tea also t/a Indian Sizzling Spice",
     "type": "Other catering premises",
@@ -5182,7 +5178,7 @@
     "postcode": "SL1 2BW",
     "lat": 51.5054265,
     "lng": -0.5887239,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": null,
      "structural": null,
@@ -5841,7 +5837,7 @@
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "5",
     "date": "2026-07-17",
-    "addr": "SURE START CHILDRENS CENTRE MONTEM PRIMARY SCHOOL CHALVEY GROVE SLOUGH SL1 2TE",
+    "addr": "Sure Start Childrens Centre Montem Primary School Chalvey Grove Slough SL1 2TE",
     "postcode": "SL1 2TE",
     "lat": 51.507086,
     "lng": -0.6193213,
@@ -5947,7 +5943,7 @@
     "postcode": "",
     "lat": null,
     "lng": null,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": null,
      "structural": null,
@@ -6009,17 +6005,17 @@
    "1979739": {
     "name": "Checkout Local",
     "type": "Retailers - other",
-    "rating": "AwaitingInspection",
-    "date": "",
+    "rating": "5",
+    "date": "2026-12-09",
     "addr": "27-31 ELMSHOTT LANE SLOUGH SL1 5QS",
     "postcode": "SL1 5QS",
     "lat": 51.5180227,
     "lng": -0.6449336,
     "pending": false,
     "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
+     "hygiene": 5,
+     "structural": 5,
+     "management": 5
     },
     "right_to_reply": ""
    },
@@ -6315,17 +6311,17 @@
    "1713136": {
     "name": "Chor Bazaarr also t/a Schezwan Street",
     "type": "Restaurant/Cafe/Canteen",
-    "rating": "2",
-    "date": "2025-10-17",
+    "rating": "5",
+    "date": "2026-12-09",
     "addr": "Unit 7-9 Station Road Cippenham Slough SL1 6JJ",
     "postcode": "SL1 6JJ",
     "lat": 51.520781,
     "lng": -0.6454999,
     "pending": false,
     "scores": {
-     "hygiene": 10,
-     "structural": 15,
-     "management": 10
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -6436,10 +6432,10 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2025-01-23",
-    "addr": "159 CIPPENHAM LANE SLOUGH SL1 5AH",
+    "addr": "159 Cippenham Lane Slough SL1 5AH",
     "postcode": "SL1 5AH",
-    "lat": 51.5134159,
-    "lng": -0.6276902,
+    "lat": 51.5133,
+    "lng": -0.6274,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -6470,7 +6466,7 @@
     "type": "Distributors/Transporters",
     "rating": "Exempt",
     "date": "",
-    "addr": "89 WHITBY ROAD SLOUGH SL1 3DR",
+    "addr": "89 Whitby Road Slough SL1 3DR",
     "postcode": "SL1 3DR",
     "lat": 51.5168114,
     "lng": -0.6121237,
@@ -6729,7 +6725,7 @@
     "postcode": "SL1 5AL",
     "lat": 51.5142974,
     "lng": -0.6214061,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 5,
      "structural": 10,
@@ -7014,7 +7010,7 @@
     "type": "Retailers - other",
     "rating": "3",
     "date": "2025-03-27",
-    "addr": "265-267 HIGH STREET SLOUGH SL1 1BN",
+    "addr": "265-267 High Street Slough SL1 1BN",
     "postcode": "SL1 1BN",
     "lat": 51.5077916,
     "lng": -0.5879879,
@@ -7074,6 +7070,23 @@
      "hygiene": 0,
      "structural": 5,
      "management": 0
+    },
+    "right_to_reply": ""
+   },
+   "2027513": {
+    "name": "Davies Turner Air Cargo Ltd",
+    "type": "Distributors/Transporters",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "HORTON ROAD POYLE SLOUGH",
+    "postcode": "",
+    "lat": 51.4750389,
+    "lng": -0.5438034,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -7312,23 +7325,6 @@
      "hygiene": 0,
      "structural": 0,
      "management": 0
-    },
-    "right_to_reply": ""
-   },
-   "1767884": {
-    "name": "Diamond Blue Bites",
-    "type": "Other catering premises",
-    "rating": "4",
-    "date": "2024-11-28",
-    "addr": "",
-    "postcode": "",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": 5,
-     "structural": 5,
-     "management": 10
     },
     "right_to_reply": ""
    },
@@ -7927,6 +7923,23 @@
     },
     "right_to_reply": ""
    },
+   "2027519": {
+    "name": "Falaknuma Restaurant",
+    "type": "Restaurant/Cafe/Canteen",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "BAYLIS BUSINESS CENTRE STOKE POGES LANE SLOUGH SL1 3PB",
+    "postcode": "SL1 3PB",
+    "lat": 51.5184162,
+    "lng": -0.6041477,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
+    },
+    "right_to_reply": ""
+   },
    "1932566": {
     "name": "Falooda&Co.",
     "type": "Takeaway/sandwich shop",
@@ -8221,7 +8234,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2024-09-25",
-    "addr": "110 STOKE ROAD SLOUGH SL2 5AP",
+    "addr": "110 Stoke Road Slough SL2 5AP",
     "postcode": "SL2 5AP",
     "lat": 51.5157245,
     "lng": -0.5911148,
@@ -8692,6 +8705,23 @@
     },
     "right_to_reply": ""
    },
+   "2027515": {
+    "name": "Gill Grocer",
+    "type": "Retailers - other",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "32 STOKE POGES LANE SLOUGH SL1 3PG",
+    "postcode": "SL1 3PG",
+    "lat": 51.5167385,
+    "lng": -0.5999473,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
+    },
+    "right_to_reply": ""
+   },
    "511721": {
     "name": "Gills",
     "type": "Retailers - other",
@@ -9018,17 +9048,17 @@
    "2009408": {
     "name": "Grill Street",
     "type": "Takeaway/sandwich shop",
-    "rating": "AwaitingInspection",
-    "date": "",
+    "rating": "5",
+    "date": "2026-12-15",
     "addr": "273 HIGH STREET SLOUGH SL1 1BN",
     "postcode": "SL1 1BN",
     "lat": 51.5078152,
     "lng": -0.5877134,
     "pending": false,
     "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
+     "hygiene": 5,
+     "structural": 0,
+     "management": 5
     },
     "right_to_reply": ""
    },
@@ -9114,6 +9144,23 @@
      "hygiene": 10,
      "structural": 5,
      "management": 10
+    },
+    "right_to_reply": ""
+   },
+   "2027517": {
+    "name": "Gummah",
+    "type": "Retailers - other",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "",
+    "postcode": "",
+    "lat": null,
+    "lng": null,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -9359,7 +9406,7 @@
     "name": "Harvester Langley",
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
-    "date": "2024-08-02",
+    "date": "2026-12-08",
     "addr": "MONTAGUE ARMS 374 LONDON ROAD SLOUGH SL3 7HX",
     "postcode": "SL3 7HX",
     "lat": 51.4945175,
@@ -9763,6 +9810,23 @@
     },
     "right_to_reply": ""
    },
+   "2027514": {
+    "name": "Home Food Slough",
+    "type": "Other catering premises",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "",
+    "postcode": "",
+    "lat": null,
+    "lng": null,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
+    },
+    "right_to_reply": ""
+   },
    "1836965": {
     "name": "Home Spoon",
     "type": "Other catering premises",
@@ -9777,23 +9841,6 @@
      "hygiene": 5,
      "structural": 0,
      "management": 10
-    },
-    "right_to_reply": ""
-   },
-   "1999554": {
-    "name": "Homemade Tiffin",
-    "type": "Other catering premises",
-    "rating": "AwaitingInspection",
-    "date": "",
-    "addr": "",
-    "postcode": "",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
     },
     "right_to_reply": ""
    },
@@ -9865,23 +9912,6 @@
     },
     "right_to_reply": ""
    },
-   "1723865": {
-    "name": "House of Taste",
-    "type": "Other catering premises",
-    "rating": "4",
-    "date": "2024-09-11",
-    "addr": "",
-    "postcode": "",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": 5,
-     "structural": 5,
-     "management": 10
-    },
-    "right_to_reply": ""
-   },
    "950188": {
     "name": "Hughes Spuds",
     "type": "Mobile caterer",
@@ -9925,7 +9955,7 @@
     "postcode": "SL1 3LF",
     "lat": 51.5201791,
     "lng": -0.5996544,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 10,
      "structural": 5,
@@ -10362,7 +10392,7 @@
     "name": "Jack In The Box Day Nursery",
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "5",
-    "date": "2025-10-29",
+    "date": "2026-11-24",
     "addr": "UPTON HOSPITAL ALBERT STREET SLOUGH SL1 2BJ",
     "postcode": "SL1 2BJ",
     "lat": 51.5053609,
@@ -10463,17 +10493,17 @@
    "1970467": {
     "name": "JI CHOCOLATES",
     "type": "Other catering premises",
-    "rating": "AwaitingInspection",
-    "date": "",
+    "rating": "5",
+    "date": "2026-11-24",
     "addr": "",
     "postcode": "",
     "lat": null,
     "lng": null,
     "pending": false,
     "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
+     "hygiene": 0,
+     "structural": 0,
+     "management": 0
     },
     "right_to_reply": ""
    },
@@ -10567,10 +10597,10 @@
     "type": "Importers/Exporters",
     "rating": "4",
     "date": "2024-09-17",
-    "addr": "UNIT 17 COLN INDUSTRIAL ESTATE BATH ROAD COLNBROOK SLOUGH SL3 0NJ",
+    "addr": "Unit 17 Coln Industrial Estate Bath Road Colnbrook with Poyle Slough SL3 0NJ",
     "postcode": "SL3 0NJ",
-    "lat": 51.481536,
-    "lng": -0.50959,
+    "lat": null,
+    "lng": null,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -10584,10 +10614,10 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2025-02-12",
-    "addr": "UNIT 2 COLN INDUSTRIAL ESTATE BATH ROAD COLNBROOK SLOUGH SL3 0NJ",
+    "addr": "Unit 2 Coln Industrial Estate Bath Road Colnbrook with Poyle Slough SL3 0NJ",
     "postcode": "SL3 0NJ",
-    "lat": 51.4818455,
-    "lng": -0.5081123,
+    "lat": null,
+    "lng": null,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -10601,10 +10631,10 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2024-05-23",
-    "addr": "550 DUNDEE ROAD SLOUGH SL1 4JY",
-    "postcode": "SL1 4JY",
-    "lat": null,
-    "lng": null,
+    "addr": "550 Dundee Road Slough SL1 4JU",
+    "postcode": "SL1 4JU",
+    "lat": 51.5274,
+    "lng": -0.6306,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -10669,7 +10699,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "3",
     "date": "2025-06-18",
-    "addr": "292A FARNHAM ROAD SLOUGH SL1 4XL",
+    "addr": "292A Farnham Road Slough SL1 4XL",
     "postcode": "SL1 4XL",
     "lat": 51.5251752,
     "lng": -0.6152424,
@@ -11761,7 +11791,7 @@
     "postcode": "SL2 1BT",
     "lat": 51.527868,
     "lng": -0.615758,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 5,
      "structural": 5,
@@ -11800,6 +11830,23 @@
      "hygiene": 5,
      "structural": 5,
      "management": 5
+    },
+    "right_to_reply": ""
+   },
+   "2027510": {
+    "name": "Lisbon Street Kitchen",
+    "type": "Mobile caterer",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "",
+    "postcode": "",
+    "lat": null,
+    "lng": null,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -12165,8 +12212,8 @@
     "type": "School/college/university",
     "rating": "5",
     "date": "2026-01-30",
-    "addr": "LYNCH HILL PRIMARY SCHOOL GAVESTON ROAD SLOUGH SL2 2HX",
-    "postcode": "SL2 2HX",
+    "addr": "Lynch Hill Primary School Gaveston Road Slough SL2 2AN",
+    "postcode": "SL2 2AN",
     "lat": null,
     "lng": null,
     "pending": false,
@@ -12636,15 +12683,32 @@
     },
     "right_to_reply": ""
    },
+   "2027511": {
+    "name": "Meat Wala",
+    "type": "Retailers - other",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "11 BAYLIS PARADE SLOUGH SL1 3LF",
+    "postcode": "SL1 3LF",
+    "lat": 51.5199642,
+    "lng": -0.599733,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
+    },
+    "right_to_reply": ""
+   },
    "1867246": {
     "name": "Meatwala Slough",
     "type": "Retailers - other",
     "rating": "5",
     "date": "2025-10-10",
-    "addr": "27 ELMSHOTT LANE SLOUGH SL1 5QS",
+    "addr": "27 Elmshott Lane Slough SL1 5QS",
     "postcode": "SL1 5QS",
-    "lat": 51.5180677,
-    "lng": -0.6449318,
+    "lat": 51.51805,
+    "lng": -0.64514,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -12981,7 +13045,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "2",
     "date": "2026-10-08",
-    "addr": "116 CANTERBURY AVENUE SLOUGH SL2 1DZ",
+    "addr": "116 Canterbury Avenue Slough SL2 1DZ",
     "postcode": "SL2 1DZ",
     "lat": 51.5300379,
     "lng": -0.6105102,
@@ -13100,7 +13164,7 @@
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "5",
     "date": "2026-05-06",
-    "addr": "SURE START CHILDRENS CENTRE CLAYCOTS PRIMARY SCHOOL MONKSFIELD WAY SLOUGH SL2 1QX",
+    "addr": "Childrens Centre Claycots Primary School Monksfield Way Slough SL2 1QX",
     "postcode": "SL2 1QX",
     "lat": 51.5334992,
     "lng": -0.6241737,
@@ -13371,7 +13435,7 @@
     "name": "Muddy Boots Day Nursery",
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "5",
-    "date": "2025-11-14",
+    "date": "2026-11-20",
     "addr": "HOLY FAMILY PARISH CLUB 226 TRELAWNEY AVENUE SLOUGH SL3 7UD",
     "postcode": "SL3 7UD",
     "lat": 51.5018434,
@@ -13379,7 +13443,7 @@
     "pending": false,
     "scores": {
      "hygiene": 5,
-     "structural": 5,
+     "structural": 0,
      "management": 5
     },
     "right_to_reply": ""
@@ -13525,7 +13589,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "4",
     "date": "2025-02-20",
-    "addr": "COLNBROOK LODGE BATH ROAD COLNBROOK SLOUGH SL3 0NZ",
+    "addr": "Colnbrook Lodge Bath Road Colnbrook with Poyle Slough SL3 0NZ",
     "postcode": "SL3 0NZ",
     "lat": 51.4793483,
     "lng": -0.5115474,
@@ -13653,6 +13717,23 @@
      "hygiene": 5,
      "structural": 0,
      "management": 10
+    },
+    "right_to_reply": ""
+   },
+   "2027509": {
+    "name": "Noodle Nook Restaurant Ltd",
+    "type": "Restaurant/Cafe/Canteen",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "150-152 HIGH STREET SLOUGH",
+    "postcode": "",
+    "lat": 51.5086854,
+    "lng": -0.5927732,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -13932,15 +14013,15 @@
     "name": "Oratory Day Nursery",
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "5",
-    "date": "2025-11-04",
+    "date": "2026-12-17",
     "addr": "THE ORATORY LOWER BRITWELL ROAD SLOUGH SL2 2NJ",
     "postcode": "SL2 2NJ",
     "lat": 51.5309925,
     "lng": -0.6498823,
     "pending": false,
     "scores": {
-     "hygiene": 5,
-     "structural": 5,
+     "hygiene": 0,
+     "structural": 0,
      "management": 5
     },
     "right_to_reply": ""
@@ -14188,7 +14269,7 @@
     "type": "Takeaway/sandwich shop",
     "rating": "3",
     "date": "2025-08-05",
-    "addr": "3A CIPPENHAM LANE SLOUGH SL1 5BU",
+    "addr": "3a Cippenham Lane Slough SL1 5BU",
     "postcode": "SL1 5BU",
     "lat": 51.5191819,
     "lng": -0.6334247,
@@ -14749,32 +14830,15 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2026-10-06",
-    "addr": "226 HIGH STREET SLOUGH SL1 1JS",
+    "addr": "226 High Street Slough SL1 1JS",
     "postcode": "SL1 1JS",
-    "lat": 51.50765514,
-    "lng": -0.5880959,
+    "lat": 51.5076716,
+    "lng": -0.5892309,
     "pending": false,
     "scores": {
      "hygiene": 5,
      "structural": 0,
      "management": 5
-    },
-    "right_to_reply": ""
-   },
-   "2009403": {
-    "name": "Post Office - Shukran",
-    "type": "Restaurant/Cafe/Canteen",
-    "rating": "AwaitingInspection",
-    "date": "",
-    "addr": "39 THE OBSERVATORY HIGH STREET SLOUGH SL1 1LD",
-    "postcode": "SL1 1LD",
-    "lat": null,
-    "lng": null,
-    "pending": false,
-    "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
     },
     "right_to_reply": ""
    },
@@ -15140,7 +15204,7 @@
     "type": "Retailers - other",
     "rating": "3",
     "date": "2026-05-20",
-    "addr": "4 CHERWELL CLOSE SLOUGH SL3 8XB",
+    "addr": "4 Cherwell Close Slough SL3 8XB",
     "postcode": "SL3 8XB",
     "lat": 51.4904588,
     "lng": -0.5383958,
@@ -15803,10 +15867,10 @@
     "type": "School/college/university",
     "rating": "5",
     "date": "2025-09-11",
-    "addr": "RYVERS PRIMARY SCHOOL TRELAWNEY AVENUE SLOUGH SL3 7TS",
+    "addr": "Ryvers Primary School Trelawney Avenue Slough SL3 7TS",
     "postcode": "SL3 7TS",
-    "lat": 51.503486,
-    "lng": -0.5614795,
+    "lat": 51.50241663,
+    "lng": -0.55858661,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -15954,17 +16018,17 @@
    "1970471": {
     "name": "Sabrie Kitchen",
     "type": "Takeaway/sandwich shop",
-    "rating": "AwaitingInspection",
-    "date": "",
+    "rating": "5",
+    "date": "2026-11-10",
     "addr": "UNIT 6 ROYAL SHOPPING CENTRE 299 HIGH STREET SLOUGH SL1 1BD",
     "postcode": "SL1 1BD",
     "lat": 51.5077529,
     "lng": -0.5862743,
     "pending": false,
     "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
+     "hygiene": 5,
+     "structural": 5,
+     "management": 5
     },
     "right_to_reply": ""
    },
@@ -16028,7 +16092,7 @@
     "postcode": "SL2 1BT",
     "lat": 51.5259774,
     "lng": -0.6154054,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": 10,
      "structural": 10,
@@ -16135,6 +16199,23 @@
      "hygiene": 10,
      "structural": 15,
      "management": 10
+    },
+    "right_to_reply": ""
+   },
+   "2027520": {
+    "name": "Sana's Kitchen",
+    "type": "Other catering premises",
+    "rating": "AwaitingInspection",
+    "date": "",
+    "addr": "",
+    "postcode": "",
+    "lat": null,
+    "lng": null,
+    "pending": false,
+    "scores": {
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -16619,7 +16700,7 @@
     "type": "Retailers - other",
     "rating": "3",
     "date": "2025-04-05",
-    "addr": "49 HERSCHEL STREET SLOUGH SL1 1PB",
+    "addr": "49 Herschel Street Slough SL1 1PB",
     "postcode": "SL1 1PB",
     "lat": 51.5073438,
     "lng": -0.591878,
@@ -16701,18 +16782,18 @@
    },
    "531072": {
     "name": "Slough Centre Nursery School",
-    "type": "School/college/university",
-    "rating": "5",
-    "date": "2020-10-21",
+    "type": "Hospitals/Childcare/Caring Premises",
+    "rating": "Exempt",
+    "date": "",
     "addr": "SLOUGH CENTRE NURSERY SCHOOL BUCKINGHAM AVENUE EAST SLOUGH SL1 3EA",
     "postcode": "SL1 3EA",
     "lat": null,
     "lng": null,
     "pending": false,
     "scores": {
-     "hygiene": 5,
-     "structural": 0,
-     "management": 5
+     "hygiene": null,
+     "structural": null,
+     "management": null
     },
     "right_to_reply": ""
    },
@@ -16759,7 +16840,7 @@
     "postcode": "SL1 1EL",
     "lat": 51.5097084,
     "lng": -0.5963443,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": null,
      "structural": null,
@@ -16980,7 +17061,7 @@
     "postcode": "SL1 2LU",
     "lat": 51.5061694,
     "lng": -0.6026922,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": null,
      "structural": null,
@@ -17129,10 +17210,10 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2025-08-13",
-    "addr": "CAFE 234 BATH ROAD SLOUGH SL1 4EE",
-    "postcode": "SL1 4EE",
-    "lat": null,
-    "lng": null,
+    "addr": "Cafe 234 Bath Road Slough SL1 4DX",
+    "postcode": "SL1 4DX",
+    "lat": 51.5167852,
+    "lng": -0.6251532,
     "pending": false,
     "scores": {
      "hygiene": 0,
@@ -17260,23 +17341,6 @@
     },
     "right_to_reply": ""
    },
-   "1920138": {
-    "name": "Stackzys",
-    "type": "Takeaway/sandwich shop",
-    "rating": "4",
-    "date": "2026-05-28",
-    "addr": "163D FARNHAM ROAD SLOUGH SL1 4XP",
-    "postcode": "SL1 4XP",
-    "lat": 51.5245899,
-    "lng": -0.6159377,
-    "pending": false,
-    "scores": {
-     "hygiene": 10,
-     "structural": 5,
-     "management": 5
-    },
-    "right_to_reply": ""
-   },
    "1845752": {
     "name": "Stackzys",
     "type": "Takeaway/sandwich shop",
@@ -17291,6 +17355,23 @@
      "hygiene": 5,
      "structural": 5,
      "management": 10
+    },
+    "right_to_reply": ""
+   },
+   "1920138": {
+    "name": "Stackzys",
+    "type": "Takeaway/sandwich shop",
+    "rating": "4",
+    "date": "2026-05-28",
+    "addr": "163D FARNHAM ROAD SLOUGH SL1 4XP",
+    "postcode": "SL1 4XP",
+    "lat": 51.5245899,
+    "lng": -0.6159377,
+    "pending": false,
+    "scores": {
+     "hygiene": 10,
+     "structural": 5,
+     "management": 5
     },
     "right_to_reply": ""
    },
@@ -17350,7 +17431,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "4",
     "date": "2026-07-10",
-    "addr": "GROUND FLOOR 295-297 HIGH STREET SLOUGH SL1 1BD",
+    "addr": "Ground Floor 295-297 High Street Slough SL1 1BD",
     "postcode": "SL1 1BD",
     "lat": 51.507684,
     "lng": -0.5865214,
@@ -17690,10 +17771,10 @@
     "type": "School/college/university",
     "rating": "AwaitingInspection",
     "date": "",
-    "addr": "RYVERS PRIMARY SCHOOL TRELAWNEY AVENUE SLOUGH SL3 7TS",
+    "addr": "Ryvers Primary School Trelawney Avenue Slough SL3 7TS",
     "postcode": "SL3 7TS",
-    "lat": 51.503486,
-    "lng": -0.5614795,
+    "lat": 51.50241663,
+    "lng": -0.55858661,
     "pending": false,
     "scores": {
      "hygiene": null,
@@ -18323,7 +18404,7 @@
     "postcode": "SL1 1NB",
     "lat": 51.506954,
     "lng": -0.5849013,
-    "pending": false,
+    "pending": true,
     "scores": {
      "hygiene": null,
      "structural": null,
@@ -18370,10 +18451,10 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2025-06-11",
-    "addr": "234 BATH ROAD SLOUGH SL1 4EE",
-    "postcode": "SL1 4EE",
-    "lat": null,
-    "lng": null,
+    "addr": "234 Bath Road Slough SL1 4DX",
+    "postcode": "SL1 4DX",
+    "lat": 51.5167852,
+    "lng": -0.6251532,
     "pending": false,
     "scores": {
      "hygiene": 5,
@@ -18846,7 +18927,7 @@
     "type": "Restaurant/Cafe/Canteen",
     "rating": "5",
     "date": "2024-09-12",
-    "addr": "PIPPINS SCHOOL RAYMOND CLOSE COLNBROOK SLOUGH SL3 0PR",
+    "addr": "Pippins School Raymond Close Colnbrook with Poyle Slough SL3 0PR",
     "postcode": "SL3 0PR",
     "lat": null,
     "lng": null,
@@ -19560,8 +19641,8 @@
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "4",
     "date": "2024-04-05",
-    "addr": "CLAYCOTS SCHOOL TOWN HALL CAMPUS BATH ROAD SLOUGH SL1 3UQ",
-    "postcode": "SL1 3UQ",
+    "addr": "Claycots School Town Hall Campus Bath Road Slough SL1 3UF",
+    "postcode": "SL1 3UF",
     "lat": null,
     "lng": null,
     "pending": false,
@@ -19830,17 +19911,17 @@
    "1979749": {
     "name": "Wellingtons for Langley Hall",
     "type": "Hospitals/Childcare/Caring Premises",
-    "rating": "AwaitingInspection",
-    "date": "",
+    "rating": "5",
+    "date": "2026-11-23",
     "addr": "WATERSIDE COURT 2 WATERSIDE DRIVE SLOUGH SL3 6EZ",
     "postcode": "SL3 6EZ",
     "lat": 51.5083371,
     "lng": -0.5443223,
     "pending": false,
     "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
+     "hygiene": 0,
+     "structural": 0,
+     "management": 5
     },
     "right_to_reply": ""
    },
@@ -20053,10 +20134,10 @@
     "type": "Hospitals/Childcare/Caring Premises",
     "rating": "5",
     "date": "2025-07-16",
-    "addr": "RYVERS PRIMARY SCHOOL TRELAWNEY AVENUE SLOUGH SL3 7TS",
+    "addr": "Ryvers Primary School Trelawney Avenue Slough SL3 7TS",
     "postcode": "SL3 7TS",
-    "lat": 51.503486,
-    "lng": -0.5614795,
+    "lat": 51.50241663,
+    "lng": -0.55858661,
     "pending": false,
     "scores": {
      "hygiene": 0,
@@ -20343,7 +20424,7 @@
   "slough": 292
  },
  "fsa_last_fetched": {
-  "292": "2026-12-17"
+  "292": "2026-12-22"
  },
  "fsa_history_started": {
   "292": "2026-10-03"
@@ -20683,6 +20764,16 @@
       "hygiene": 0,
       "structural": 0,
       "management": 0
+     }
+    },
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
      }
     }
    ],
@@ -22792,6 +22883,16 @@
       "structural": 5,
       "management": 5
      }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-12-08",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 5,
+      "structural": 5,
+      "management": 5
+     }
     }
    ],
    "1804546": [
@@ -23287,6 +23388,16 @@
      "rating": "5",
      "ratingDate": "2025-10-29",
      "recorded": "2026-10-03",
+     "scores": {
+      "hygiene": 5,
+      "structural": 5,
+      "management": 5
+     }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-11-24",
+     "recorded": "2026-12-22",
      "scores": {
       "hygiene": 5,
       "structural": 5,
@@ -24488,6 +24599,16 @@
       "structural": 5,
       "management": 5
      }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-11-20",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 5,
+      "structural": 0,
+      "management": 5
+     }
     }
    ],
    "1858924": [
@@ -24700,6 +24821,16 @@
      "scores": {
       "hygiene": 5,
       "structural": 5,
+      "management": 5
+     }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-12-17",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 0,
+      "structural": 0,
       "management": 5
      }
     }
@@ -25575,6 +25706,16 @@
       "hygiene": 5,
       "structural": 0,
       "management": 5
+     }
+    },
+    {
+     "rating": "Exempt",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
      }
     }
    ],
@@ -30732,6 +30873,16 @@
       "structural": 15,
       "management": 10
      }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-12-09",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
     }
    ],
    "690834": [
@@ -31512,6 +31663,16 @@
       "structural": null,
       "management": null
      }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-12-09",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 5,
+      "structural": 5,
+      "management": 5
+     }
     }
    ],
    "1960540": [
@@ -31735,6 +31896,16 @@
       "hygiene": null,
       "structural": null,
       "management": null
+     }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-11-24",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 0,
+      "structural": 0,
+      "management": 0
      }
     }
    ],
@@ -32047,6 +32218,16 @@
       "hygiene": null,
       "structural": null,
       "management": null
+     }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-11-10",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 5,
+      "structural": 5,
+      "management": 5
      }
     }
    ],
@@ -32521,6 +32702,16 @@
       "hygiene": null,
       "structural": null,
       "management": null
+     }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-11-23",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 0,
+      "structural": 0,
+      "management": 5
      }
     }
    ],
@@ -33392,6 +33583,16 @@
       "structural": null,
       "management": null
      }
+    },
+    {
+     "rating": "5",
+     "ratingDate": "2026-12-15",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": 5,
+      "structural": 0,
+      "management": 5
+     }
     }
    ],
    "2009397": [
@@ -33643,13 +33844,145 @@
       "management": null
      }
     }
+   ],
+   "2027518": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027516": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027513": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027519": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027515": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027517": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027514": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027510": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027511": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027509": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
+   ],
+   "2027520": [
+    {
+     "rating": "AwaitingInspection",
+     "ratingDate": "",
+     "recorded": "2026-12-22",
+     "scores": {
+      "hygiene": null,
+      "structural": null,
+      "management": null
+     }
+    }
    ]
   }
  },
  "fsa_source_published": {
-  "292": "2026-12-17T00:42:46.337"
+  "292": "2026-12-22T00:41:40.77"
  },
  "fsa_source_extract_dates": {
-  "292": "2026-12-17"
+  "292": "2026-12-22"
  }
 }

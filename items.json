@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-22T00:22:44.821453+00:00",
+ "generated_at": "2026-12-22T07:28:30.788380+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
-   "count": 0,
+   "count": 30,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
-   "ok": true,
-   "count": 3,
-   "error": null,
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "TimeoutError: The read operation timed out",
    "last_ok": "2026-12-22T00:22:44.821453+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 12,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-22T00:22:44.821453+00:00",
+   "fetched_at": "2026-12-22T07:28:30.788380+00:00",
    "ok": true,
    "count": 2,
    "error": null,
-   "last_ok": "2026-12-22T00:22:44.821453+00:00"
+   "last_ok": "2026-12-22T07:28:30.788380+00:00"
   }
  ],
  "items": [
@@ -931,6 +931,800 @@
    "first_seen": "2026-12-01"
   },
   {
+   "id": "leg:uksi/2026/1374/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "UK",
+   "title": "The Air Navigation (Restriction of Flying) (Spring Park) (EGR1U211) Regulations 2026",
+   "sum": "The Secretary of State for the Department for Transport has decided that it is necessary in the public interest to restrict the flying of unmanned aircraft in the vicinity of Corsham, Wiltshire for reasons of national defence.",
+   "tags": [
+    "52.4",
+    "16.4",
+    "15.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1374/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1374/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "leg:uksi/2026/1375/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "UK",
+   "title": "The Employment Rights Act 2025 (Unfair Dismissal) (Removal of Limit on Compensation) (Consequential Amendments) Regulations 2026",
+   "sum": "These Regulations make amendments to legislation in consequence of section 25(3) of the Employment Rights Act 2025, which removes the statutory limit on the compensatory award which may be awarded in a claim for unfair dismissal under secti",
+   "tags": [
+    "28.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1375/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1375/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "leg:uksi/2026/1376/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "UK",
+   "title": "The Adult Social Care Negotiating Body for England Regulations 2026",
+   "sum": "These Regulations create a new, independent body, the Adult Social Care Negotiating Body England (“ASCNB”) under the Employment Rights Act 2025 (c. 36) and set out the operational framework for that body.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1376/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1376/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "fsa:new:2027518",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Antz Kidz Activity Centre",
+   "sum": "Hospitals/Childcare/Caring Premises · St Johns Church Stoke Poges Lane Slough SL1 3LW. Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027518",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated::1787280",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, awaiting inspection: Antz Kidz Activity Centre Ltd",
+   "sum": "Hospitals/Childcare/Caring Premises · 72 BUCKINGHAM AVENUE SLOUGH SL1 4PN. Was rating 5; inspected . Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1787280",
+   "lat": 51.5213394,
+   "lng": -0.621672,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027516",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Anu's home food business",
+   "sum": "Other catering premises · . Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027516",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-12-09:1979739",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, rating 5: Checkout Local",
+   "sum": "Retailers - other · 27-31 ELMSHOTT LANE SLOUGH SL1 5QS. Was awaiting inspection; inspected 2026-12-09. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1979739",
+   "lat": 51.5180227,
+   "lng": -0.6449336,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-12-09:1713136",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, 2 → 5: Chor Bazaarr also t/a Schezwan Street",
+   "sum": "Restaurant/Cafe/Canteen · Unit 7-9 Station Road Cippenham Slough SL1 6JJ. Was rating 2; inspected 2026-12-09. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1713136",
+   "lat": 51.520781,
+   "lng": -0.6454999,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027513",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Davies Turner Air Cargo Ltd",
+   "sum": "Distributors/Transporters · HORTON ROAD POYLE SLOUGH. Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027513",
+   "lat": 51.4750389,
+   "lng": -0.5438034,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027519",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Falaknuma Restaurant",
+   "sum": "Restaurant/Cafe/Canteen · BAYLIS BUSINESS CENTRE STOKE POGES LANE SLOUGH SL1 3PB. Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027519",
+   "lat": 51.5184162,
+   "lng": -0.6041477,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027515",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Gill Grocer",
+   "sum": "Retailers - other · 32 STOKE POGES LANE SLOUGH SL1 3PG. Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027515",
+   "lat": 51.5167385,
+   "lng": -0.5999473,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-12-15:2009408",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, rating 5: Grill Street",
+   "sum": "Takeaway/sandwich shop · 273 HIGH STREET SLOUGH SL1 1BN. Was awaiting inspection; inspected 2026-12-15. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2009408",
+   "lat": 51.5078152,
+   "lng": -0.5877134,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027517",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Gummah",
+   "sum": "Retailers - other · . Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027517",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-12-08:511554",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating 5 kept: Harvester Langley",
+   "sum": "Restaurant/Cafe/Canteen · MONTAGUE ARMS 374 LONDON ROAD SLOUGH SL3 7HX. Re-inspected 2026-12-08, same rating. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/511554",
+   "lat": 51.4945175,
+   "lng": -0.5502374,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027514",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Home Food Slough",
+   "sum": "Other catering premises · . Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027514",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-11-24:511659",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating 5 kept: Jack In The Box Day Nursery",
+   "sum": "Hospitals/Childcare/Caring Premises · UPTON HOSPITAL ALBERT STREET SLOUGH SL1 2BJ. Re-inspected 2026-11-24, same rating. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/511659",
+   "lat": 51.5053609,
+   "lng": -0.5937402,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-11-24:1970467",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, rating 5: JI CHOCOLATES",
+   "sum": "Other catering premises · . Was awaiting inspection; inspected 2026-11-24. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1970467",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027510",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Lisbon Street Kitchen",
+   "sum": "Mobile caterer · . Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027510",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027511",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Meat Wala",
+   "sum": "Retailers - other · 11 BAYLIS PARADE SLOUGH SL1 3LF. Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027511",
+   "lat": 51.5199642,
+   "lng": -0.599733,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-11-20:1291351",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating 5 kept: Muddy Boots Day Nursery",
+   "sum": "Hospitals/Childcare/Caring Premises · HOLY FAMILY PARISH CLUB 226 TRELAWNEY AVENUE SLOUGH SL3 7UD. Re-inspected 2026-11-20, same rating. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1291351",
+   "lat": 51.5018434,
+   "lng": -0.5536645,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027509",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Noodle Nook Restaurant Ltd",
+   "sum": "Restaurant/Cafe/Canteen · 150-152 HIGH STREET SLOUGH. Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027509",
+   "lat": 51.5086854,
+   "lng": -0.5927732,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-12-17:511763",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating 5 kept: Oratory Day Nursery",
+   "sum": "Hospitals/Childcare/Caring Premises · THE ORATORY LOWER BRITWELL ROAD SLOUGH SL2 2NJ. Re-inspected 2026-12-17, same rating. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/511763",
+   "lat": 51.5309925,
+   "lng": -0.6498823,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-11-10:1970471",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, rating 5: Sabrie Kitchen",
+   "sum": "Takeaway/sandwich shop · UNIT 6 ROYAL SHOPPING CENTRE 299 HIGH STREET SLOUGH SL1 1BD. Was awaiting inspection; inspected 2026-11-10. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1970471",
+   "lat": 51.5077529,
+   "lng": -0.5862743,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:new:2027520",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "New food business: Sana's Kitchen",
+   "sum": "Other catering premises · . Registered with the council, awaiting inspection. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2027520",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated::531072",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, exempt from rating: Slough Centre Nursery School",
+   "sum": "Hospitals/Childcare/Caring Premises · SLOUGH CENTRE NURSERY SCHOOL BUCKINGHAM AVENUE EAST SLOUGH SL1 3EA. Was rating 5; inspected . Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/531072",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:rated:2026-11-23:1979749",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Hygiene rating changed, rating 5: Wellingtons for Langley Hall",
+   "sum": "Hospitals/Childcare/Caring Premises · WATERSIDE COURT 2 WATERSIDE DRIVE SLOUGH SL3 6EZ. Was awaiting inspection; inspected 2026-11-23. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1979749",
+   "lat": 51.5083371,
+   "lng": -0.5443223,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:1999552",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: ALTFOOD",
+   "sum": "Mobile caterer · . No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1999552",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:1963387",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: Bake & Cook Co",
+   "sum": "Other catering premises · . No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1963387",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:1963389",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: Bryan's World Flavours",
+   "sum": "Other catering premises · . No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1963389",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:1767884",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: Diamond Blue Bites",
+   "sum": "Other catering premises · . No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1767884",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:1999554",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: Homemade Tiffin",
+   "sum": "Other catering premises · . No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1999554",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:1723865",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: House of Taste",
+   "sum": "Other catering premises · . No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/1723865",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
+   "id": "fsa:closed:2009403",
+   "kind": "rates",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-22",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Closed or removed from the food register: Post Office - Shukran",
+   "sum": "Restaurant/Cafe/Canteen · 39 THE OBSERVATORY HIGH STREET SLOUGH SL1 1LD. No longer listed by the Food Standards Agency, which usually means it has closed, changed hands or been re-registered. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "46.5",
+    "24.1"
+   ],
+   "src": "Food Standards Agency",
+   "link": "https://ratings.food.gov.uk/business/2009403",
+   "lat": null,
+   "lng": null,
+   "who": [
+    "you",
+    "everyone"
+   ],
+   "first_seen": "2026-12-22"
+  },
+  {
    "id": "leg:uksi/2026/1377/made",
    "kind": "law",
    "level": "uk",
@@ -945,24 +1739,6 @@
    "src": "legislation.gov.uk",
    "link": "https://www.legislation.gov.uk/uksi/2026/1377/made",
    "pdf": "https://www.legislation.gov.uk/uksi/2026/1377/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-21"
-  },
-  {
-   "id": "leg:uksi/2026/1376/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-21",
-   "extent": "UK",
-   "title": "The Adult Social Care Negotiating Body for England Regulations 2026",
-   "sum": "These Regulations create a new, independent body, the Adult Social Care Negotiating Body England (“ASCNB”) under the Employment Rights Act 2025 (c. 36) and set out the operational framework for that body.",
-   "tags": [
-    "28.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1376/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1376/made/data.pdf",
    "pdf_label": "the instrument as made (PDF)",
    "first_seen": "2026-12-21"
   },
@@ -1302,12 +2078,12 @@
    "src": "GOV.UK · Department for Energy Security and Net Zero",
    "link": "https://www.gov.uk/government/consultations/enabling-interoperable-electric-vehicle-ev-smart-charging-and-vehicle-to-grid-v2g-technology",
    "first_seen": "2026-12-21",
-   "pdf_checked": true,
-   "closes": "2027-03-01",
-   "opens": "2026-12-21",
    "pdf": "https://assets.publishing.service.gov.uk/media/6b28eb3be5a4867a05ed29c3/enabling-interoperable-electric-vehicle-EV-smart_charging-options-assessment.pdf",
    "pdf_label": "Enabling interoperable electric vehicle (EV) smart charging and vehicle-to-grid (V2G) technology: options assessment (PDF)",
-   "pdf_size": 1833244
+   "pdf_size": 1833244,
+   "pdf_checked": true,
+   "closes": "2027-03-01",
+   "opens": "2026-12-21"
   },
   {
    "id": "govuk:/government/consultations/trwydded-great-british-railways",
@@ -3829,10 +4605,10 @@
    "src": "GOV.UK · Environment Agency",
    "link": "https://www.gov.uk/government/publications/draft-severn-river-basin-management-plan-2026-overview",
    "first_seen": "2026-12-21",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b214edd151adcdc01d0c80c/Severn_River_Basin_District_Overview_Welsh_Language.pdf",
    "pdf_label": "Draft Severn River Basin Management Plan 2026: overview [in Welsh] (PDF)",
    "pdf_size": 659461,
+   "pdf_checked": true,
    "also": [
     {
      "id": "govuk:/government/publications/draft-northumbria-river-basin-management-plan-2026-overview",
@@ -3927,11 +4703,11 @@
    "src": "GOV.UK · Environment Agency",
    "link": "https://www.gov.uk/government/publications/south-east-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
    "first_seen": "2026-12-21",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2504021be320b21c2910c9/South_East_RBMP_SEA_Environmental_Report_301126.pdf",
    "pdf_label": "South East river basin management plan: Strategic environmental assessment (PDF)",
    "pdf_size": 1527247,
    "pdf_more": 3,
+   "pdf_checked": true,
    "also": [
     {
      "id": "govuk:/government/publications/south-west-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
@@ -3991,11 +4767,11 @@
    "src": "GOV.UK · Environment Agency",
    "link": "https://www.gov.uk/government/publications/classification-method-statements-draft-river-basin-management-plans-2026",
    "first_seen": "2026-12-21",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b23e58cfb80a545f4291061/2025_surface_water_classification_method_statement.pdf",
    "pdf_label": "Surface water classifications method (PDF)",
    "pdf_size": 1480283,
-   "pdf_more": 2
+   "pdf_more": 2,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/river-basin-planning-programmes-of-measures-mechanisms-summary-2026",
@@ -4030,11 +4806,11 @@
    "src": "GOV.UK · Environment Agency",
    "link": "https://www.gov.uk/government/publications/north-west-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
    "first_seen": "2026-12-21",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b1a89539155be4b7811ed2f/North_West_RBMP_SEA_Environmental_Report_251126.pdf",
    "pdf_label": "North West river basin management plan: Strategic environmental report (PDF)",
    "pdf_size": 1728916,
-   "pdf_more": 3
+   "pdf_more": 3,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/solway-tweed-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
@@ -4051,11 +4827,11 @@
    "src": "GOV.UK · Environment Agency",
    "link": "https://www.gov.uk/government/publications/solway-tweed-river-basin-district-strategic-environmental-assessment-and-habitats-regulations-assessment",
    "first_seen": "2026-12-21",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b251532fb80a545f4291115/Solway_Tweed_RBMP_SEA_Environmental_Report_301126.pdf",
    "pdf_label": "Solway Tweed river basin management plan: Strategic environmental assessment (PDF)",
    "pdf_size": 1950938,
-   "pdf_more": 3
+   "pdf_more": 3,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/draft-river-basin-management-plans-strategic-environmental-assessment-supporting-documents",
@@ -11593,42 +12369,6 @@
    "first_seen": "2026-12-17"
   },
   {
-   "id": "leg:uksi/2026/1371/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "The North-East Atlantic Fisheries Commission (Immunities and Privileges) Order 2026",
-   "sum": "This Order gives effect to the Headquarters Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the North-East Atlantic Fisheries Commission (the “Agreement”) (Cm 4265).",
-   "tags": [
-    "55.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1371/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1371/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-17"
-  },
-  {
-   "id": "leg:uksi/2026/1370/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "The North Atlantic Salmon Conservation Organization (Immunities and Privileges) Order 2026",
-   "sum": "This Order gives effect to the Headquarters Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the North Atlantic Salmon Conservation Organization (the “Agreement”) (Cmnd 9752), as amended by th",
-   "tags": [
-    "55.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1370/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1370/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-17"
-  },
-  {
    "id": "bill:4126",
    "kind": "law",
    "level": "uk",
@@ -11819,6 +12559,42 @@
    "src": "bills.parliament.uk",
    "link": "https://bills.parliament.uk/bills/4019",
    "first_seen": "2026-10-03"
+  },
+  {
+   "id": "leg:uksi/2026/1371/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-17",
+   "extent": "UK",
+   "title": "The North-East Atlantic Fisheries Commission (Immunities and Privileges) Order 2026",
+   "sum": "This Order gives effect to the Headquarters Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the North-East Atlantic Fisheries Commission (the “Agreement”) (Cm 4265).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1371/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1371/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-17"
+  },
+  {
+   "id": "leg:uksi/2026/1370/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-17",
+   "extent": "UK",
+   "title": "The North Atlantic Salmon Conservation Organization (Immunities and Privileges) Order 2026",
+   "sum": "This Order gives effect to the Headquarters Agreement between the Government of the United Kingdom of Great Britain and Northern Ireland and the North Atlantic Salmon Conservation Organization (the “Agreement”) (Cmnd 9752), as amended by th",
+   "tags": [
+    "55.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1370/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1370/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-17"
   },
   {
    "id": "leg:uksi/2026/1369/made",
@@ -19829,6 +20605,14 @@
      "src": "GOV.UK · Foreign, Commonwealth & Development Office",
      "link": "https://www.gov.uk/guidance/kyrgyzstan-information-for-victims-of-rape-and-sexual-assault",
      "date": "2026-12-17"
+    },
+    {
+     "id": "govuk:/guidance/sweden-information-for-victims-of-rape-and-sexual-assault",
+     "kind": "guidance",
+     "title": "Sweden: information for victims of rape and sexual assault",
+     "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+     "link": "https://www.gov.uk/guidance/sweden-information-for-victims-of-rape-and-sexual-assault",
+     "date": "2026-12-21"
     },
     {
      "id": "govuk:/guidance/sweden-information-for-victims-of-rape-and-sexual-assault",
