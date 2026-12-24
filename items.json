@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-24T02:23:35.603824+00:00",
+ "generated_at": "2026-12-24T10:04:55.462038+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
-   "count": 3,
+   "count": 0,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
-   "ok": true,
-   "count": 1,
-   "error": null,
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "TimeoutError: The read operation timed out",
    "last_ok": "2026-12-24T02:23:35.603824+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 12,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-24T02:23:35.603824+00:00",
+   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
    "ok": true,
    "count": 5,
    "error": null,
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "last_ok": "2026-12-24T10:04:55.462038+00:00"
   }
  ],
  "items": [
@@ -980,6 +980,42 @@
    "pdf_checked": true
   },
   {
+   "id": "leg:uksi/2026/1378/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "The Dogger Bank South East and West Offshore Wind Farms (Correction) Order 2026",
+   "sum": "This Order corrects errors in the Dogger Bank South East and West Offshore Wind Farms 2026 (S.I. 2026/577), a development consent order made under the Planning Act 2008, following a request made under paragraph 1(5)(a) of Schedule 4 to that",
+   "tags": [
+    "43.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1378/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1378/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "leg:uksi/2026/1380/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "The Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution) (Amendment) Order 2026",
+   "sum": "This Order amends the Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution)",
+   "tags": [
+    "32.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1380/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1380/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-23"
+  },
+  {
    "id": "leg:uksi/2026/1362/made",
    "kind": "law",
    "level": "uk",
@@ -1071,6 +1107,223 @@
    "first_seen": "2026-12-24"
   },
   {
+   "id": "govuk:/guidance/applications-and-decisions-for-wales",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Goods vehicle applications and decisions for Wales",
+   "sum": "Applications for goods vehicle operator licences to, and decisions made by, the Traffic Commissioner for Wales.",
+   "tags": [
+    "51.3"
+   ],
+   "src": "GOV.UK · Traffic Commissioners for Great Britain",
+   "link": "https://www.gov.uk/guidance/applications-and-decisions-for-wales",
+   "first_seen": "2026-10-08",
+   "pdf": "https://assets.publishing.service.gov.uk/media/695e22706056a077857e73b5/ad_8939_07_January_2026.pdf",
+   "pdf_label": "AD - 8939 07 January 2026 (objection deadline 28 January 2026) (PDF)",
+   "pdf_size": 254392,
+   "pdf_more": 39,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/register-of-licensed-sponsors-workers",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Register of licensed sponsors: workers",
+   "sum": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
+   "tags": [
+    "28.1",
+    "18.2"
+   ],
+   "src": "GOV.UK · UK Visas and Immigration",
+   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/register-of-licensed-sponsors-students",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Register of licensed sponsors: students",
+   "sum": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · UK Visas and Immigration",
+   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/short-term-groundwater-pump-and-treat-schemes-rps-381",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Short term groundwater pump and treat schemes: RPS 381",
+   "sum": "Environment Agency regulatory position on groundwater abstractions for short term groundwater pump and treat schemes.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/government/publications/short-term-groundwater-pump-and-treat-schemes-rps-381",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
+   "sum": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · UK Health Security Agency",
+   "link": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
+   "first_seen": "2026-10-08",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/high-consequence-infectious-disease-country-specific-risk",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "High consequence infectious disease: country specific risk",
+   "sum": "Listing of countries with a known occurrence of high consequence infectious disease (HCID).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · UK Health Security Agency",
+   "link": "https://www.gov.uk/guidance/high-consequence-infectious-disease-country-specific-risk",
+   "first_seen": "2026-10-15",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/information-sharing-to-safeguard-children-and-young-people",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Information sharing to safeguard children and young people",
+   "sum": "Statutory information sharing duty guidance for practitioners and organisations providing safeguarding and welfare services for children and young people.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Education",
+   "link": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
+   "first_seen": "2026-12-18",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6aa2a5b1c5796a7a179c665a/Information_sharing_duty_statutory_guidance.pdf",
+   "pdf_label": "Information Sharing Duty: for practitioners providing safeguarding services (PDF)",
+   "pdf_size": 453343,
+   "pdf_more": 1,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/information-to-help-boaters-on-the-river-wye",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Information to help boaters on the River Wye",
+   "sum": "Details of access points, events and facilities on the River Wye.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/information-to-help-boaters-on-the-river-wye",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/turkey-country-policy-and-information-notes",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Turkey: country policy and information notes",
+   "sum": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
+   "tags": [
+    "18.2"
+   ],
+   "src": "GOV.UK · UK Visas and Immigration",
+   "link": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b2ba0b6ced9b24e634cd3e3/TUR_Bulletin_PKK_Peace_Process.pdf",
+   "pdf_label": "Country bulletin: PKK peace process, Turkey, December 2026 (PDF)",
+   "pdf_size": 410872,
+   "pdf_more": 6
+  },
+  {
+   "id": "govuk:/government/publications/immigration-providers-south-west-support-directory",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Immigration providers south west support directory",
+   "sum": "List of providers able to carry out legal aid immigration work in the South West of England.",
+   "tags": [
+    "18.2"
+   ],
+   "src": "GOV.UK · Legal Aid Agency",
+   "link": "https://www.gov.uk/government/publications/immigration-providers-south-west-support-directory",
+   "first_seen": "2026-10-08",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/authorisation-and-consent-needed-to-issue-a-passport",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Authorisation and consent needed to issue a passport",
+   "sum": "This guidance tells HM Passport Office staff when to ask for extra authorisation from another person or organisation before we issue a passport.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Passport Office",
+   "link": "https://www.gov.uk/government/publications/authorisation-and-consent-needed-to-issue-a-passport",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/environment-agency-investigations-net-13-million-for-river-work",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Environment Agency investigations net £1.3 million for river work",
+   "sum": "Severn Trent Water to contribute to river restoration projects in West Midlands after 2 sewage discharge incidents caused environmental damage to watercourses.",
+   "tags": [
+    "47.2"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/government/news/environment-agency-investigations-net-13-million-for-river-work",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/news/pm-andy-burnhams-christmas-message-2026",
    "kind": "update",
    "level": "uk",
@@ -1102,6 +1355,23 @@
    ],
    "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
    "link": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/ca11-0qz-christine-parr-and-four-other-individuals-environmental-permit-application-advertisement-eprvp3127mka001",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "CA11 0QZ, Christine Parr and four other individuals: environmental permit application advertisement - EPR/VP3127MK/A001",
+   "sum": "View the application submitted by Christine Parr and four other individuals for Mellfell View, Penruddock, Penrith, Cumbria, CA11 0QZ.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/government/publications/ca11-0qz-christine-parr-and-four-other-individuals-environmental-permit-application-advertisement-eprvp3127mka001",
    "first_seen": "2026-12-24",
    "pdf_checked": true
   },
@@ -1138,22 +1408,38 @@
    "first_seen": "2026-12-01"
   },
   {
-   "id": "leg:uksi/2026/1380/made",
-   "kind": "law",
+   "id": "govuk:/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026",
+   "kind": "record",
    "level": "uk",
    "status": "now",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "extent": "UK",
-   "title": "The Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution) (Amendment) Order 2026",
-   "sum": "New instrument on legislation.gov.uk.",
+   "title": "Joint statement on the holiday ceasefires in Ukraine: 24 December 2026",
+   "sum": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Italian Republic, the Prime Minister of Poland, the Prime Minister of the United Kingdom, the President o",
    "tags": [
-    "32.1"
+    "55.1"
    ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1380/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1380/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-23"
+   "src": "GOV.UK · Prime Minister's Office, No 10",
+   "link": "https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/temporary-registered-consignees-excise-notice-204a",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Temporary Registered Consignees (Excise Notice 204a)",
+   "sum": "This notice is about the UK's requirements for the commercial movement of excise goods by a Temporary Registered Consignee (TRC). The approval type that this notice relates to will continue to operate after 1 January 2021, but only for EU i",
+   "tags": [
+    "21.2"
+   ],
+   "src": "GOV.UK · HM Revenue & Customs",
+   "link": "https://www.gov.uk/government/publications/temporary-registered-consignees-excise-notice-204a",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
   },
   {
    "id": "leg:uksi/2026/1379/made",
@@ -2591,6 +2877,14 @@
      "src": "GOV.UK · UK Health Security Agency",
      "link": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
      "date": "2026-12-23"
+    },
+    {
+     "id": "govuk:/government/consultations/uk-national-radon-action-plan-second-edition-draft",
+     "kind": "update",
+     "title": "UK National Radon Action Plan: second edition draft",
+     "src": "GOV.UK · UK Health Security Agency",
+     "link": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
+     "date": "2026-12-23"
     }
    ]
   },
@@ -2609,41 +2903,6 @@
    "src": "GOV.UK · Foreign, Commonwealth & Development Office",
    "link": "https://www.gov.uk/government/publications/japan-list-of-doctors-and-medical-facilities",
    "first_seen": "2026-12-04",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/register-of-licensed-sponsors-workers",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Register of licensed sponsors: workers",
-   "sum": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-   "tags": [
-    "28.1",
-    "18.2"
-   ],
-   "src": "GOV.UK · UK Visas and Immigration",
-   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/register-of-licensed-sponsors-students",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Register of licensed sponsors: students",
-   "sum": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · UK Visas and Immigration",
-   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-   "first_seen": "2026-10-03",
    "pdf_checked": true
   },
   {
@@ -3090,44 +3349,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/news/major-upgrade-at-gibraltars-south-mole-to-support-military-operations",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Major upgrade at Gibraltar's South Mole to support military operations",
-   "sum": "The project will replace ageing infrastructure with modern facilities designed to improve working conditions for service personnel.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Defence Infrastructure Organisation, Cyber & Specialist Operations Command",
-   "link": "https://www.gov.uk/government/news/major-upgrade-at-gibraltars-south-mole-to-support-military-operations",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/cma-cases/abp-slash-dovecote-park-merger-inquiry",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "ABP / Dovecote Park merger inquiry",
-   "sum": "The Competition and Markets Authority (CMA) is investigating the completed acquisition by ABP Food Group Unlimited of an indirect minority shareholding in Extra Detail Limited.",
-   "tags": [
-    "33.5",
-    "46.5"
-   ],
-   "src": "GOV.UK · Competition and Markets Authority",
-   "link": "https://www.gov.uk/cma-cases/abp-slash-dovecote-park-merger-inquiry",
-   "first_seen": "2026-12-23",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6ab0e4d3ce3f006bd4346d34/initial_enforcement_order.pdf",
-   "pdf_label": "Initial enforcement order (PDF, 215KB) (PDF)",
-   "pdf_more": 3,
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/gl51-9dt-sapa-profiles-limited-permit-surrender-issued-eprap3531vws002",
    "kind": "update",
    "level": "uk",
@@ -3425,23 +3646,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/foreign-travel-advice/sri-lanka",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Sri Lanka travel advice",
-   "sum": "FCDO travel advice for Sri Lanka. Includes safety and security, insurance, entry requirements and legal differences.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/pollinator-action-plan-2026-to-2031",
    "kind": "update",
    "level": "uk",
@@ -3536,6 +3740,61 @@
    "pdf_label": "Ascot House Approved Premises inspection response letter - Jan 2026 (PDF)",
    "pdf_size": 114801,
    "pdf_more": 20,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/major-upgrade-at-gibraltars-south-mole-to-support-military-operations",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Major upgrade at Gibraltar's South Mole to support military operations",
+   "sum": "The project will replace ageing infrastructure with modern facilities designed to improve working conditions for service personnel.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Defence Infrastructure Organisation, Cyber & Specialist Operations Command",
+   "link": "https://www.gov.uk/government/news/major-upgrade-at-gibraltars-south-mole-to-support-military-operations",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/cma-cases/abp-slash-dovecote-park-merger-inquiry",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "ABP / Dovecote Park merger inquiry",
+   "sum": "The Competition and Markets Authority (CMA) is investigating the completed acquisition by ABP Food Group Unlimited of an indirect minority shareholding in Extra Detail Limited.",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "GOV.UK · Competition and Markets Authority",
+   "link": "https://www.gov.uk/cma-cases/abp-slash-dovecote-park-merger-inquiry",
+   "first_seen": "2026-12-23",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6ab0e4d3ce3f006bd4346d34/initial_enforcement_order.pdf",
+   "pdf_label": "Initial enforcement order (PDF, 215KB) (PDF)",
+   "pdf_more": 3,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/sri-lanka",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Sri Lanka travel advice",
+   "sum": "FCDO travel advice for Sri Lanka. Includes safety and security, insurance, entry requirements and legal differences.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/sri-lanka",
+   "first_seen": "2026-12-23",
    "pdf_checked": true
   },
   {
@@ -14056,26 +14315,6 @@
    "pdf_checked": true
   },
   {
-   "id": "leg:uksi/2026/1373/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) (Information) and (Fees) (Amendment) Regulations 2026",
-   "sum": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) Regulations 2026 (S.I. 2026/259) (“the Functions Regulations”) conferred eight functions regarding the accreditation and overs",
-   "tags": [
-    "52.3",
-    "52.1",
-    "25.3"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1373/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1373/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-18"
-  },
-  {
    "id": "bill:4339",
    "kind": "law",
    "level": "uk",
@@ -14122,6 +14361,26 @@
    "src": "bills.parliament.uk",
    "link": "https://bills.parliament.uk/bills/4035",
    "first_seen": "2026-10-03"
+  },
+  {
+   "id": "leg:uksi/2026/1373/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-18",
+   "extent": "UK",
+   "title": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) (Information) and (Fees) (Amendment) Regulations 2026",
+   "sum": "The Digital Markets, Competition and Consumers Act 2024 (Alternative Dispute Resolution) (Conferral of Functions) Regulations 2026 (S.I. 2026/259) (“the Functions Regulations”) conferred eight functions regarding the accreditation and overs",
+   "tags": [
+    "52.3",
+    "52.1",
+    "25.3"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1373/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1373/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-18"
   },
   {
    "id": "leg:uksi/2026/1364/made",
@@ -14442,27 +14701,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/publications/information-sharing-to-safeguard-children-and-young-people",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "Information sharing to safeguard children and young people",
-   "sum": "Statutory information sharing duty guidance for practitioners and organisations providing safeguarding and welfare services for children and young people.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Education",
-   "link": "https://www.gov.uk/government/publications/information-sharing-to-safeguard-children-and-young-people",
-   "first_seen": "2026-12-18",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6aa2a5b1c5796a7a179c665a/Information_sharing_duty_statutory_guidance.pdf",
-   "pdf_label": "Information Sharing Duty: for practitioners providing safeguarding services (PDF)",
-   "pdf_size": 453343,
-   "pdf_more": 1,
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/guidance/uk-world-heritage-sites-and-the-world-heritage-convention",
    "kind": "guidance",
    "level": "uk",
@@ -14546,23 +14784,6 @@
    "src": "GOV.UK · UK Health Security Agency",
    "link": "https://www.gov.uk/guidance/nipah-virus-epidemiology-outbreaks-and-guidance",
    "first_seen": "2026-12-18",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/high-consequence-infectious-disease-country-specific-risk",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "High consequence infectious disease: country specific risk",
-   "sum": "Listing of countries with a known occurrence of high consequence infectious disease (HCID).",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · UK Health Security Agency",
-   "link": "https://www.gov.uk/guidance/high-consequence-infectious-disease-country-specific-risk",
-   "first_seen": "2026-10-15",
    "pdf_checked": true
   },
   {
@@ -20765,23 +20986,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "Ebola and Marburg haemorrhagic fevers: outbreaks and case locations",
-   "sum": "Information about incidents and outbreaks of Ebola and Marburg, both viral haemorrhagic fevers (VHF).",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · UK Health Security Agency",
-   "link": "https://www.gov.uk/guidance/ebola-and-marburg-haemorrhagic-fevers-outbreaks-and-case-locations",
-   "first_seen": "2026-10-08",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/key-information-table-for-local-authorities-provisional-local-government-finance-settlement-2027-to-2028",
    "kind": "guidance",
    "level": "uk",
@@ -21640,29 +21844,16 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-east-of-england",
      "date": "2026-12-17"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-east-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-east-of-england",
+     "date": "2026-12-24"
     }
    ]
-  },
-  {
-   "id": "govuk:/guidance/applications-and-decisions-for-wales",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "Goods vehicle applications and decisions for Wales",
-   "sum": "Applications for goods vehicle operator licences to, and decisions made by, the Traffic Commissioner for Wales.",
-   "tags": [
-    "51.3"
-   ],
-   "src": "GOV.UK · Traffic Commissioners for Great Britain",
-   "link": "https://www.gov.uk/guidance/applications-and-decisions-for-wales",
-   "first_seen": "2026-10-08",
-   "pdf": "https://assets.publishing.service.gov.uk/media/695e22706056a077857e73b5/ad_8939_07_January_2026.pdf",
-   "pdf_label": "AD - 8939 07 January 2026 (objection deadline 28 January 2026) (PDF)",
-   "pdf_size": 254392,
-   "pdf_more": 39,
-   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/shamonda-virus-latest-situation",
@@ -22063,23 +22254,6 @@
    "src": "GOV.UK · Companies House",
    "link": "https://www.gov.uk/government/publications/incorporation-and-names",
    "first_seen": "2026-12-13",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/immigration-providers-south-west-support-directory",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "Immigration providers south west support directory",
-   "sum": "List of providers able to carry out legal aid immigration work in the South West of England.",
-   "tags": [
-    "18.2"
-   ],
-   "src": "GOV.UK · Legal Aid Agency",
-   "link": "https://www.gov.uk/government/publications/immigration-providers-south-west-support-directory",
-   "first_seen": "2026-10-08",
    "pdf_checked": true
   },
   {
