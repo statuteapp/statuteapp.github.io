@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-24T10:04:55.462038+00:00",
+ "generated_at": "2026-12-24T17:11:42.740610+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
-   "ok": false,
-   "count": 0,
-   "error": "TimeoutError: The read operation timed out",
-   "last_ok": "2026-12-24T02:23:35.603824+00:00"
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
+   "ok": true,
+   "count": 2,
+   "error": null,
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
-   "count": 12,
+   "count": 11,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-24T10:04:55.462038+00:00",
+   "fetched_at": "2026-12-24T17:11:42.740610+00:00",
    "ok": true,
    "count": 5,
    "error": null,
-   "last_ok": "2026-12-24T10:04:55.462038+00:00"
+   "last_ok": "2026-12-24T17:11:42.740610+00:00"
   }
  ],
  "items": [
@@ -1035,6 +1035,119 @@
    "first_seen": "2026-12-18"
   },
   {
+   "id": "bill:4124",
+   "kind": "law",
+   "level": "uk",
+   "status": "proposed",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Health Bill",
+   "sum": "Report stage · Lords. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "bills.parliament.uk",
+   "link": "https://bills.parliament.uk/bills/4124",
+   "first_seen": "2026-10-03"
+  },
+  {
+   "id": "bill:4290",
+   "kind": "law",
+   "level": "uk",
+   "status": "proposed",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Highways (Financing) Bill",
+   "sum": "2nd reading · Lords. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "bills.parliament.uk",
+   "link": "https://bills.parliament.uk/bills/4290",
+   "first_seen": "2026-10-12"
+  },
+  {
+   "id": "bill:4129",
+   "kind": "law",
+   "level": "uk",
+   "status": "proposed",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Financial Services and Markets Bill [HL]",
+   "sum": "Report stage · Commons. ",
+   "tags": [
+    "23.2"
+   ],
+   "src": "bills.parliament.uk",
+   "link": "https://bills.parliament.uk/bills/4129",
+   "first_seen": "2026-10-03"
+  },
+  {
+   "id": "govuk:/guidance/river-thames-current-river-conditions",
+   "kind": "alert",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "River Thames: current river conditions",
+   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "flood:061WAF29Chertsey",
+   "kind": "alert",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Warning no longer in force: Chertsey Bourne",
+   "sum": "There is no longer a threat of flooding, though standing water and debris may still remain.\nWeather conditions are expected to improve and no further flooding is expected.  \nWe will continue to monitor the situation and will issue further a",
+   "tags": [
+    "47.2"
+   ],
+   "src": "Environment Agency flood warnings",
+   "link": "https://check-for-flooding.service.gov.uk/",
+   "severity": 4,
+   "lat": null,
+   "lng": null,
+   "who": [
+    "household",
+    "council"
+   ],
+   "first_seen": "2026-12-01"
+  },
+  {
+   "id": "flood:063WAT23West",
+   "kind": "alert",
+   "level": "local",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "Slough",
+   "council": "Slough Borough Council",
+   "title": "Flood alert: Tidal Thames riverside from Putney Bridge to Teddington Weir",
+   "sum": "River levels are expected to be high as a result of spring tides.\n\nThe next high tide at Richmond at 2:45 AM on 25/12/2026, may result in brief low-level flooding of riverside roads and open spaces.\n\nAstronomical tide levels are rising. The",
+   "tags": [
+    "47.2"
+   ],
+   "src": "Environment Agency flood warnings",
+   "link": "https://check-for-flooding.service.gov.uk/",
+   "severity": 3,
+   "lat": null,
+   "lng": null,
+   "who": [
+    "household",
+    "council"
+   ],
+   "first_seen": "2026-10-09"
+  },
+  {
    "id": "fsa:rated:2026-11-18:1999538",
    "kind": "rates",
    "level": "local",
@@ -1105,6 +1218,167 @@
     "everyone"
    ],
    "first_seen": "2026-12-24"
+  },
+  {
+   "id": "govuk:/guidance/channings-wood-prison",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Channings Wood Prison",
+   "sum": "Channings Wood is a men’s prison near Newton Abbot in Devon.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
+   "link": "https://www.gov.uk/guidance/channings-wood-prison",
+   "first_seen": "2026-12-15",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/when-someone-dies-in-cuba",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "When someone dies in Cuba",
+   "sum": "What to do when a British national dies in Cuba, including registering the death, funerals and cremations, and bringing the person’s body to the UK.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/guidance/when-someone-dies-in-cuba",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/cuba-information-for-victims-of-rape-and-sexual-assault",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Cuba:  information for victims of rape and sexual assault",
+   "sum": "Information to help British nationals make informed decisions following a rape or other form of sexual assault abroad.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/guidance/cuba-information-for-victims-of-rape-and-sexual-assault",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/russia-country-policy-and-information-notes",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Russia: country policy and information notes",
+   "sum": "Guidance used by UK Visas and Immigration to make decisions in asylum and human rights applications.",
+   "tags": [
+    "18.2"
+   ],
+   "src": "GOV.UK · UK Visas and Immigration",
+   "link": "https://www.gov.uk/government/publications/russia-country-policy-and-information-notes",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b2d33c1ced9b24e634cd46e/RUS_CPIN_Critics_and_opponents_of_the_government.pdf",
+   "pdf_label": "Country policy and information note: critics and opponents of the government, Russia, December 2026 (PDF)",
+   "pdf_size": 1291036,
+   "pdf_more": 2
+  },
+  {
+   "id": "govuk:/guidance/reduce-your-risk-from-terrorism-while-abroad",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Reduce your risk from terrorism while abroad",
+   "sum": "How to reduce your risk from terrorism while abroad and what to do if you are caught up in a terrorist attack.",
+   "tags": [
+    "16.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/guidance/reduce-your-risk-from-terrorism-while-abroad",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/river-thames-lock-keeper-service",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "River Thames: lock keeper service",
+   "sum": "Information on the lock keeper service on the River Thames.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/river-thames-lock-keeper-service",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/vcu-protocols-and-procedures-for-testing-agricultural-crops",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "VCU protocols and procedures for testing agricultural crops",
+   "sum": "Protocols and procedures for testing the value for cultivation or use (VCU) of agricultural crops.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Animal and Plant Health Agency",
+   "link": "https://www.gov.uk/guidance/vcu-protocols-and-procedures-for-testing-agricultural-crops",
+   "first_seen": "2026-12-07",
+   "pdf": "https://assets.publishing.service.gov.uk/media/5a7f8389e5274a2e87db64e4/vcu-procedure-trial-inspection.pdf",
+   "pdf_label": "Trial inspection and data validation (PDF)",
+   "pdf_size": 95439,
+   "pdf_more": 172,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/join-the-list-of-authorised-distance-plant-sellers",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Join the list of authorised distance plant sellers",
+   "sum": "Add your business to the Animal and Plant Health Agency list of authorised distance plant sellers.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Environment, Food & Rural Affairs, Animal and Plant Health Agency",
+   "link": "https://www.gov.uk/guidance/join-the-list-of-authorised-distance-plant-sellers",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/exeter-prison",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Exeter Prison",
+   "sum": "Exeter is a men’s prison in Exeter city centre in Devon.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
+   "link": "https://www.gov.uk/guidance/exeter-prison",
+   "first_seen": "2026-12-15",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/applications-and-decisions-for-wales",
@@ -1266,11 +1540,11 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/turkey-country-policy-and-information-notes",
    "first_seen": "2026-12-24",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2ba0b6ced9b24e634cd3e3/TUR_Bulletin_PKK_Peace_Process.pdf",
    "pdf_label": "Country bulletin: PKK peace process, Turkey, December 2026 (PDF)",
    "pdf_size": 410872,
-   "pdf_more": 6
+   "pdf_more": 6,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/immigration-providers-south-west-support-directory",
@@ -1304,6 +1578,118 @@
    "src": "GOV.UK · HM Passport Office",
    "link": "https://www.gov.uk/government/publications/authorisation-and-consent-needed-to-issue-a-passport",
    "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Latest weekly winter virus surveillance data",
+   "sum": "Report monitoring respiratory viruses for the 2026 to 2027 season.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · UK Health Security Agency",
+   "link": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
+   "first_seen": "2026-10-08",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Over 150 defence sites become 'anti-drone zones' as part of enhanced base security measures",
+   "sum": "Defence sites will be better protected from hostile drones as restricted airspace is introduced over 155 new sites across the UK today.",
+   "tags": [
+    "52.4",
+    "16.4",
+    "52.3",
+    "15.1"
+   ],
+   "src": "GOV.UK · Ministry of Defence",
+   "link": "https://www.gov.uk/government/news/over-150-defence-sites-become-anti-drone-zones-as-part-of-enhanced-base-security-measures",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/2026-government-chemist-conference-report-and-recordings",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "2026 Government Chemist Conference report and recordings",
+   "sum": "Government Chemist Conference - Safe food for tomorrow’s world: evidence-based measurement solutions for responsible regulation\r\n(recordings available below)",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "GOV.UK · Government Chemist",
+   "link": "https://www.gov.uk/government/news/2026-government-chemist-conference-report-and-recordings",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6a42823cdb380b085e94ab33/Copy_of_Government_Chemist_Conference_2026_Agenda_and_speakers.pdf",
+   "pdf_label": "Government Chemist Conference 2026- Agenda and speakers (PDF)",
+   "pdf_size": 2191519,
+   "pdf_more": 17
+  },
+  {
+   "id": "govuk:/government/news/european-standard-for-the-detection-of-previously-frozen-poultry",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "European standard for the detection of previously frozen poultry",
+   "sum": "A method for the detection of previously frozen poultry, developed and validated by LGC, with funding from the Food Standards Agency (FSA).",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "GOV.UK · Government Chemist",
+   "link": "https://www.gov.uk/government/news/european-standard-for-the-detection-of-previously-frozen-poultry",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/food-authenticity-network-newsletter-october-2026",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Food Authenticity Network newsletter- October 2026",
+   "sum": "The biannual newsletter of the Food Authenticity Network provides updates on food authenticity testing, food fraud prevention and supply chain integrity",
+   "tags": [
+    "33.5",
+    "46.5"
+   ],
+   "src": "GOV.UK · Government Chemist",
+   "link": "https://www.gov.uk/government/news/food-authenticity-network-newsletter-october-2026",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
+   "sum": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
+   "link": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
+   "first_seen": "2026-12-11",
    "pdf_checked": true
   },
   {
@@ -1356,6 +1742,108 @@
    "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
    "link": "https://www.gov.uk/government/news/christmas-comes-early-for-british-food-producers-as-government-announces-new-export-push-to-win-back-europe",
    "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/hmrc-internal-manuals/cryptoassets-manual",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Cryptoassets Manual",
+   "sum": "This manual concerns the tax treatment of cryptoassets",
+   "tags": [
+    "20.1"
+   ],
+   "src": "GOV.UK · HM Revenue & Customs",
+   "link": "https://www.gov.uk/hmrc-internal-manuals/cryptoassets-manual",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/kenya",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Kenya travel advice",
+   "sum": "FCDO travel advice for Kenya. Includes safety and security, insurance, entry requirements and legal differences. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/kenya",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/somalia",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Somalia travel advice",
+   "sum": "FCDO travel advice for Somalia. Includes safety and security, insurance, entry requirements and legal differences. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/somalia",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/mozambique",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Mozambique travel advice",
+   "sum": "FCDO travel advice for Mozambique. Includes safety and security, insurance, entry requirements and legal differences. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/mozambique",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Carrying out driving tests: examiner guidance",
+   "sum": "The guidance driving examiners follow when they carry out driving tests in Great Britain. It's sometimes known as the 'DT1'.",
+   "tags": [
+    "51.3"
+   ],
+   "src": "GOV.UK · Driver and Vehicle Standards Agency",
+   "link": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1",
+   "first_seen": "2026-12-02",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "1. Car driving test",
+   "sum": "Guidance for driving examiners carrying out the practical and extended driving tests for cars.",
+   "tags": [
+    "51.3"
+   ],
+   "src": "GOV.UK · Driver and Vehicle Standards Agency",
+   "link": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
+   "first_seen": "2026-12-02",
    "pdf_checked": true
   },
   {
@@ -1425,6 +1913,60 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/government/publications/businesses-approved-to-export-to-the-eu",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Businesses approved to export to the EU",
+   "sum": "Check if your business in Great Britain or one of the Crown Dependencies is approved to export to the EU and find out what your TRACES number is.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
+   "link": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/international-road-haulage-permits-for-some-non-eu-countries",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "International road haulage permits for some non-EU countries",
+   "sum": "Apply for permits to travel to or through Azerbaijan, Belarus, Georgia, Kazakhstan, Morocco, Norway, Russia, Tunisia, Turkey and Ukraine.",
+   "tags": [
+    "51.3"
+   ],
+   "src": "GOV.UK · Driver and Vehicle Standards Agency, Traffic Commissioners for Great Britain",
+   "link": "https://www.gov.uk/guidance/international-road-haulage-permits-for-some-non-eu-countries",
+   "first_seen": "2026-12-24",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b2d1562cca583e1904cd45b/apply-bilateral-road-haulage-permits-non-eu-countries.pdf",
+   "pdf_label": "Apply for road haulage permits for some non-EU countries (PDF)",
+   "pdf_size": 252833
+  },
+  {
+   "id": "govuk:/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
+   "sum": "Find the UK's preferential tariffs and Rules of Origin for the agreements contained within the Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Treasury, HM Revenue & Customs",
+   "link": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
+   "first_seen": "2026-12-08",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/publications/temporary-registered-consignees-excise-notice-204a",
    "kind": "record",
    "level": "uk",
@@ -1458,79 +2000,6 @@
    "pdf": "https://www.legislation.gov.uk/uksi/2026/1379/made/data.pdf",
    "pdf_label": "the instrument as made (PDF)",
    "first_seen": "2026-12-23"
-  },
-  {
-   "id": "bill:4124",
-   "kind": "law",
-   "level": "uk",
-   "status": "proposed",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Health Bill",
-   "sum": "Report stage · Lords. ",
-   "tags": [
-    "55.1"
-   ],
-   "src": "bills.parliament.uk",
-   "link": "https://bills.parliament.uk/bills/4124",
-   "first_seen": "2026-10-03"
-  },
-  {
-   "id": "bill:4290",
-   "kind": "law",
-   "level": "uk",
-   "status": "proposed",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Highways (Financing) Bill",
-   "sum": "2nd reading · Lords. ",
-   "tags": [
-    "55.1"
-   ],
-   "src": "bills.parliament.uk",
-   "link": "https://bills.parliament.uk/bills/4290",
-   "first_seen": "2026-10-12"
-  },
-  {
-   "id": "govuk:/guidance/river-thames-current-river-conditions",
-   "kind": "alert",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "River Thames: current river conditions",
-   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
-  },
-  {
-   "id": "flood:061WAF29Chertsey",
-   "kind": "alert",
-   "level": "local",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "Slough",
-   "council": "Slough Borough Council",
-   "title": "Flood alert: Chertsey Bourne",
-   "sum": "Flooding remains possible this evening, 23 December 2026, due to high river levels. \nFlooding of low lying land and roads remains possible, especially in the Free Prae Road area of Chertsey. No rainfall is forecast this evening or overnight",
-   "tags": [
-    "47.2"
-   ],
-   "src": "Environment Agency flood warnings",
-   "link": "https://check-for-flooding.service.gov.uk/",
-   "severity": 3,
-   "lat": null,
-   "lng": null,
-   "who": [
-    "household",
-    "council"
-   ],
-   "first_seen": "2026-12-01"
   },
   {
    "id": "govuk:/government/news/waste-company-director-pays-80170-for-flouting-regulations",
@@ -2184,7 +2653,25 @@
    "src": "GOV.UK · Foreign, Commonwealth & Development Office",
    "link": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-bangladesh",
    "first_seen": "2026-12-23",
-   "pdf_checked": true
+   "pdf_checked": true,
+   "also": [
+    {
+     "id": "govuk:/guidance/mental-health-support-for-british-nationals-in-czechia",
+     "kind": "guidance",
+     "title": "Mental health support for British nationals in Czechia",
+     "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+     "link": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-czechia",
+     "date": "2026-12-24"
+    },
+    {
+     "id": "govuk:/guidance/mental-health-support-for-british-nationals-in-mauritius",
+     "kind": "guidance",
+     "title": "Mental health support for British nationals in Mauritius",
+     "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+     "link": "https://www.gov.uk/guidance/mental-health-support-for-british-nationals-in-mauritius",
+     "date": "2026-12-24"
+    }
+   ]
   },
   {
    "id": "govuk:/government/publications/payroll-giving-approved-agencies",
@@ -2591,23 +3078,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/guidance/exeter-prison",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Exeter Prison",
-   "sum": "Exeter is a men’s prison in Exeter city centre in Devon.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
-   "link": "https://www.gov.uk/guidance/exeter-prison",
-   "first_seen": "2026-12-15",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/sri-lanka-knowledge-base-profile",
    "kind": "guidance",
    "level": "uk",
@@ -2870,6 +3340,14 @@
    "pdf_size": 722360,
    "pdf_checked": true,
    "also": [
+    {
+     "id": "govuk:/government/consultations/uk-national-radon-action-plan-second-edition-draft",
+     "kind": "update",
+     "title": "UK National Radon Action Plan: second edition draft",
+     "src": "GOV.UK · UK Health Security Agency",
+     "link": "https://www.gov.uk/government/consultations/uk-national-radon-action-plan-second-edition-draft",
+     "date": "2026-12-23"
+    },
     {
      "id": "govuk:/government/consultations/uk-national-radon-action-plan-second-edition-draft",
      "kind": "update",
@@ -3332,23 +3810,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/news/sellafield-plant-celebrates-one-of-its-best-years-ever",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Sellafield plant celebrates one of its best years ever",
-   "sum": "Teams behind one of Sellafield’s most important facilities have produced a record breaking 2026",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Sellafield Ltd",
-   "link": "https://www.gov.uk/government/news/sellafield-plant-celebrates-one-of-its-best-years-ever",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/gl51-9dt-sapa-profiles-limited-permit-surrender-issued-eprap3531vws002",
    "kind": "update",
    "level": "uk",
@@ -3527,6 +3988,120 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/government/publications/pollinator-action-plan-2026-to-2031",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Pollinator Action Plan 2026 to 2031",
+   "sum": "This action plan for 2026 to 2031 sets out how we will continue to work with valued partners to address the needs of pollinators.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
+   "link": "https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031",
+   "first_seen": "2026-12-23",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf",
+   "pdf_label": "Pollinator Action Plan 2026 to 2031 (PDF)",
+   "pdf_size": 262730,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Independent review of the building safety regulatory regime: call for evidence",
+   "sum": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
+   "link": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+   "first_seen": "2026-12-07",
+   "pdf_checked": true,
+   "closes": "2027-01-17",
+   "opens": "2026-12-07"
+  },
+  {
+   "id": "govuk:/government/publications/fair-work-agency-enforcement-policy-statement",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Fair Work Agency: enforcement policy statement",
+   "sum": "The regulatory tools and guiding structures utilised by the Fair Work Agency to enforce labour market legislation within its remit.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Fair Work Agency",
+   "link": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Improving the management of heavy goods vehicle (HGV) movements: Short Straits and elsewhere",
+   "sum": "Seeks evidence on improving heavy goods vehicles (HGVs) management on the strategic road network, focusing on Short Straits journeys during disruptions and opportunities to provide benefits in Kent.",
+   "tags": [
+    "30.1",
+    "51.3"
+   ],
+   "src": "GOV.UK · Department for Transport",
+   "link": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true,
+   "closes": "2027-02-24",
+   "opens": "2026-12-23"
+  },
+  {
+   "id": "govuk:/government/publications/approved-premises-inspection-response-letters-and-action-plans",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Approved premises inspection response letters and action plans",
+   "sum": "HMPPS action plans and response letters in response to HM Inspectorate of Probation’s (HMIP’s) inspections of approved premises.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
+   "link": "https://www.gov.uk/government/publications/approved-premises-inspection-response-letters-and-action-plans",
+   "first_seen": "2026-12-23",
+   "pdf": "https://assets.publishing.service.gov.uk/media/697b1c5a3c71d838df6bd430/Ascot_House_Approved_Premises_-_inspection_response_letter_-_Jan_2026.pdf",
+   "pdf_label": "Ascot House Approved Premises inspection response letter - Jan 2026 (PDF)",
+   "pdf_size": 114801,
+   "pdf_more": 20,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/sellafield-plant-celebrates-one-of-its-best-years-ever",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Sellafield plant celebrates one of its best years ever",
+   "sum": "Teams behind one of Sellafield’s most important facilities have produced a record breaking 2026",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Sellafield Ltd",
+   "link": "https://www.gov.uk/government/news/sellafield-plant-celebrates-one-of-its-best-years-ever",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/publications/interministerial-group-for-business-and-industry-communiques",
    "kind": "update",
    "level": "uk",
@@ -3643,103 +4218,6 @@
    "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Department for Business and Trade",
    "link": "https://www.gov.uk/government/publications/trade-remedies-notice-provisional-anti-dumping-duty-on-certain-engine-oils-and-hydraulic-fluids-from-lithuania-and-the-united-arab-emirates-uae",
    "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/pollinator-action-plan-2026-to-2031",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Pollinator Action Plan 2026 to 2031",
-   "sum": "This action plan for 2026 to 2031 sets out how we will continue to work with valued partners to address the needs of pollinators.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
-   "link": "https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031",
-   "first_seen": "2026-12-23",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf",
-   "pdf_label": "Pollinator Action Plan 2026 to 2031 (PDF)",
-   "pdf_size": 262730,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Independent review of the building safety regulatory regime: call for evidence",
-   "sum": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
-   "link": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-   "first_seen": "2026-12-07",
-   "pdf_checked": true,
-   "closes": "2027-01-17",
-   "opens": "2026-12-07"
-  },
-  {
-   "id": "govuk:/government/publications/fair-work-agency-enforcement-policy-statement",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Fair Work Agency: enforcement policy statement",
-   "sum": "The regulatory tools and guiding structures utilised by the Fair Work Agency to enforce labour market legislation within its remit.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Fair Work Agency",
-   "link": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Improving the management of heavy goods vehicle (HGV) movements: Short Straits and elsewhere",
-   "sum": "Seeks evidence on improving heavy goods vehicles (HGVs) management on the strategic road network, focusing on Short Straits journeys during disruptions and opportunities to provide benefits in Kent.",
-   "tags": [
-    "30.1",
-    "51.3"
-   ],
-   "src": "GOV.UK · Department for Transport",
-   "link": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true,
-   "closes": "2027-02-24",
-   "opens": "2026-12-23"
-  },
-  {
-   "id": "govuk:/government/publications/approved-premises-inspection-response-letters-and-action-plans",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Approved premises inspection response letters and action plans",
-   "sum": "HMPPS action plans and response letters in response to HM Inspectorate of Probation’s (HMIP’s) inspections of approved premises.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
-   "link": "https://www.gov.uk/government/publications/approved-premises-inspection-response-letters-and-action-plans",
-   "first_seen": "2026-12-23",
-   "pdf": "https://assets.publishing.service.gov.uk/media/697b1c5a3c71d838df6bd430/Ascot_House_Approved_Premises_-_inspection_response_letter_-_Jan_2026.pdf",
-   "pdf_label": "Ascot House Approved Premises inspection response letter - Jan 2026 (PDF)",
-   "pdf_size": 114801,
-   "pdf_more": 20,
    "pdf_checked": true
   },
   {
@@ -5268,6 +5746,57 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/foreign-travel-advice/pakistan",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Pakistan travel advice",
+   "sum": "FCDO travel advice for Pakistan. Includes safety and security, insurance, entry requirements and legal differences.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/pakistan",
+   "first_seen": "2026-10-13",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/summary-of-the-uk-albania-partnership-trade-and-cooperation-agreement",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Summary of the UK-Albania Partnership, Trade and Cooperation Agreement",
+   "sum": "Information on the Partnership, Trade and Cooperation Agreement with Albania, replicating the effects of the EU-Albania Association Agreement.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Department for Business and Trade",
+   "link": "https://www.gov.uk/guidance/summary-of-the-uk-albania-partnership-trade-and-cooperation-agreement",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/exporting-to-iran-through-the-procurement-channel",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Exporting to Iran through the Procurement Channel",
+   "sum": "Guidance for UK exporters on the process of exporting nuclear and dual-use goods and services covered by the Procurement Channel.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Export Control Joint Unit, Department for International Trade",
+   "link": "https://www.gov.uk/guidance/exporting-to-iran-through-the-procurement-channel",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/employment-tribunal-decisions/mr-k-asamoah-v-active-care-group-6019160-slash-2025",
    "kind": "record",
    "level": "uk",
@@ -5362,74 +5891,6 @@
    "pdf": "https://assets.publishing.service.gov.uk/media/69270ab8b3b9afff34e9603e/Mr_Z_Huang_v_Crown_Prosecution_Service_6004396-2024_Judgment.pdf",
    "pdf_label": "Mr Z Huang v Crown Prosecution Service: 6004396/2024 - Preliminary (PDF)",
    "pdf_more": 1,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/foreign-travel-advice/pakistan",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Pakistan travel advice",
-   "sum": "FCDO travel advice for Pakistan. Includes safety and security, insurance, entry requirements and legal differences.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/foreign-travel-advice/pakistan",
-   "first_seen": "2026-10-13",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/summary-of-the-uk-albania-partnership-trade-and-cooperation-agreement",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Summary of the UK-Albania Partnership, Trade and Cooperation Agreement",
-   "sum": "Information on the Partnership, Trade and Cooperation Agreement with Albania, replicating the effects of the EU-Albania Association Agreement.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Department for Business and Trade",
-   "link": "https://www.gov.uk/guidance/summary-of-the-uk-albania-partnership-trade-and-cooperation-agreement",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/exporting-to-iran-through-the-procurement-channel",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Exporting to Iran through the Procurement Channel",
-   "sum": "Guidance for UK exporters on the process of exporting nuclear and dual-use goods and services covered by the Procurement Channel.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Export Control Joint Unit, Department for International Trade",
-   "link": "https://www.gov.uk/guidance/exporting-to-iran-through-the-procurement-channel",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Reference Documents for The Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020",
-   "sum": "Find the UK's preferential tariffs and Rules of Origin for the agreements contained within the Customs Tariff (Preferential Trade Arrangements) (EU Exit) Regulations 2020.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · HM Treasury, HM Revenue & Customs",
-   "link": "https://www.gov.uk/government/publications/reference-documents-for-the-customs-tariff-preferential-trade-arrangements-eu-exit-regulations-2020",
-   "first_seen": "2026-12-08",
    "pdf_checked": true
   },
   {
@@ -12370,23 +12831,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-21",
-   "extent": "UK",
-   "title": "Rough Sleeping Programme: Factsheet and Mythbuster",
-   "sum": "This factsheet clarifies misleading claims about the Government's Rough Sleeping Programme, including what constitutes an offer of a route off the streets",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
-   "link": "https://www.gov.uk/government/news/rough-sleeping-programme-factsheet-and-mythbuster",
-   "first_seen": "2026-12-11",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/news/driving-home-for-christmas-new-parking-rules-take-effect",
    "kind": "update",
    "level": "uk",
@@ -14896,7 +15340,17 @@
    "pdf_label": "NP - 2717 02 January 2026 (objection deadline 23 January 2026) (PDF)",
    "pdf_size": 233607,
    "pdf_more": 39,
-   "pdf_checked": true
+   "pdf_checked": true,
+   "also": [
+    {
+     "id": "govuk:/guidance/notices-and-proceedings-for-the-east-of-england",
+     "kind": "guidance",
+     "title": "PSV notices and proceedings for the east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/notices-and-proceedings-for-the-east-of-england",
+     "date": "2026-12-24"
+    }
+   ]
   },
   {
    "id": "govuk:/guidance/applications-and-decisions-for-the-north-west-of-england",
@@ -14917,7 +15371,17 @@
    "pdf_label": "AD - 7137 02 January 2026 (objection deadline 23 January 2026) (PDF)",
    "pdf_size": 245429,
    "pdf_more": 39,
-   "pdf_checked": true
+   "pdf_checked": true,
+   "also": [
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-north-east-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the north east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-north-east-of-england",
+     "date": "2026-12-24"
+    }
+   ]
   },
   {
    "id": "govuk:/government/publications/women-in-finance-charter",
@@ -16154,23 +16618,6 @@
    "src": "GOV.UK · Department for Transport",
    "link": "https://www.gov.uk/government/publications/marketing-automated-and-self-driving-vehicles",
    "first_seen": "2026-12-18",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/river-thames-lock-keeper-service",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "River Thames: lock keeper service",
-   "sum": "Information on the lock keeper service on the River Thames.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/guidance/river-thames-lock-keeper-service",
-   "first_seen": "2026-10-03",
    "pdf_checked": true
   },
   {
@@ -19994,22 +20441,6 @@
    "first_seen": "2026-10-03"
   },
   {
-   "id": "bill:4129",
-   "kind": "law",
-   "level": "uk",
-   "status": "proposed",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "Financial Services and Markets Bill [HL]",
-   "sum": "Report stage · Commons. ",
-   "tags": [
-    "23.2"
-   ],
-   "src": "bills.parliament.uk",
-   "link": "https://bills.parliament.uk/bills/4129",
-   "first_seen": "2026-10-03"
-  },
-  {
    "id": "bill:4337",
    "kind": "law",
    "level": "uk",
@@ -20654,23 +21085,6 @@
    "pdf_checked": true,
    "closes": "2027-02-25",
    "opens": "2026-12-17"
-  },
-  {
-   "id": "govuk:/guidance/channings-wood-prison",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "Channings Wood Prison",
-   "sum": "Channings Wood is a men’s prison near Newton Abbot in Devon.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
-   "link": "https://www.gov.uk/guidance/channings-wood-prison",
-   "first_seen": "2026-12-15",
-   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/cardiff-prison",
@@ -21793,7 +22207,17 @@
    "pdf_label": "NP - 3045 01 January 2026 (objection deadline 22 January 2026) (PDF)",
    "pdf_size": 247917,
    "pdf_more": 40,
-   "pdf_checked": true
+   "pdf_checked": true,
+   "also": [
+    {
+     "id": "govuk:/guidance/notices-and-proceedings-for-the-north-west-of-england",
+     "kind": "guidance",
+     "title": "PSV notices and proceedings for the north west of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/notices-and-proceedings-for-the-north-west-of-england",
+     "date": "2026-12-24"
+    }
+   ]
   },
   {
    "id": "govuk:/guidance/notices-and-proceedings-for-wales",
@@ -21844,6 +22268,14 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-east-of-england",
      "date": "2026-12-17"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-east-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-east-of-england",
+     "date": "2026-12-24"
     },
     {
      "id": "govuk:/guidance/applications-and-decisions-for-the-east-of-england",
@@ -23302,23 +23734,6 @@
    "src": "GOV.UK · National Space Operations Centre, UK Space Agency",
    "link": "https://www.gov.uk/government/news/how-we-protected-the-uk-and-space-in-november-2026",
    "first_seen": "2026-12-17",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "Latest weekly winter virus surveillance data",
-   "sum": "Report monitoring respiratory viruses for the 2026 to 2027 season.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · UK Health Security Agency",
-   "link": "https://www.gov.uk/government/news/latest-ukhsa-weekly-winter-virus-surveillance-data",
-   "first_seen": "2026-10-08",
    "pdf_checked": true
   },
   {
@@ -35224,23 +35639,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/publications/businesses-approved-to-export-to-the-eu",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-15",
-   "extent": "UK",
-   "title": "Businesses approved to export to the EU",
-   "sum": "Check if your business in Great Britain or one of the Crown Dependencies is approved to export to the EU and find out what your TRACES number is.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
-   "link": "https://www.gov.uk/government/publications/businesses-approved-to-export-to-the-eu",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/employment-tribunal-decisions/mr-g-goodfellow-v-the-city-of-edinburgh-council-4114893-slash-2014",
    "kind": "record",
    "level": "uk",
@@ -39198,30 +39596,6 @@
    "pdf": "https://www.legislation.gov.uk/uksi/2026/1314/made/data.pdf",
    "pdf_label": "the instrument as made (PDF)",
    "first_seen": "2026-12-10"
-  },
-  {
-   "id": "flood:063WAT23West",
-   "kind": "alert",
-   "level": "local",
-   "status": "now",
-   "date": "2026-12-11",
-   "extent": "Slough",
-   "council": "Slough Borough Council",
-   "title": "Warning no longer in force: Tidal Thames riverside from Putney Bridge to Teddington Weir",
-   "sum": "There is no longer a threat of flooding.\nWeather conditions are expected to improve and no further flooding is expected.  \nWe will continue to monitor the situation and will issue further alerts or warnings if necessary.  \nContinue to take ",
-   "tags": [
-    "47.2"
-   ],
-   "src": "Environment Agency flood warnings",
-   "link": "https://check-for-flooding.service.gov.uk/",
-   "severity": 4,
-   "lat": null,
-   "lng": null,
-   "who": [
-    "household",
-    "council"
-   ],
-   "first_seen": "2026-10-09"
   },
   {
    "id": "govuk:/government/consultations/vat-treatment-of-taxi-and-private-hire-vehicle-operators",
@@ -43838,27 +44212,6 @@
    "src": "GOV.UK · Government Digital Service, HM Treasury",
    "link": "https://www.gov.uk/guidance/reformed-funding-models-for-digital-delivery",
    "first_seen": "2026-12-10",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/vcu-protocols-and-procedures-for-testing-agricultural-crops",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-10",
-   "extent": "UK",
-   "title": "VCU protocols and procedures for testing agricultural crops",
-   "sum": "Protocols and procedures for testing the value for cultivation or use (VCU) of agricultural crops.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Animal and Plant Health Agency",
-   "link": "https://www.gov.uk/guidance/vcu-protocols-and-procedures-for-testing-agricultural-crops",
-   "first_seen": "2026-12-07",
-   "pdf": "https://assets.publishing.service.gov.uk/media/5a7f8389e5274a2e87db64e4/vcu-procedure-trial-inspection.pdf",
-   "pdf_label": "Trial inspection and data validation (PDF)",
-   "pdf_size": 95439,
-   "pdf_more": 172,
    "pdf_checked": true
   },
   {
@@ -69917,23 +70270,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-01",
-   "extent": "UK",
-   "title": "Carrying out driving tests: examiner guidance",
-   "sum": "The guidance driving examiners follow when they carry out driving tests in Great Britain. It's sometimes known as the 'DT1'.",
-   "tags": [
-    "51.3"
-   ],
-   "src": "GOV.UK · Driver and Vehicle Standards Agency",
-   "link": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1",
-   "first_seen": "2026-12-02",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/7-particular-types-of-vehicle-and-adaptations",
    "kind": "update",
    "level": "uk",
@@ -69947,23 +70283,6 @@
    ],
    "src": "GOV.UK · Driver and Vehicle Standards Agency",
    "link": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/7-particular-types-of-vehicle-and-adaptations",
-   "first_seen": "2026-12-02",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-01",
-   "extent": "UK",
-   "title": "1. Car driving test",
-   "sum": "Guidance for driving examiners carrying out the practical and extended driving tests for cars.",
-   "tags": [
-    "51.3"
-   ],
-   "src": "GOV.UK · Driver and Vehicle Standards Agency",
-   "link": "https://www.gov.uk/guidance/guidance-for-driving-examiners-carrying-out-driving-tests-dt1/1-car-driving-test",
    "first_seen": "2026-12-02",
    "pdf_checked": true
   },
