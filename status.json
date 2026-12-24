@@ -3,127 +3,127 @@
   "legislation.gov.uk": {
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 18,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0,
    "last_fail": "2026-10-30T08:29:47.469614+00:00"
   },
   "Bills API": {
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 40,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0,
    "last_fail": "2026-10-23T09:55:34.366072+00:00"
   },
   "GOV.UK": {
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 300,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0
   },
   "Bank holidays": {
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 26,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0
   },
   "Food Standards Agency": {
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
-   "items": 0,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "items": 3,
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0,
    "last_fail": "2026-10-04T05:46:05.359160+00:00"
   },
   "police.uk": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 1,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0
   },
   "FSA food alerts": {
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 50,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0
   },
   "Environment Agency floods": {
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 1,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0,
    "last_fail": "2026-12-22T07:28:30.788380+00:00"
   },
   "Police neighbourhood": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 12,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0
   },
   "The Gazette": {
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 0,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0,
    "last_fail": "2026-12-19T07:43:45.897217+00:00"
   },
   "Council meetings (Modern.Gov)": {
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": false,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
    "items": 0,
-   "last_fail": "2026-12-23T21:53:07.334924+00:00",
+   "last_fail": "2026-12-24T02:23:35.603824+00:00",
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "fails": 330
+   "fails": 331
   },
   "Parliament What's On": {
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-23T21:53:07.334924+00:00",
+   "last_run": "2026-12-24T02:23:35.603824+00:00",
    "ok": true,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
-   "items": 4,
-   "last_ok": "2026-12-23T21:53:07.334924+00:00",
+   "items": 5,
+   "last_ok": "2026-12-24T02:23:35.603824+00:00",
    "fails": 0,
    "last_fail": "2026-12-18T17:38:31.369525+00:00"
   }
@@ -2488,14 +2488,21 @@
    "failed": [
     "Council meetings (Modern.Gov)"
    ]
+  },
+  {
+   "at": "2026-12-24T02:23:35.603824+00:00",
+   "items": 4877,
+   "failed": [
+    "Council meetings (Modern.Gov)"
+   ]
   }
  ],
- "generated_at": "2026-12-23T21:53:07.334924+00:00",
- "items": 5071,
+ "generated_at": "2026-12-24T02:23:35.603824+00:00",
+ "items": 4877,
  "by_level": {
   "nation": 35,
-  "local": 95,
-  "uk": 4941
+  "local": 96,
+  "uk": 4746
  },
  "by_day": {
   "2029-12-26": {
@@ -2579,6 +2586,9 @@
   "2027-01-08": {
    "local": 1
   },
+  "2027-01-07": {
+   "uk": 1
+  },
   "2027-01-06": {
    "uk": 2
   },
@@ -2601,7 +2611,8 @@
    "nation": 1
   },
   "2026-12-24": {
-   "local": 1
+   "uk": 3,
+   "local": 4
   },
   "2026-12-23": {
    "uk": 225,
@@ -2622,7 +2633,7 @@
    "uk": 2
   },
   "2026-12-18": {
-   "uk": 305
+   "uk": 304
   },
   "2026-12-17": {
    "uk": 343,
@@ -2653,10 +2664,6 @@
   },
   "2026-12-10": {
    "uk": 183
-  },
-  "2026-12-09": {
-   "uk": 206,
-   "local": 2
   }
  },
  "down": [
@@ -5982,17 +5989,17 @@
    "1999538": {
     "name": "Chardikala Tiffan service",
     "type": "Other catering premises",
-    "rating": "AwaitingInspection",
-    "date": "",
+    "rating": "4",
+    "date": "2026-11-18",
     "addr": "",
     "postcode": "",
     "lat": null,
     "lng": null,
-    "pending": true,
+    "pending": false,
     "scores": {
-     "hygiene": null,
-     "structural": null,
-     "management": null
+     "hygiene": 5,
+     "structural": 5,
+     "management": 10
     },
     "right_to_reply": ""
    },
@@ -9994,15 +10001,15 @@
    "1723860": {
     "name": "Humza Halal Meat Ltd",
     "type": "Retailers - other",
-    "rating": "3",
-    "date": "2024-07-10",
+    "rating": "4",
+    "date": "2026-11-18",
     "addr": "14 BAYLIS PARADE SLOUGH SL1 3LF",
     "postcode": "SL1 3LF",
     "lat": 51.5201791,
     "lng": -0.5996544,
-    "pending": true,
+    "pending": false,
     "scores": {
-     "hygiene": 10,
+     "hygiene": 5,
      "structural": 5,
      "management": 10
     },
@@ -13646,23 +13653,6 @@
     },
     "right_to_reply": ""
    },
-   "1800234": {
-    "name": "New Loon Sing",
-    "type": "Takeaway/sandwich shop",
-    "rating": "4",
-    "date": "2025-03-12",
-    "addr": "25 STOKE ROAD SLOUGH SL2 5AH",
-    "postcode": "SL2 5AH",
-    "lat": 51.513713,
-    "lng": -0.5935981,
-    "pending": false,
-    "scores": {
-     "hygiene": 5,
-     "structural": 5,
-     "management": 10
-    },
-    "right_to_reply": ""
-   },
    "1884833": {
     "name": "New Loon Sing",
     "type": "Takeaway/sandwich shop",
@@ -13677,6 +13667,23 @@
      "hygiene": 5,
      "structural": 10,
      "management": 5
+    },
+    "right_to_reply": ""
+   },
+   "1800234": {
+    "name": "New Loon Sing",
+    "type": "Takeaway/sandwich shop",
+    "rating": "4",
+    "date": "2025-03-12",
+    "addr": "25 STOKE ROAD SLOUGH SL2 5AH",
+    "postcode": "SL2 5AH",
+    "lat": 51.513713,
+    "lng": -0.5935981,
+    "pending": false,
+    "scores": {
+     "hygiene": 5,
+     "structural": 5,
+     "management": 10
     },
     "right_to_reply": ""
    },
@@ -16131,17 +16138,17 @@
    "512168": {
     "name": "Salam Halal Butchers",
     "type": "Retailers - other",
-    "rating": "3",
-    "date": "2025-02-18",
+    "rating": "4",
+    "date": "2026-11-18",
     "addr": "324 FARNHAM ROAD SLOUGH SL2 1BT",
     "postcode": "SL2 1BT",
     "lat": 51.5259774,
     "lng": -0.6154054,
-    "pending": true,
+    "pending": false,
     "scores": {
-     "hygiene": 10,
+     "hygiene": 5,
      "structural": 10,
-     "management": 10
+     "management": 5
     },
     "right_to_reply": ""
    },
@@ -17386,23 +17393,6 @@
     },
     "right_to_reply": ""
    },
-   "1845752": {
-    "name": "Stackzys",
-    "type": "Takeaway/sandwich shop",
-    "rating": "4",
-    "date": "2025-09-18",
-    "addr": "163D FARNHAM ROAD SLOUGH SL1 4XP",
-    "postcode": "SL1 4XP",
-    "lat": 51.5245899,
-    "lng": -0.6159377,
-    "pending": false,
-    "scores": {
-     "hygiene": 5,
-     "structural": 5,
-     "management": 10
-    },
-    "right_to_reply": ""
-   },
    "1920138": {
     "name": "Stackzys",
     "type": "Takeaway/sandwich shop",
@@ -17417,6 +17407,23 @@
      "hygiene": 10,
      "structural": 5,
      "management": 5
+    },
+    "right_to_reply": ""
+   },
+   "1845752": {
+    "name": "Stackzys",
+    "type": "Takeaway/sandwich shop",
+    "rating": "4",
+    "date": "2025-09-18",
+    "addr": "163D FARNHAM ROAD SLOUGH SL1 4XP",
+    "postcode": "SL1 4XP",
+    "lat": 51.5245899,
+    "lng": -0.6159377,
+    "pending": false,
+    "scores": {
+     "hygiene": 5,
+     "structural": 5,
+     "management": 10
     },
     "right_to_reply": ""
    },
@@ -20469,7 +20476,7 @@
   "slough": 292
  },
  "fsa_last_fetched": {
-  "292": "2026-12-22"
+  "292": "2026-12-24"
  },
  "fsa_history_started": {
   "292": "2026-10-03"
@@ -30190,6 +30197,16 @@
       "structural": 5,
       "management": 10
      }
+    },
+    {
+     "rating": "4",
+     "ratingDate": "2026-11-18",
+     "recorded": "2026-12-24",
+     "scores": {
+      "hygiene": 5,
+      "structural": 5,
+      "management": 10
+     }
     }
    ],
    "511888": [
@@ -30691,6 +30708,16 @@
       "hygiene": 10,
       "structural": 10,
       "management": 10
+     }
+    },
+    {
+     "rating": "4",
+     "ratingDate": "2026-11-18",
+     "recorded": "2026-12-24",
+     "scores": {
+      "hygiene": 5,
+      "structural": 10,
+      "management": 5
      }
     }
    ],
@@ -33320,6 +33347,16 @@
       "structural": null,
       "management": null
      }
+    },
+    {
+     "rating": "4",
+     "ratingDate": "2026-11-18",
+     "recorded": "2026-12-24",
+     "scores": {
+      "hygiene": 5,
+      "structural": 5,
+      "management": 10
+     }
     }
    ],
    "1999545": [
@@ -34025,9 +34062,9 @@
   }
  },
  "fsa_source_published": {
-  "292": "2026-12-22T00:41:40.77"
+  "292": "2026-12-24T00:43:24.287"
  },
  "fsa_source_extract_dates": {
-  "292": "2026-12-22"
+  "292": "2026-12-24"
  }
 }
