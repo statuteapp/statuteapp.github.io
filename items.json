@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-30T03:26:06.862782+00:00",
+ "generated_at": "2026-12-30T11:44:31.875892+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 18,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 50,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
-   "count": 11,
+   "count": 10,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-30T03:26:06.862782+00:00",
+   "fetched_at": "2026-12-30T11:44:31.875892+00:00",
    "ok": true,
    "count": 17,
    "error": null,
-   "last_ok": "2026-12-30T03:26:06.862782+00:00"
+   "last_ok": "2026-12-30T11:44:31.875892+00:00"
   }
  ],
  "items": [
@@ -1175,6 +1175,41 @@
    "pdf_checked": true
   },
   {
+   "id": "leg:uksi/2026/1366/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026",
+   "sum": "This Order amends the Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026 (“the Order”).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1366/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1366/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-21"
+  },
+  {
+   "id": "govuk:/guidance/river-thames-current-river-conditions",
+   "kind": "alert",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "River Thames: current river conditions",
+   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
    "id": "fsa:rated:2026-11-24:1127451",
    "kind": "rates",
    "level": "local",
@@ -1221,6 +1256,381 @@
     "everyone"
    ],
    "first_seen": "2026-12-30"
+  },
+  {
+   "id": "govuk:/guidance/clinical-trials-regulations-webinar-recordings",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Clinical Trials Regulations webinar recordings",
+   "sum": "Webinar recordings providing information about plans for implementing the new Clinical Trial Regulations.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Medicines and Healthcare products Regulatory Agency",
+   "link": "https://www.gov.uk/guidance/clinical-trials-regulations-webinar-recordings",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/dvsa-earned-recognition-it-or-software-you-need",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Find software and IT that works with DVSA earned recognition",
+   "sum": "Find driver and vehicle software and IT systems that can report on performance measures for the DVSA earned recognition scheme for vehicle operators.",
+   "tags": [
+    "51.3"
+   ],
+   "src": "GOV.UK · Driver and Vehicle Standards Agency",
+   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-it-or-software-you-need",
+   "first_seen": "2026-11-13",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Report Pillar 2 top-up taxes: service availability and issues",
+   "sum": "Check the availability and any issues affecting the Report Pillar 2 top-up taxes service.",
+   "tags": [
+    "20.1"
+   ],
+   "src": "GOV.UK · HM Revenue & Customs",
+   "link": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
+   "first_seen": "2026-11-10",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/register-of-licensed-sponsors-workers",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Register of licensed sponsors: workers",
+   "sum": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
+   "tags": [
+    "28.1",
+    "18.2"
+   ],
+   "src": "GOV.UK · UK Visas and Immigration",
+   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/register-of-licensed-sponsors-students",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Register of licensed sponsors: students",
+   "sum": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · UK Visas and Immigration",
+   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/united-kingdom-single-issuing-authority-uksia",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "United Kingdom Single Issuing Authority (UKSIA)",
+   "sum": "The UKSIA manages UK domestic fishing vessel access to non-UK waters and foreign vessel access to UK waters.",
+   "tags": [
+    "47.2"
+   ],
+   "src": "GOV.UK · Marine Management Organisation",
+   "link": "https://www.gov.uk/guidance/united-kingdom-single-issuing-authority-uksia",
+   "first_seen": "2026-10-03",
+   "pdf": "https://assets.publishing.service.gov.uk/media/675c2c260fb02bbe4853eefe/SIA_Application_to_fish_in_Third_Country_Waters_EU_20241213.pdf",
+   "pdf_label": "SIA Application to fish in European Union Waters (PDF)",
+   "pdf_size": 401322,
+   "pdf_more": 177,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
+   "sum": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
+   "tags": [
+    "23.7",
+    "7.4"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
+   "first_seen": "2026-12-11",
+   "pdf": "https://assets.publishing.service.gov.uk/media/69a56a2ebc86a487b52c7150/Sanctions_Notice__ISIL__Da_esh__and_Al-Qaida__2_March_2026.pdf",
+   "pdf_label": "Sanctions Notice, ISIL (Da'esh) and Al-Qaida: 2 March 2026 (PDF)",
+   "pdf_size": 177080,
+   "pdf_more": 16,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/the-uk-sanctions-list",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "The UK Sanctions List",
+   "sum": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
+   "tags": [
+    "23.7",
+    "7.4"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
+   "first_seen": "2026-10-03",
+   "pdf": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.pdf",
+   "pdf_label": "PDF format UK Sanctions List (PDF)",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/what-to-expect-coming-to-a-court-or-tribunal",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "What to expect coming to a court or tribunal",
+   "sum": "Find out what you should bring for a court or tribunal hearing, how you can get support, and what to expect on the day",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service",
+   "link": "https://www.gov.uk/guidance/what-to-expect-coming-to-a-court-or-tribunal",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/british-nationals-hospitalised-in-dominica",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "British nationals hospitalised in Dominica",
+   "sum": "What to do if you need emergency medical treatment or are admitted to hospital in Dominica, including costs and consular support",
+   "tags": [
+    "32.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/guidance/british-nationals-hospitalised-in-dominica",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/teacher-misconduct-attend-a-professional-conduct-panel-hearing-or-meeting",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Teacher misconduct: attend a professional conduct panel hearing or meeting",
+   "sum": "Forthcoming professional conduct panel hearings and meetings and how to attend a hearing as an observer.",
+   "tags": [
+    "37.1"
+   ],
+   "src": "GOV.UK · Teaching Regulation Agency",
+   "link": "https://www.gov.uk/guidance/teacher-misconduct-attend-a-professional-conduct-panel-hearing-or-meeting",
+   "first_seen": "2026-10-05",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
+   "sum": "Find the codes which can be used in Data Element 5/23 to identify the location where the goods may be examined for an external temporary storage facility (ETSF) (Appendix 16F).",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Revenue & Customs",
+   "link": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
+   "first_seen": "2026-11-16",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/planning-appeals-procedural-guide",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Planning appeals: procedural guide - for appeals relating to applications dated on or before 31 March 2026",
+   "sum": "The responsibilities of each party and the roles they have in the planning appeal process.",
+   "tags": [
+    "43.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/government/publications/planning-appeals-procedural-guide",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/planning-appeals-procedural-guide-for-appeals-relating-to-applications-dated-on-or-after-1-april-2026",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Planning appeals: procedural guide - for appeals relating to applications dated on or after 1 April 2026",
+   "sum": "This guide outlines the new process for making an appeal to the Planning Inspectorate as a result of The Town and Country Planning (Appeals) (Written Representations Procedure) (England) (Amendment) Regulations 2026",
+   "tags": [
+    "43.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/guidance/planning-appeals-procedural-guide-for-appeals-relating-to-applications-dated-on-or-after-1-april-2026",
+   "first_seen": "2026-10-12",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/certificate-of-lawful-use-or-development-appeals-procedural-guide",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Certificate of lawful use or development appeals: procedural guide",
+   "sum": "The responsibilities of each party and the roles they have in the certificate of lawful use or development appeal process.",
+   "tags": [
+    "43.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/government/publications/certificate-of-lawful-use-or-development-appeals-procedural-guide",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/enforcement-appeals-procedural-guide",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Enforcement appeals: procedural guide",
+   "sum": "The responsibilities of each party and the roles they have in the enforcement appeal process.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/government/publications/enforcement-appeals-procedural-guide",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/the-verne-prison",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "The Verne Prison",
+   "sum": "The Verne is a prison on the Isle of Portland, Dorset, for men convicted of a sex offence.",
+   "tags": [
+    "8.9",
+    "10.1"
+   ],
+   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
+   "link": "https://www.gov.uk/guidance/the-verne-prison",
+   "first_seen": "2026-12-09",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/storing-and-treating-hazardous-waste-cable-rps-276",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Storing and treating hazardous non-WEEE waste cable: RPS 276",
+   "sum": "Environment Agency regulatory position on when you can store and treat hazardous non-WEEE waste cable without the correct waste codes on your permit or exemption.",
+   "tags": [
+    "45.2"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/government/publications/storing-and-treating-hazardous-waste-cable-rps-276",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/called-in-planning-applications",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Called-in planning applications",
+   "sum": "Guide to called-in planning applications",
+   "tags": [
+    "43.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/guidance/called-in-planning-applications",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Common land notices and decisions published in 2023, 2024, 2025 and 2026",
+   "sum": "Hearing and inquiry notices and decisions for common land applications in 2023, 2024 2025 and 2026",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
+   "first_seen": "2026-10-09",
+   "pdf": "https://assets.publishing.service.gov.uk/media/65784995254aaa000d050afc/COM_3294347_Redhill___Earlswood_Decision_12-12-23.pdf",
+   "pdf_label": "COM 3294347 Redhill & Earlswood Decision 12-12-23 (PDF)",
+   "pdf_size": 244431,
+   "pdf_more": 3,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/high-court-leaflet-for-rights-of-way-casework",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "High court leaflet for rights of way casework",
+   "sum": "Challenging a rights of way decision in the high court",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Planning Inspectorate",
+   "link": "https://www.gov.uk/government/publications/high-court-leaflet-for-rights-of-way-casework",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/additional-information-ai-statement-codes-for-data-element-22-of-the-customs-declaration-service-cds",
@@ -1308,6 +1718,74 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/hmrc-internal-manuals/multinational-top-up-tax-and-domestic-top-up-tax",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Multinational Top-up Tax and Domestic Top-up Tax",
+   "sum": "This manual covers Multinational Top-up Tax (MTT) and Domestic Top-up Tax (DTT). MTT is the UK's implementation of the Income Inclusion Rule and Undertaxed Profits Rule. These are widely known as the GloBE rules, as set out in the OECD's Pi",
+   "tags": [
+    "20.1"
+   ],
+   "src": "GOV.UK · HM Revenue & Customs",
+   "link": "https://www.gov.uk/hmrc-internal-manuals/multinational-top-up-tax-and-domestic-top-up-tax",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/business-finance-support/techsun-build-sunderland-startup-programme",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Techsun Build Sunderland Startup Programme",
+   "sum": "A free 12-week start-up programme offering up to £30,000 in grants and potential investment, alongside workspace, mentoring and specialist support for technology entrepreneurs establishing a business in Sunderland.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Business, Innovation, Science and Trade",
+   "link": "https://www.gov.uk/business-finance-support/techsun-build-sunderland-startup-programme",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/gateshead-metropolitan-borough-council-npswr046268-application-made-to-abstract-water",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Gateshead Metropolitan Borough Council (NPS/WR/046268): application made to abstract water",
+   "sum": "The Environment Agency has received an application from Gateshead Metropolitan Borough Council for a licence to abstract (take) water.",
+   "tags": [
+    "47.2"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/government/publications/gateshead-metropolitan-borough-council-npswr046268-application-made-to-abstract-water",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/patent-journal-special-notices-7180",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Patent Journal special notices: 7180",
+   "sum": "Publication date 30 December 2026.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Intellectual Property Office",
+   "link": "https://www.gov.uk/government/publications/patent-journal-special-notices-7180",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
    "id": "polev:thames-valley:N458:2026-12-30:Have Your Say. Come say hello ",
    "kind": "update",
    "level": "local",
@@ -1346,8 +1824,378 @@
      "src": "Chalvey, Town Centre &amp; Upton neighbourhood team, police.uk",
      "link": "https://www.thamesvalley.police.uk",
      "date": "2027-01-03"
+    },
+    {
+     "id": "polev:thames-valley:N458:2027-01-03:Have Your Say",
+     "kind": "update",
+     "title": "Police event: Have Your Say",
+     "src": "Chalvey, Town Centre &amp; Upton neighbourhood team, police.uk",
+     "link": "https://www.thamesvalley.police.uk",
+     "date": "2027-01-03"
     }
    ]
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/j-lloyd-v-direct-medical-transport-6000633-slash-2026",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "J Lloyd v Direct Medical Transport: 6000633/2026",
+   "sum": "Employment Tribunal decision. ",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/j-lloyd-v-direct-medical-transport-6000633-slash-2026",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33e1551825cd19aaf70f9a/Jeanette_Lloyd_v_Direct_Medical_Transport__6000633-26_Judgment.pdf",
+   "pdf_label": "J Lloyd v Direct Medical Transport: 6000633/2026 - Partial Strike Out (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mr-a-ibrahim-v-pure-gym-ltd-3304903-slash-2023",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mr A Ibrahim v Pure Gym Ltd: 3304903/2023",
+   "sum": "Employment Tribunal decision. ",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mr-a-ibrahim-v-pure-gym-ltd-3304903-slash-2023",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33d14dbacb43d6dfd3dcaf/Mr_A_Ibrahim_v_Pure_Gym_Ltd_-Judgment_3304903.2023.pdf",
+   "pdf_label": "Mr A Ibrahim v Pure Gym Ltd: 3304903/2023 - Dismissal (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mr-m-t-iqbal-v-justeat-dot-co-dot-uk-ltd-6043885-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mr M T Iqbal v JustEat.co.uk Ltd: 6043885/2025",
+   "sum": "Employment Tribunal decision. ",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mr-m-t-iqbal-v-justeat-dot-co-dot-uk-ltd-6043885-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33d02da446f42aadd3dcbc/Mr_Mohammed_Tariq_Iqbal_v_JustEat.co.uk_Ltd_-Judgment_6043885.2025.pdf",
+   "pdf_label": "Mr M T Iqbal v JustEat.co.uk Ltd: 6043885/2025 - Preliminary (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/b-calvert-v-solenis-uk-industries-ltd-6030147-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "B Calvert v Solenis UK Industries Ltd: 6030147/2025",
+   "sum": "Employment Tribunal decision. ",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/b-calvert-v-solenis-uk-industries-ltd-6030147-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33ce78a446f42aadd3dcbb/B_Calvert_v_Solenis_UK_Industries_Ltd_-Judgment_6030147.2025.pdf",
+   "pdf_label": "B Calvert v Solenis UK Industries Ltd: 6030147/2025 - Reconsideration (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mr-b-sandhu-v-pmp-recruitment-ltd-in-administration-and-ceva-logistics-ltd-1302112-slash-2022",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mr B Sandhu v PMP Recruitment Ltd (in administration) and CEVA Logistics Ltd: 1302112/2022",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mr-b-sandhu-v-pmp-recruitment-ltd-in-administration-and-ceva-logistics-ltd-1302112-slash-2022",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/64d09c88995827000dc1e983/Mr_B.Sandhu_v_If_Trade_co_Limited__PMP_recruitment_ltd_in_administration__1302112.22_Judgment_.pdf",
+   "pdf_label": "Mr B Sandhu v PMP Recruitment Ltd (in administration) and CEVA Logistics Ltd: 1302112/2022 - Preliminary (PDF)",
+   "pdf_more": 1
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mr-m-ellis-v-hot-tub-care-ltd-1303924-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mr M Ellis v Hot Tub Care Ltd: 1303924/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mr-m-ellis-v-hot-tub-care-ltd-1303924-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33de6fa446f42aadd3dcbe/1303924.2025_Mark_Ellis_v_Hot_Tub_Care_LTD.pdf",
+   "pdf_label": "Mr M Ellis v Hot Tub Care Ltd: 1303924/2025 - Judgment with Reasons (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mr-a-moleta-v-home-office-6015237-slash-2024",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mr A Moleta v Home Office: 6015237/2024",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mr-a-moleta-v-home-office-6015237-slash-2024",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33af8c783c967acaf70f92/Mr_A__Moleta_v_Home_Office-6015237-2024-Judgment.pdf",
+   "pdf_label": "Mr A Moleta v Home Office: 6015237/2024 - Strike Out (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/a-henderson-v-ricoh-uk-ltd-6025062-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "A Henderson v Ricoh UK Ltd: 6025062/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/a-henderson-v-ricoh-uk-ltd-6025062-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33aeecbacb43d6dfd3dca8/Ashley_Henderson_v_Ricoh_UK_Limited-_6025062-2025-Judgment.pdf",
+   "pdf_label": "A Henderson v Ricoh UK Ltd: 6025062/2025 - Reserved Judgment (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mrs-s-artimenco-v-mumbys-introductory-live-in-care-service-ltd-6047506-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mrs S Artimenco v Mumby's Introductory Live-In Care Service Ltd: 6047506/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-s-artimenco-v-mumbys-introductory-live-in-care-service-ltd-6047506-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33ae281825cd19aaf70f8d/Mrs_S_Artimenco_v_Mumby_s_Introductory_Live-In_Care_Service_Ltd_6047506-2025_Judgment.pdf",
+   "pdf_label": "Mrs S Artimenco v Mumby's Introductory Live-In Care Service Ltd: 6047506/2025 - Judgment (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mr-c-poyner-v-home-hosts-electrical-ltd-6011677-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mr C Poyner v Home Hosts Electrical Ltd: 6011677/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mr-c-poyner-v-home-hosts-electrical-ltd-6011677-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33ad6e1825cd19aaf70f89/Mr_C_Poyner_v_Home_Hosts_Electrical_Ltd_6011677-2025_Judgment.pdf",
+   "pdf_label": "Mr C Poyner v Home Hosts Electrical Ltd: 6011677/2025 - Rule 22 (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/k-carr-v-s-hawkins-6003795-slash-2026",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "K Carr v S Hawkins: 6003795/2026",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/k-carr-v-s-hawkins-6003795-slash-2026",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33acc1e3205dbf74fe28cb/Katie_Carr_v_Shelley_Hawkins_-6003795-_2026-_Judgment.pdf",
+   "pdf_label": "K Carr v S Hawkins: 6003795/2026 - Judgment (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/lodge-tyre-company-ltd-v-lydia-edwards-hms-inspector-of-health-and-safety-executive-6004683-slash-2026",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Lodge Tyre Company Ltd v L Edwards (HM's Inspector Of Health And Safety Executive): 6004683/2026",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/lodge-tyre-company-ltd-v-lydia-edwards-hms-inspector-of-health-and-safety-executive-6004683-slash-2026",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33abf4783c967acaf70f8e/Lodge_Tyre_Company_Limited_v_Lydia_Edwards__His_Majesty_s_Inspector_Of_Health_And_Safety__6004683.2026_Consent_Judgment_.pdf",
+   "pdf_label": "Lodge Tyre Company Ltd v L Edwards (HM's Inspector Of Health And Safety Executive): 6004683/2026 - Judgment by Consent (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/mrs-e-s-g-n-j-taborda-v-ness-m-care-services-ltd-3301663-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Mrs E S G N J Taborda v Ness M Care Services Ltd: 3301663/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-e-s-g-n-j-taborda-v-ness-m-care-services-ltd-3301663-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/68d52b45e65dc716bfb1ddb4/Mrs_E_S_G_N_Jauad_Taborda_v_Ness_M_Care_Services_Ltd_3301663_2025_Judgment.pdf",
+   "pdf_label": "Mrs E S G N J Taborda v Ness M Care Services Ltd: 3301663/2025 - Partial Strike Out (PDF)",
+   "pdf_more": 1
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/miss-j-goddard-v-nomad-foods-europe-ltd-6014237-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Miss J Goddard v Nomad Foods Europe Ltd: 6014237/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1",
+    "33.5",
+    "46.5"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/miss-j-goddard-v-nomad-foods-europe-ltd-6014237-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b33a8b6783c967acaf70f8c/Miss_J_Goddard_v_Normad_Foods_Europe_Limited_6014237.2025_FMH_Judgment.pdf",
+   "pdf_label": "Miss J Goddard v Nomad Foods Europe Ltd: 6014237/2025 - Dismissal (PDF)"
+  },
+  {
+   "id": "govuk:/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Foreign Secretary statement on the Rapid Support Forces offensive into Sudan from Ethiopian territory",
+   "sum": "Foreign Secretary Ed Miliband has expressed his concern at the ongoing offensive by the Rapid Support Forces into Sudan’s Gedaref State from Ethiopian territory.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/government/news/foreign-secretary-statement-on-the-rapid-support-forces-offensive-into-sudan-from-ethiopian-territory",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/miss-b-braham-v-homes-and-healthcare-midlands-ltd-6033308-slash-2025",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Miss B Braham v Homes and Healthcare Midlands Ltd: 6033308/2025",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/miss-b-braham-v-homes-and-healthcare-midlands-ltd-6033308-slash-2025",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b3385a7a446f42aadd3dc7a/Beverley_Braham_v_Homes_and_Healthcare_Midlands_Ltd_-_6033308.2025_-_Judgment.pdf",
+   "pdf_label": "Miss B Braham v Homes and Healthcare Midlands Ltd: 6033308/2025 - Judgment (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/miss-a-blake-v-birmingham-childrens-trust-1305115-slash-2024",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Miss A Blake v Birmingham Children's Trust: 1305115/2024",
+   "sum": "Employment Tribunal decision.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/miss-a-blake-v-birmingham-childrens-trust-1305115-slash-2024",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b337b4dced9b24e634cd482/Miss_Angela_Blake_v_Birmingham_Children_s_Trust_-_1305115_2024_-_Final.pdf",
+   "pdf_label": "Miss A Blake v Birmingham Children's Trust: 1305115/2024 - Dismissal (PDF)"
+  },
+  {
+   "id": "govuk:/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Ms N McPherson v Dental Rooms Group Ltd: 2302173/2023",
+   "sum": "Employment Tribunal decision. ",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
+   "link": "https://www.gov.uk/employment-tribunal-decisions/ms-n-mcpherson-v-dental-rooms-group-ltd-2302173-slash-2023",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6a980ad25a0c25165ae46792/Ms_N_McPherson_v_Dental_Rooms_Group_Ltd_2302173-2023_-_Reserved_Judgment_and_Reasons_22-Aug-26.pdf",
+   "pdf_label": "Ms N McPherson v Dental Rooms Group Ltd: 2302173/2023 - Reserved Judgment (PDF)",
+   "pdf_more": 1
+  },
+  {
+   "id": "govuk:/government/publications/medical-devices-given-exceptional-use-authorisations",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Medical devices given exceptional use authorisations",
+   "sum": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Medicines and Healthcare products Regulatory Agency",
+   "link": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
   },
   {
    "id": "leg:uksi/2026/1180/pdfs/uksics_20261180_en_001.pdf",
@@ -1366,23 +2214,6 @@
    "pdf": "https://www.legislation.gov.uk/uksi/2026/1180/pdfs/uksics_20261180_en_001.pdf",
    "pdf_label": "official document (PDF)",
    "first_seen": "2026-12-29"
-  },
-  {
-   "id": "govuk:/guidance/river-thames-current-river-conditions",
-   "kind": "alert",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-29",
-   "extent": "UK",
-   "title": "River Thames: current river conditions",
-   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/bird-flu-avian-influenza-latest-situation-in-england",
@@ -1942,41 +2773,6 @@
    "pdf_label": "AD - 4450 01 January 2026 (objection deadline 22 January 2026) (PDF)",
    "pdf_size": 237382,
    "pdf_more": 44,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/register-of-licensed-sponsors-workers",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-29",
-   "extent": "UK",
-   "title": "Register of licensed sponsors: workers",
-   "sum": "List of organisations licensed to sponsor workers on the Worker and Temporary Worker immigration routes.",
-   "tags": [
-    "28.1",
-    "18.2"
-   ],
-   "src": "GOV.UK · UK Visas and Immigration",
-   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/register-of-licensed-sponsors-students",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-29",
-   "extent": "UK",
-   "title": "Register of licensed sponsors: students",
-   "sum": "List of institutions licensed to sponsor migrant students under the Student and Child Student routes.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · UK Visas and Immigration",
-   "link": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-students",
-   "first_seen": "2026-10-03",
    "pdf_checked": true
   },
   {
@@ -4442,6 +5238,23 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/government/news/joint-statement-on-the-beirut-port-blast-indictment",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "Joint statement on the Beirut Port blast indictment",
+   "sum": "This joint statement was issued by the embassies of the United Kingdom, Australia, Canada, and the Kingdom of the Netherlands in Lebanon.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · ",
+   "link": "https://www.gov.uk/government/news/joint-statement-on-the-beirut-port-blast-indictment",
+   "first_seen": "2026-12-30",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/publications/businesses-approved-to-export-to-the-eu",
    "kind": "record",
    "level": "uk",
@@ -4625,26 +5438,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/publications/the-uk-sanctions-list",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "The UK Sanctions List",
-   "sum": "Find out which people, entities and ships are designated or specified under regulations made under the Sanctions and Anti-Money Laundering Act 2018, and why.",
-   "tags": [
-    "23.7",
-    "7.4"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/government/publications/the-uk-sanctions-list",
-   "first_seen": "2026-10-03",
-   "pdf": "https://sanctionslist.fcdo.gov.uk/docs/UK-Sanctions-List.pdf",
-   "pdf_label": "PDF format UK Sanctions List (PDF)",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/the-public-charge-point-regulations-2023-guidance",
    "kind": "guidance",
    "level": "uk",
@@ -4659,27 +5452,6 @@
    "src": "GOV.UK · Office for Zero Emission Vehicles, Department for Transport",
    "link": "https://www.gov.uk/government/publications/the-public-charge-point-regulations-2023-guidance",
    "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/united-kingdom-single-issuing-authority-uksia",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "United Kingdom Single Issuing Authority (UKSIA)",
-   "sum": "The UKSIA manages UK domestic fishing vessel access to non-UK waters and foreign vessel access to UK waters.",
-   "tags": [
-    "47.2"
-   ],
-   "src": "GOV.UK · Marine Management Organisation",
-   "link": "https://www.gov.uk/guidance/united-kingdom-single-issuing-authority-uksia",
-   "first_seen": "2026-10-03",
-   "pdf": "https://assets.publishing.service.gov.uk/media/675c2c260fb02bbe4853eefe/SIA_Application_to_fish_in_Third_Country_Waters_EU_20241213.pdf",
-   "pdf_label": "SIA Application to fish in European Union Waters (PDF)",
-   "pdf_size": 401322,
-   "pdf_more": 177,
    "pdf_checked": true
   },
   {
@@ -5990,6 +6762,103 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/government/publications/pollinator-action-plan-2026-to-2031",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Pollinator Action Plan 2026 to 2031",
+   "sum": "This action plan for 2026 to 2031 sets out how we will continue to work with valued partners to address the needs of pollinators.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
+   "link": "https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031",
+   "first_seen": "2026-12-23",
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf",
+   "pdf_label": "Pollinator Action Plan 2026 to 2031 (PDF)",
+   "pdf_size": 262730,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Independent review of the building safety regulatory regime: call for evidence",
+   "sum": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
+   "link": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
+   "first_seen": "2026-12-07",
+   "pdf_checked": true,
+   "closes": "2027-01-17",
+   "opens": "2026-12-07"
+  },
+  {
+   "id": "govuk:/government/publications/fair-work-agency-enforcement-policy-statement",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Fair Work Agency: enforcement policy statement",
+   "sum": "The regulatory tools and guiding structures utilised by the Fair Work Agency to enforce labour market legislation within its remit.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Fair Work Agency",
+   "link": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Improving the management of heavy goods vehicle (HGV) movements: Short Straits and elsewhere",
+   "sum": "Seeks evidence on improving heavy goods vehicles (HGVs) management on the strategic road network, focusing on Short Straits journeys during disruptions and opportunities to provide benefits in Kent.",
+   "tags": [
+    "30.1",
+    "51.3"
+   ],
+   "src": "GOV.UK · Department for Transport",
+   "link": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
+   "first_seen": "2026-12-23",
+   "pdf_checked": true,
+   "closes": "2027-02-24",
+   "opens": "2026-12-23"
+  },
+  {
+   "id": "govuk:/government/publications/approved-premises-inspection-response-letters-and-action-plans",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-23",
+   "extent": "UK",
+   "title": "Approved premises inspection response letters and action plans",
+   "sum": "HMPPS action plans and response letters in response to HM Inspectorate of Probation’s (HMIP’s) inspections of approved premises.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
+   "link": "https://www.gov.uk/government/publications/approved-premises-inspection-response-letters-and-action-plans",
+   "first_seen": "2026-12-23",
+   "pdf": "https://assets.publishing.service.gov.uk/media/697b1c5a3c71d838df6bd430/Ascot_House_Approved_Premises_-_inspection_response_letter_-_Jan_2026.pdf",
+   "pdf_label": "Ascot House Approved Premises inspection response letter - Jan 2026 (PDF)",
+   "pdf_size": 114801,
+   "pdf_more": 20,
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/publications/forensic-science-regulator-newsletter-number-8",
    "kind": "update",
    "level": "uk",
@@ -6253,103 +7122,6 @@
    "src": "GOV.UK · UK Health Security Agency",
    "link": "https://www.gov.uk/government/publications/vaccine-update-issue-380-december-2026",
    "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/pollinator-action-plan-2026-to-2031",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Pollinator Action Plan 2026 to 2031",
-   "sum": "This action plan for 2026 to 2031 sets out how we will continue to work with valued partners to address the needs of pollinators.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
-   "link": "https://www.gov.uk/government/publications/pollinator-action-plan-2026-to-2031",
-   "first_seen": "2026-12-23",
-   "pdf": "https://assets.publishing.service.gov.uk/media/6b2bdd9f337626e2f3df8d95/Pollinator_Action_Plan_2026_to_2031.pdf",
-   "pdf_label": "Pollinator Action Plan 2026 to 2031 (PDF)",
-   "pdf_size": 262730,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Independent review of the building safety regulatory regime: call for evidence",
-   "sum": "We are seeking views on and experiences of the building safety regulatory regime introduced under the Building Safety Act 2022.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Ministry of Housing, Communities and Local Government",
-   "link": "https://www.gov.uk/government/calls-for-evidence/independent-review-of-the-building-safety-regulatory-regime-call-for-evidence",
-   "first_seen": "2026-12-07",
-   "pdf_checked": true,
-   "closes": "2027-01-17",
-   "opens": "2026-12-07"
-  },
-  {
-   "id": "govuk:/government/publications/fair-work-agency-enforcement-policy-statement",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Fair Work Agency: enforcement policy statement",
-   "sum": "The regulatory tools and guiding structures utilised by the Fair Work Agency to enforce labour market legislation within its remit.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Department for Business, Innovation, Science and Trade, Fair Work Agency",
-   "link": "https://www.gov.uk/government/publications/fair-work-agency-enforcement-policy-statement",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Improving the management of heavy goods vehicle (HGV) movements: Short Straits and elsewhere",
-   "sum": "Seeks evidence on improving heavy goods vehicles (HGVs) management on the strategic road network, focusing on Short Straits journeys during disruptions and opportunities to provide benefits in Kent.",
-   "tags": [
-    "30.1",
-    "51.3"
-   ],
-   "src": "GOV.UK · Department for Transport",
-   "link": "https://www.gov.uk/government/calls-for-evidence/improving-the-management-of-heavy-goods-vehicle-hgv-movements-short-straits-and-elsewhere",
-   "first_seen": "2026-12-23",
-   "pdf_checked": true,
-   "closes": "2027-02-24",
-   "opens": "2026-12-23"
-  },
-  {
-   "id": "govuk:/government/publications/approved-premises-inspection-response-letters-and-action-plans",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-23",
-   "extent": "UK",
-   "title": "Approved premises inspection response letters and action plans",
-   "sum": "HMPPS action plans and response letters in response to HM Inspectorate of Probation’s (HMIP’s) inspections of approved premises.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
-   "link": "https://www.gov.uk/government/publications/approved-premises-inspection-response-letters-and-action-plans",
-   "first_seen": "2026-12-23",
-   "pdf": "https://assets.publishing.service.gov.uk/media/697b1c5a3c71d838df6bd430/Ascot_House_Approved_Premises_-_inspection_response_letter_-_Jan_2026.pdf",
-   "pdf_label": "Ascot House Approved Premises inspection response letter - Jan 2026 (PDF)",
-   "pdf_size": 114801,
-   "pdf_more": 20,
    "pdf_checked": true
   },
   {
@@ -10541,23 +11313,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-22",
-   "extent": "UK",
-   "title": "Report Pillar 2 top-up taxes: service availability and issues",
-   "sum": "Check the availability and any issues affecting the Report Pillar 2 top-up taxes service.",
-   "tags": [
-    "20.1"
-   ],
-   "src": "GOV.UK · HM Revenue & Customs",
-   "link": "https://www.gov.uk/government/publications/report-pillar-2-top-up-taxes-service-availability-and-issues",
-   "first_seen": "2026-11-10",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/guidance/apply-for-a-manual-release-of-certain-plant-animal-and-food-products",
    "kind": "guidance",
    "level": "uk",
@@ -12804,24 +13559,6 @@
    "first_seen": "2026-12-21"
   },
   {
-   "id": "leg:uksi/2026/1366/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-21",
-   "extent": "UK",
-   "title": "The Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) (Amendment) Order 2026",
-   "sum": "This Order amends the Protection of Military Remains Act 1986 (Designation of Vessels and Controlled Sites) Order 2026 (“the Order”).",
-   "tags": [
-    "55.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1366/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1366/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "bill:4346",
    "kind": "law",
    "level": "uk",
@@ -13350,27 +14087,6 @@
    "src": "GOV.UK · Veterinary Medicines Directorate",
    "link": "https://www.gov.uk/guidance/apply-to-change-a-veterinary-marketing-authorisation-or-homeopathic-remedy",
    "first_seen": "2026-12-10",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-21",
-   "extent": "UK",
-   "title": "Common land notices and decisions published in 2023, 2024, 2025 and 2026",
-   "sum": "Hearing and inquiry notices and decisions for common land applications in 2023, 2024 2025 and 2026",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Planning Inspectorate",
-   "link": "https://www.gov.uk/guidance/common-land-notices-and-decisions-published-in-2023-2024-and-2025",
-   "first_seen": "2026-10-09",
-   "pdf": "https://assets.publishing.service.gov.uk/media/65784995254aaa000d050afc/COM_3294347_Redhill___Earlswood_Decision_12-12-23.pdf",
-   "pdf_label": "COM 3294347 Redhill & Earlswood Decision 12-12-23 (PDF)",
-   "pdf_size": 244431,
-   "pdf_more": 3,
    "pdf_checked": true
   },
   {
@@ -13980,23 +14696,6 @@
    "pdf_label": "Private Parking Code of Practice (PDF)",
    "pdf_size": 602669,
    "pdf_more": 1,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/teacher-misconduct-attend-a-professional-conduct-panel-hearing-or-meeting",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-21",
-   "extent": "UK",
-   "title": "Teacher misconduct: attend a professional conduct panel hearing or meeting",
-   "sum": "Forthcoming professional conduct panel hearings and meetings and how to attend a hearing as an observer.",
-   "tags": [
-    "37.1"
-   ],
-   "src": "GOV.UK · Teaching Regulation Agency",
-   "link": "https://www.gov.uk/guidance/teacher-misconduct-attend-a-professional-conduct-panel-hearing-or-meeting",
-   "first_seen": "2026-10-05",
    "pdf_checked": true
   },
   {
@@ -17629,24 +18328,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/guidance/the-verne-prison",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "The Verne Prison",
-   "sum": "The Verne is a prison on the Isle of Portland, Dorset, for men convicted of a sex offence.",
-   "tags": [
-    "8.9",
-    "10.1"
-   ],
-   "src": "GOV.UK · HM Prison and Probation Service, Ministry of Justice",
-   "link": "https://www.gov.uk/guidance/the-verne-prison",
-   "first_seen": "2026-12-09",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/guidance/browse-our-transport-statistics",
    "kind": "guidance",
    "level": "uk",
@@ -18332,23 +19013,6 @@
    "src": "GOV.UK · Rural Payments Agency",
    "link": "https://www.gov.uk/guidance/rural-payments-service-scheduled-downtime-and-technical-issues",
    "first_seen": "2026-10-05",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/planning-appeals-procedural-guide-for-appeals-relating-to-applications-dated-on-or-after-1-april-2026",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-18",
-   "extent": "UK",
-   "title": "Planning appeals: procedural guide - for appeals relating to applications dated on or after 1 April 2026",
-   "sum": "This guide outlines the new process for making an appeal to the Planning Inspectorate as a result of The Town and Country Planning (Appeals) (Written Representations Procedure) (England) (Amendment) Regulations 2026",
-   "tags": [
-    "43.1"
-   ],
-   "src": "GOV.UK · Planning Inspectorate",
-   "link": "https://www.gov.uk/guidance/planning-appeals-procedural-guide-for-appeals-relating-to-applications-dated-on-or-after-1-april-2026",
-   "first_seen": "2026-10-12",
    "pdf_checked": true
   },
   {
@@ -24208,28 +24872,6 @@
    "pdf_label": "Sanctions Notice, Russia: 6 February 2026 (PDF)",
    "pdf_size": 186060,
    "pdf_more": 31,
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-17",
-   "extent": "UK",
-   "title": "ISIL (Da’esh) and Al-Qaida: list of designations and sanctions notices",
-   "sum": "List of designated persons and notices issued about new designations, revocations, delistings and other changes to the UK Sanctions List.",
-   "tags": [
-    "23.7",
-    "7.4"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/guidance/isil-daesh-and-al-qaida-list-of-designations-and-sanctions-notices",
-   "first_seen": "2026-12-11",
-   "pdf": "https://assets.publishing.service.gov.uk/media/69a56a2ebc86a487b52c7150/Sanctions_Notice__ISIL__Da_esh__and_Al-Qaida__2_March_2026.pdf",
-   "pdf_label": "Sanctions Notice, ISIL (Da'esh) and Al-Qaida: 2 March 2026 (PDF)",
-   "pdf_size": 177080,
-   "pdf_more": 16,
    "pdf_checked": true
   },
   {
@@ -36941,23 +37583,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/government/publications/medical-devices-given-exceptional-use-authorisations",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-15",
-   "extent": "UK",
-   "title": "Medical devices given exceptional use authorisations",
-   "sum": "List of manufacturers and their medical devices granted an exemption by MHRA. The list also includes manufacturers whose exemption expired or was cancelled.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Medicines and Healthcare products Regulatory Agency",
-   "link": "https://www.gov.uk/government/publications/medical-devices-given-exceptional-use-authorisations",
-   "first_seen": "2026-10-03",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/employment-tribunal-decisions/ms-a-punton-v-the-city-of-edinburgh-council-4114979-slash-2014",
    "kind": "record",
    "level": "uk",
@@ -46042,49 +46667,6 @@
    "pdf_size": 118352,
    "pdf_more": 178,
    "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-10",
-   "extent": "UK",
-   "title": "External temporary storage facilities codes for Data Element 5/23 of the Customs Declaration Service",
-   "sum": "Find the codes which can be used in Data Element 5/23 to identify the location where the goods may be examined for an external temporary storage facility (ETSF) (Appendix 16F).",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · HM Revenue & Customs",
-   "link": "https://www.gov.uk/government/publications/external-temporary-storage-facilities-codes-for-data-element-523-of-the-customs-declaration-service",
-   "first_seen": "2026-11-16",
-   "pdf_checked": true,
-   "also": [
-    {
-     "id": "govuk:/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
-     "kind": "guidance",
-     "title": "Internal temporary storage facilities (ITSFs) codes for Data Element 5/23 of the Customs Declaration Service",
-     "src": "GOV.UK · HM Revenue & Customs",
-     "link": "https://www.gov.uk/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
-     "date": "2026-12-17"
-    },
-    {
-     "id": "govuk:/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
-     "kind": "guidance",
-     "title": "Internal temporary storage facilities (ITSFs) codes for Data Element 5/23 of the Customs Declaration Service",
-     "src": "GOV.UK · HM Revenue & Customs",
-     "link": "https://www.gov.uk/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
-     "date": "2026-12-17"
-    },
-    {
-     "id": "govuk:/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
-     "kind": "guidance",
-     "title": "Internal temporary storage facilities (ITSFs) codes for Data Element 5/23 of the Customs Declaration Service",
-     "src": "GOV.UK · HM Revenue & Customs",
-     "link": "https://www.gov.uk/government/publications/internal-temporary-storage-facilities-itsfs-codes-for-data-element-523-of-the-customs-declaration-service",
-     "date": "2026-12-17"
-    }
-   ]
   },
   {
    "id": "govuk:/government/publications/the-education-of-service-children-jsp-342",
@@ -67839,23 +68421,6 @@
    "src": "GOV.UK · Maritime and Coastguard Agency",
    "link": "https://www.gov.uk/guidance/how-to-apply-for-a-fse-for-deck-and-engineer-officers",
    "first_seen": "2026-12-03",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/government/publications/dvsa-earned-recognition-it-or-software-you-need",
-   "kind": "guidance",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-02",
-   "extent": "UK",
-   "title": "Find software and IT that works with DVSA earned recognition",
-   "sum": "Find driver and vehicle software and IT systems that can report on performance measures for the DVSA earned recognition scheme for vehicle operators.",
-   "tags": [
-    "51.3"
-   ],
-   "src": "GOV.UK · Driver and Vehicle Standards Agency",
-   "link": "https://www.gov.uk/government/publications/dvsa-earned-recognition-it-or-software-you-need",
-   "first_seen": "2026-11-13",
    "pdf_checked": true
   },
   {
