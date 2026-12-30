@@ -3,139 +3,132 @@
   "legislation.gov.uk": {
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 18,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0,
    "last_fail": "2026-10-30T08:29:47.469614+00:00"
   },
   "Bills API": {
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 40,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0,
    "last_fail": "2026-10-23T09:55:34.366072+00:00"
   },
   "GOV.UK": {
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 300,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0
   },
   "Bank holidays": {
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 26,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0
   },
   "Food Standards Agency": {
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
-   "items": 0,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "items": 2,
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0,
    "last_fail": "2026-10-04T05:46:05.359160+00:00"
   },
   "police.uk": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 1,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0
   },
   "FSA food alerts": {
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 50,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0
   },
   "Environment Agency floods": {
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 0,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0,
    "last_fail": "2026-12-29T00:56:58.089039+00:00"
   },
   "Police neighbourhood": {
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 11,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0
   },
   "The Gazette": {
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T02:25:58.880616+00:00",
    "items": 0,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0,
    "last_fail": "2026-12-19T07:43:45.897217+00:00"
   },
   "Council meetings (Modern.Gov)": {
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": false,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
    "items": 0,
-   "last_fail": "2026-12-29T22:39:56.363626+00:00",
+   "last_fail": "2026-12-30T03:26:06.862782+00:00",
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
-   "fails": 353
+   "fails": 354
   },
   "Parliament What's On": {
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "last_run": "2026-12-29T22:39:56.363626+00:00",
+   "last_run": "2026-12-30T03:26:06.862782+00:00",
    "ok": true,
    "first_run": "2026-10-03T09:04:29.078714+00:00",
-   "items": 14,
-   "last_ok": "2026-12-29T22:39:56.363626+00:00",
+   "items": 17,
+   "last_ok": "2026-12-30T03:26:06.862782+00:00",
    "fails": 0,
    "last_fail": "2026-12-26T09:42:13.403303+00:00"
   }
  },
  "runs": [
-  {
-   "at": "2026-10-04T11:15:42.375627+00:00",
-   "items": 432,
-   "failed": [
-    "Council meetings (Modern.Gov)"
-   ]
-  },
   {
    "at": "2026-10-04T11:20:30.061300+00:00",
    "items": 432,
@@ -2515,14 +2508,21 @@
    "failed": [
     "Council meetings (Modern.Gov)"
    ]
+  },
+  {
+   "at": "2026-12-30T03:26:06.862782+00:00",
+   "items": 4118,
+   "failed": [
+    "Council meetings (Modern.Gov)"
+   ]
   }
  ],
- "generated_at": "2026-12-29T22:39:56.363626+00:00",
- "items": 4111,
+ "generated_at": "2026-12-30T03:26:06.862782+00:00",
+ "items": 4118,
  "by_level": {
   "nation": 34,
-  "local": 59,
-  "uk": 4018
+  "local": 61,
+  "uk": 4023
  },
  "by_day": {
   "2029-12-26": {
@@ -2601,7 +2601,8 @@
    "local": 2
   },
   "2027-01-13": {
-   "local": 1
+   "local": 1,
+   "uk": 1
   },
   "2027-01-12": {
    "uk": 2
@@ -2629,7 +2630,8 @@
    "nation": 1
   },
   "2026-12-30": {
-   "local": 1
+   "local": 3,
+   "uk": 5
   },
   "2026-12-29": {
    "uk": 100
@@ -2682,9 +2684,6 @@
    "uk": 240,
    "nation": 1,
    "local": 2
-  },
-  "2026-12-15": {
-   "uk": 234
   }
  },
  "down": [
@@ -6793,12 +6792,12 @@
     "name": "Costa Coffee",
     "type": "Restaurant/Cafe/Canteen",
     "rating": "4",
-    "date": "2025-05-08",
+    "date": "2026-11-24",
     "addr": "12 TWINCHES LANE SLOUGH SL1 5AL",
     "postcode": "SL1 5AL",
     "lat": 51.5142974,
     "lng": -0.6214061,
-    "pending": true,
+    "pending": false,
     "scores": {
      "hygiene": 5,
      "structural": 10,
@@ -11858,16 +11857,16 @@
    "511627": {
     "name": "Lidl",
     "type": "Retailers - supermarkets/hypermarkets",
-    "rating": "5",
-    "date": "2019-01-28",
+    "rating": "4",
+    "date": "2026-11-24",
     "addr": "360 FARNHAM ROAD SLOUGH SL2 1BT",
     "postcode": "SL2 1BT",
     "lat": 51.527868,
     "lng": -0.615758,
-    "pending": true,
+    "pending": false,
     "scores": {
      "hygiene": 5,
-     "structural": 5,
+     "structural": 10,
      "management": 0
     },
     "right_to_reply": ""
@@ -20497,7 +20496,7 @@
   "slough": 292
  },
  "fsa_last_fetched": {
-  "292": "2026-12-24"
+  "292": "2026-12-30"
  },
  "fsa_history_started": {
   "292": "2026-10-03"
@@ -23952,6 +23951,16 @@
      "scores": {
       "hygiene": 5,
       "structural": 5,
+      "management": 0
+     }
+    },
+    {
+     "rating": "4",
+     "ratingDate": "2026-11-24",
+     "recorded": "2026-12-30",
+     "scores": {
+      "hygiene": 5,
+      "structural": 10,
       "management": 0
      }
     }
@@ -27797,6 +27806,16 @@
      "rating": "4",
      "ratingDate": "2025-05-08",
      "recorded": "2026-10-03",
+     "scores": {
+      "hygiene": 5,
+      "structural": 10,
+      "management": 5
+     }
+    },
+    {
+     "rating": "4",
+     "ratingDate": "2026-11-24",
+     "recorded": "2026-12-30",
      "scores": {
       "hygiene": 5,
       "structural": 10,
@@ -34083,9 +34102,9 @@
   }
  },
  "fsa_source_published": {
-  "292": "2026-12-24T00:43:24.287"
+  "292": "2026-12-30T00:36:29.707"
  },
  "fsa_source_extract_dates": {
-  "292": "2026-12-24"
+  "292": "2026-12-30"
  }
 }
