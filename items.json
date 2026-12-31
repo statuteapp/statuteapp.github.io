@@ -1,112 +1,112 @@
 {
- "generated_at": "2026-12-31T16:16:50.264285+00:00",
+ "generated_at": "2026-12-31T22:36:45.108550+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
-   "ok": true,
-   "count": 18,
-   "error": null,
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
    "last_ok": "2026-12-31T16:16:50.264285+00:00"
   },
   {
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 300,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
-   "count": 51,
+   "count": 52,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 10,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2026-12-31T16:16:50.264285+00:00",
+   "fetched_at": "2026-12-31T22:36:45.108550+00:00",
    "ok": true,
    "count": 17,
    "error": null,
-   "last_ok": "2026-12-31T16:16:50.264285+00:00"
+   "last_ok": "2026-12-31T22:36:45.108550+00:00"
   }
  ],
  "items": [
@@ -1192,6 +1192,43 @@
    "pdf_checked": true
   },
   {
+   "id": "fsaalert:FSA-PRIN-58-2026",
+   "kind": "alert",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-31",
+   "extent": "E W S",
+   "title": "Product recall: Luis Penalva recalls Chiquilin Mixed Peppercorns Grinder XL because of possible contamination with Abrus precatorius seeds",
+   "sum": "If you have bought the above product, do not eat it. Instead, return it to the store where you bought it from for a full refund. Contains Food Standards Agency data.",
+   "tags": [
+    "33.5",
+    "25.3"
+   ],
+   "src": "Food Standards Agency alerts",
+   "link": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026",
+   "who": [
+    "household"
+   ],
+   "first_seen": "2026-12-31"
+  },
+  {
+   "id": "govuk:/government/publications/home-office-register-of-forensic-pathologists-february-2013",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-31",
+   "extent": "UK",
+   "title": "Home Office register of forensic pathologists",
+   "sum": "The list of Home Office approved forensic pathologists and their practice areas.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Home Office",
+   "link": "https://www.gov.uk/government/publications/home-office-register-of-forensic-pathologists-february-2013",
+   "first_seen": "2026-12-31",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/publications/zimbabwe-country-policy-and-information-notes",
    "kind": "guidance",
    "level": "uk",
@@ -1206,11 +1243,11 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/zimbabwe-country-policy-and-information-notes",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2bee28ced9b24e634cd442/ZWE_CPIN_Opposition_to_the_government.pdf",
    "pdf_label": "Country policy and information note: opposition to the government, Zimbabwe, December 2026 (PDF)",
    "pdf_size": 1506013,
-   "pdf_more": 2
+   "pdf_more": 2,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/powers-and-operational-procedure-caseworker-guidance",
@@ -1228,11 +1265,11 @@
    "src": "GOV.UK · UK Visas and Immigration, Immigration Enforcement",
    "link": "https://www.gov.uk/government/publications/powers-and-operational-procedure-caseworker-guidance",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6981ffc919d3abdb495f3774/Advertising_unlawful_immigration_services_online.pdf",
    "pdf_label": "Advertising unlawful immigration services online (PDF)",
    "pdf_size": 198630,
-   "pdf_more": 28
+   "pdf_more": 28,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/maritime-and-coastguard-agency-privacy-notices",
@@ -1300,10 +1337,10 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/access-to-public-funds-within-family-private-life-and-hong-kong-bno-routes",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b366766a446f42aadd3dd59/Permitting_access_to_public_funds__1_.pdf",
    "pdf_label": "Permitting access to public funds (PDF)",
-   "pdf_size": 396270
+   "pdf_size": 396270,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/improvements-to-administrative-review-processing-times",
@@ -1655,10 +1692,10 @@
    "src": "GOV.UK · The Adjudicator’s Office",
    "link": "https://www.gov.uk/government/publications/adjudicators-office-service-level-agreement-with-the-home-office",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2bc1d8cfa49399072c654f/Windrush_Compensation_Scheme_SLA_23.12.2026.pdf",
    "pdf_label": "Service Level Agreement for the provision of independent review services for Home Office, Windrush Compensation Scheme by the Adjudicator’s Office (PDF)",
-   "pdf_size": 327653
+   "pdf_size": 327653,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/ceased-or-suspended-authorised-corporate-service-providers-acsps",
@@ -1960,6 +1997,23 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/foreign-travel-advice/palestine",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-31",
+   "extent": "UK",
+   "title": "Palestine travel advice",
+   "sum": "",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/palestine",
+   "first_seen": "2026-10-27",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/publications/life-sciences-healthcare-goals",
    "kind": "update",
    "level": "uk",
@@ -2190,9 +2244,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/a-gennard-v-griff-agriculture-ltd-in-voluntary-liquidation-6006407-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b365dbf1825cd19aaf7103a/6006407.2025__Ashley_Gennard_v_Griff_Agriculture_Ltd__In_voluntary_liquidation_.pdf",
-   "pdf_label": "A Gennard v Griff Agriculture Ltd (In Voluntary Liquidation): 6006407/2025 - Strike Out (PDF)"
+   "pdf_label": "A Gennard v Griff Agriculture Ltd (In Voluntary Liquidation): 6006407/2025 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/f-beraki-v-top-tier-staff-ltd-6023262-slash-2024",
@@ -2209,9 +2263,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/f-beraki-v-top-tier-staff-ltd-6023262-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b365bfc1825cd19aaf71039/Fitsum_Beraki_v_Top_Tier_Staff_LTD_6023262_2024_.pdf",
-   "pdf_label": "F Beraki v Top Tier Staff Ltd: 6023262/2024 - Strike Out (PDF)"
+   "pdf_label": "F Beraki v Top Tier Staff Ltd: 6023262/2024 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-t-o-connor-v-d-mccains-racing-ltd-6016034-slash-2025",
@@ -2228,9 +2282,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-t-o-connor-v-d-mccains-racing-ltd-6016034-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b365a33e3205dbf74fe2981/Tadhg_O_Connor_v_D_McCains_Racing_Ltd_6016034-2025.pdf",
-   "pdf_label": "Mr T O Connor v D McCains Racing Ltd: 6016034/2025 - Strike Out (PDF)"
+   "pdf_label": "Mr T O Connor v D McCains Racing Ltd: 6016034/2025 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-f-p-wandji-mboungueng-v-severn-trent-plc-and-others-1306955-slash-2023",
@@ -2247,10 +2301,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-f-p-wandji-mboungueng-v-severn-trent-plc-and-others-1306955-slash-2023",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/65cf5c550f4eb10011a9817e/Mr_F_P_Wandji_Mboungueng_V_Severn_Trent_Water_LTD_1306955_2023_-_Strike_Out_Judgement_.pdf",
    "pdf_label": "Mr F P Wandji Mboungueng v Severn Trent plc and others: 1306955/2023 - Judgment (PDF)",
-   "pdf_more": 3
+   "pdf_more": 3,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/miss-d-gamage-v-aspire-people-ltd-6005253-slash-2025",
@@ -2267,9 +2321,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/miss-d-gamage-v-aspire-people-ltd-6005253-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b365767a446f42aadd3dd51/Danielle_Gamage_v_Aspire_People_Limited_6005253.2025.pdf",
-   "pdf_label": "Miss D Gamage v Aspire People Ltd: 6005253/2025 - Dismissal (PDF)"
+   "pdf_label": "Miss D Gamage v Aspire People Ltd: 6005253/2025 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/n-bouzid-v-verisure-services-uk-ltd-1308699-slash-2023",
@@ -2286,10 +2340,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/n-bouzid-v-verisure-services-uk-ltd-1308699-slash-2023",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6ab12c5d4c0f475de0a66ac6/Nabil_Bouzid_v_Verisure_Services__UK__Limited_-_1308699.2023_-_Judgment.pdf",
    "pdf_label": "N Bouzid v Verisure Services (UK) Ltd: 1308699/2023 - Judgment (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/h-franklin-v-david-lloyd-leisure-ltd-6017352-slash-2025",
@@ -2306,10 +2360,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/h-franklin-v-david-lloyd-leisure-ltd-6017352-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3649981825cd19aaf71033/H_Franklin_v_David_Lloyd_Leisure_Limited_6017352.2025.pdf",
    "pdf_label": "H Franklin v David Lloyd Leisure Ltd: 6017352/2025 - Strike Out (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mrs-n-khan-v-the-nightingale-group-ltd-6011507-slash-2025",
@@ -2326,9 +2380,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-n-khan-v-the-nightingale-group-ltd-6011507-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3646151825cd19aaf71032/Neelam_Khan_v_The_Nightingale_Group_Ltd_6011507.2025.pdf",
-   "pdf_label": "Mrs N Khan v The Nightingale Group Ltd: 6011507/2025 - Judgment (PDF)"
+   "pdf_label": "Mrs N Khan v The Nightingale Group Ltd: 6011507/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/deep-drilling-screening-directions-2026",
@@ -2366,9 +2420,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-h-ali-v-options-for-care-ltd-6021885-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3640c9a446f42aadd3dd50/Haider_Ali_v_Options_for_care_limited_6021886.2024.pdf",
-   "pdf_label": "Mr H Ali v Options for Care Ltd: 6021885/2024 - Judgment (PDF)"
+   "pdf_label": "Mr H Ali v Options for Care Ltd: 6021885/2024 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-b-andrascik-v-the-co-operative-group-6014978-slash-2025",
@@ -2405,10 +2459,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-s-endsor-v-university-hospitals-of-derby-and-burton-nhs-foundation-trust-6010801-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6a832a5892ec93e1e0329ab5/Mrs_S_Endsor_v_University_Hospitals_of_Derby_and_Burton_NHS_Foundation_Trust_6010801.2024_Written_Reasons.pdf",
    "pdf_label": "Mrs S Endsor v University Hospitals of Derby and Burton NHS Foundation Trust: 6010801/2024 - Judgment with Reasons (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-p-mcmullan-v-man-truck-and-bus-uk-ltd-6041489-slash-2025",
@@ -2425,9 +2479,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-p-mcmullan-v-man-truck-and-bus-uk-ltd-6041489-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351954e3205dbf74fe2920/6041489.2025_Mr_P_McMullan_-v-_MAN_Truck___Bus_UK_Limited_Reasons.pdf",
-   "pdf_label": "Mr P McMullan v MAN Truck & Bus UK Ltd: 6041489/2025 - Judgment with Reasons (PDF)"
+   "pdf_label": "Mr P McMullan v MAN Truck & Bus UK Ltd: 6041489/2025 - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/c-littler-v-marks-and-spencer-plc-6029888-slash-2025",
@@ -2444,9 +2498,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/c-littler-v-marks-and-spencer-plc-6029888-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351858e3205dbf74fe291f/6029888.2025_Charlotte_Littler_v_Marks___Spencer_Plc_Judgment.pdf",
-   "pdf_label": "C Littler v Marks & Spencer plc: 6029888/2025 - Dismissal (PDF)"
+   "pdf_label": "C Littler v Marks & Spencer plc: 6029888/2025 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-r-hawley-v-nottingham-trent-university-6047393-slash-2025",
@@ -2463,9 +2517,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-r-hawley-v-nottingham-trent-university-6047393-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b35174c783c967acaf70fd3/6047393.2025_Mr_Robert_Hawley_-v-_Nottingham_Trent_University_Judgment_and_Reasons.pdf",
-   "pdf_label": "Mr R Hawley v Nottingham Trent University: 6047393/2025 - Reserved Judgment (PDF)"
+   "pdf_label": "Mr R Hawley v Nottingham Trent University: 6047393/2025 - Reserved Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/ms-a-robertson-v-supply-chain-coordination-ltd-6019645-slash-2025",
@@ -2482,9 +2536,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/ms-a-robertson-v-supply-chain-coordination-ltd-6019645-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351576e3205dbf74fe2915/6019645.2025_Ms_A_Robertson_-v-_Supply_Chain_Coordination_Limited_Judgment_and_Reasons.pdf",
-   "pdf_label": "Ms A Robertson v Supply Chain Coordination Ltd: 6019645/2025 - Judgment with Reasons (PDF)"
+   "pdf_label": "Ms A Robertson v Supply Chain Coordination Ltd: 6019645/2025 - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/l-chapman-v-dr-ghosh-and-partners-t-slash-a-alvaston-medical-centre-6027773-slash-2025",
@@ -2501,9 +2555,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/l-chapman-v-dr-ghosh-and-partners-t-slash-a-alvaston-medical-centre-6027773-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351419783c967acaf70fd2/6027773.2025_-_Laura_Chapman_-v-_Dr_Ghosh_and_Partners_t.a_Alvaston_Medical_Centre_Judgment.pdf",
-   "pdf_label": "L Chapman v Dr Ghosh and Partners T/a Alvaston Medical Centre: 6027773/2025 - Judgment (PDF)"
+   "pdf_label": "L Chapman v Dr Ghosh and Partners T/a Alvaston Medical Centre: 6027773/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/u-mansoor-v-rivershop-ltd-6029710-slash-2025",
@@ -2520,9 +2574,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/u-mansoor-v-rivershop-ltd-6029710-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351bf8783c967acaf70fe0/Uthmaan_Mansoor_v_RIVERSHOP_LTD_60297102025._judgment.pdf",
-   "pdf_label": "U Mansoor v Rivershop Ltd: 6029710/2025 - Judgment (PDF)"
+   "pdf_label": "U Mansoor v Rivershop Ltd: 6029710/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/p-eliboh-v-st-anns-hospital-barnet-enfield-and-haringey-mental-health-trust-6001682-slash-2025",
@@ -2540,9 +2594,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/p-eliboh-v-st-anns-hospital-barnet-enfield-and-haringey-mental-health-trust-6001682-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3524f51825cd19aaf70ff3/Patience_Eliboh_v_St_Ann_s_Hospital__Barnet_Enfield_and_Haringey_Mental_Health_Trust_6001682-2025_Judgment.pdf",
-   "pdf_label": "P Eliboh v St Ann's Hospital, Barnet Enfield and Haringey Mental Health Trust: 6001682/2025 - Rule 22 (PDF)"
+   "pdf_label": "P Eliboh v St Ann's Hospital, Barnet Enfield and Haringey Mental Health Trust: 6001682/2025 - Rule 22 (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-m-batanga-v-tangent-international-ltd-and-sapphire-dnp-ltd-6018220-slash-2024-and-6018222-slash-2024",
@@ -2559,9 +2613,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-m-batanga-v-tangent-international-ltd-and-sapphire-dnp-ltd-6018220-slash-2024-and-6018222-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352303a446f42aadd3dd12/Mr_M_Batanga_v_Tangent_International_Ltd_and_Others-_6018220-2024_and_Others-Judgment.pdf",
-   "pdf_label": "Mr M Batanga v Tangent International Ltd and Sapphire DNP Ltd: 6018220/2024 and 6018222/2024 - Dismissal (PDF)"
+   "pdf_label": "Mr M Batanga v Tangent International Ltd and Sapphire DNP Ltd: 6018220/2024 and 6018222/2024 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/s-roy-v-bridging-sparks-solutions-ltd-6002064-slash-2026",
@@ -2578,9 +2632,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/s-roy-v-bridging-sparks-solutions-ltd-6002064-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34f08d1825cd19aaf70fc3/Simon_Roy_v_Bridging_Sparks_Solutions_Limited_-_6002064_2026_.pdf",
-   "pdf_label": "S Roy v Bridging Sparks Solutions Ltd: 6002064/2026 - Judgment (PDF)"
+   "pdf_label": "S Roy v Bridging Sparks Solutions Ltd: 6002064/2026 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/l-rebello-v-metroline-west-ltd-6036217-slash-2025",
@@ -2597,9 +2651,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/l-rebello-v-metroline-west-ltd-6036217-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3526f8783c967acaf70ffc/Luis_Rebello_v_Metroline_West_Limited_6036217-2025_Judgment.pdf",
-   "pdf_label": "L Rebello v Metroline West Ltd: 6036217/2025 - Judgment with Reasons (PDF)"
+   "pdf_label": "L Rebello v Metroline West Ltd: 6036217/2025 - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mrs-k-e-england-v-basildon-borough-council-6018517-slash-2026",
@@ -2616,9 +2670,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-k-e-england-v-basildon-borough-council-6018517-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34ef11783c967acaf70fbd/Mrs_K_E_England_v_Basildon_Brough_Council_-_6018517_2026_-_Judgment.pdf",
-   "pdf_label": "Mrs K E England v Basildon Borough Council: 6018517/2026 - Judgment on Liability and Remedy (PDF)"
+   "pdf_label": "Mrs K E England v Basildon Borough Council: 6018517/2026 - Judgment on Liability and Remedy (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-s-mahmood-v-cobalt-ground-solutions-ltd-6014405-slash-2025",
@@ -2635,9 +2689,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-s-mahmood-v-cobalt-ground-solutions-ltd-6014405-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352db1ea891d5e9ffe293f/Mr_S_Mahmood_v_Cobalt_Ground_Solutions_Limited_6014405.2025_Judgment_.pdf",
-   "pdf_label": "Mr S Mahmood v Cobalt Ground Solutions Ltd: 6014405/2025 - Dismissal (PDF)"
+   "pdf_label": "Mr S Mahmood v Cobalt Ground Solutions Ltd: 6014405/2025 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-v-ekwueme-v-vital-healthcare-services-ltd-6008963-slash-2025",
@@ -2654,9 +2708,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-v-ekwueme-v-vital-healthcare-services-ltd-6008963-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352f37783c967acaf71006/Mr_V_Ekwueme_v_Vital_Healthcare_Services_Limited_6008963-2025_judgment.pdf",
-   "pdf_label": "Mr V Ekwueme v Vital Healthcare Services Ltd: 6008963/2025 - Dismissal (PDF)"
+   "pdf_label": "Mr V Ekwueme v Vital Healthcare Services Ltd: 6008963/2025 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-d-cobb-v-southend-on-sea-city-council-3201126-slash-2024",
@@ -2673,10 +2727,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-d-cobb-v-southend-on-sea-city-council-3201126-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6a6b108bcceb23e8678976d5/Daniel_Cobb_v_Southend_on_Sea_City_Council__3201126._2024_.pdf",
    "pdf_label": "Mr D Cobb v Southend on Sea City Council: 3201126/2024 - Judgment (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/d-tomlinson-v-hays-specialist-recruitment-ltd-1811393-slash-2024",
@@ -2693,9 +2747,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/d-tomlinson-v-hays-specialist-recruitment-ltd-1811393-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b350fa9e3205dbf74fe2912/D_Tomlinson_v_Hays_Specialist_Recruitment_Ltd_-Judgment_1811393.2024.pdf",
-   "pdf_label": "D Tomlinson v Hays Specialist Recruitment Ltd: 1811393/2024 - Strike Out (PDF)"
+   "pdf_label": "D Tomlinson v Hays Specialist Recruitment Ltd: 1811393/2024 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/news/professor-francis-livens-honoured-with-cbe-by-his-majesty-the-king",
@@ -2730,10 +2784,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/ms-v-edmondson-v-northumbria-healthcare-nhs-foundation-trust-2501339-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6a7de8ca1f783fe89daaa2bf/2501339-2024_Ms_V_Edmondson_v_Northumbria_Healthcare_NHS_Foundation_Trust__Judgement.pdf",
    "pdf_label": "Ms V Edmondson v Northumbria Healthcare NHS Foundation Trust: 2501339/2024 - Judgment (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/m-green-v-warburtons-ltd-6024845-slash-2025",
@@ -2750,9 +2804,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/m-green-v-warburtons-ltd-6024845-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b353351a446f42aadd3dd2b/Marie_Green_v_Warburtons_Limited_6024845.2025_PPH_Judgment.pdf",
-   "pdf_label": "M Green v Warburtons Ltd: 6024845/2025 - Preliminary (PDF)"
+   "pdf_label": "M Green v Warburtons Ltd: 6024845/2025 - Preliminary (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-w-eberhardt-v-guildford-borough-council-3310890-slash-2023",
@@ -2769,9 +2823,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-w-eberhardt-v-guildford-borough-council-3310890-slash-2023",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34eee8bacb43d6dfd3dcd3/Mr_W_Eberhardt_v_Guildford_Borough_Council_3310890.2023_Reserved_Judgment_.pdf",
-   "pdf_label": "Mr W Eberhardt v Guildford Borough Council: 3310890/2023 - Reserved Judgment (PDF)"
+   "pdf_label": "Mr W Eberhardt v Guildford Borough Council: 3310890/2023 - Reserved Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/j-ndombasi-v-west-hertfordshire-teaching-hospitals-nhs-trust-3300270-slash-2026",
@@ -2789,9 +2843,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/j-ndombasi-v-west-hertfordshire-teaching-hospitals-nhs-trust-3300270-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3500161825cd19aaf70fd1/Joseph_Ndombasi_v_West_Hertfordshire_Teaching_Hospitals_NHS_Trust_3300270-2026_Judgment.pdf",
-   "pdf_label": "J Ndombasi v West Hertfordshire Teaching Hospitals NHS Trust: 3300270/2026 - Strike Out (PDF)"
+   "pdf_label": "J Ndombasi v West Hertfordshire Teaching Hospitals NHS Trust: 3300270/2026 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/t-giles-v-oxford-academy-of-management-ltd-6044970-slash-2025",
@@ -2808,9 +2862,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/t-giles-v-oxford-academy-of-management-ltd-6044970-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34fed01825cd19aaf70fcf/T_Giles_v_Oxford_Academy_of_Management_Limited_6044970-2025_judgment.pdf",
-   "pdf_label": "T Giles v Oxford Academy of Management Ltd: 6044970/2025 - Judgment (PDF)"
+   "pdf_label": "T Giles v Oxford Academy of Management Ltd: 6044970/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/j-lloyd-v-canny-clever-it-service-centres-ltd-6046540-slash-2025",
@@ -2827,9 +2881,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/j-lloyd-v-canny-clever-it-service-centres-ltd-6046540-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352ba9e3205dbf74fe2948/Joseph_Lloyd_v_Canny_Clever_IT_Service_Centres_Limited_6046540-2025_judgment.pdf",
-   "pdf_label": "J Lloyd v Canny Clever IT Service Centres Ltd: 6046540/2025 - Dismissal (PDF)"
+   "pdf_label": "J Lloyd v Canny Clever IT Service Centres Ltd: 6046540/2025 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/c-j-a-white-v-tcc-2018-ltd-6034354-slash-2025",
@@ -2846,9 +2900,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/c-j-a-white-v-tcc-2018-ltd-6034354-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3518691825cd19aaf70fde/Cory_John_Aston_White_v_TCC_2018_Limited-_Judgment.pdf",
-   "pdf_label": "C J A White v TCC 2018 Ltd: 6034354/2025 - Judgment (PDF)"
+   "pdf_label": "C J A White v TCC 2018 Ltd: 6034354/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/a-hughes-v-pacifica-appliance-services-ltd-6022182-slash-2025",
@@ -2884,9 +2938,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/dr-m-chatukuta-v-maximus-uk-services-ltd-3304466-slash-2024-and-3305147-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b350dfae3205dbf74fe2911/Dr_Mitchel_Chatukuta_v_Maximus_UK_Services_Limited_3304466.2024___other_FMH_Judgment.pdf",
-   "pdf_label": "Dr M Chatukuta v Maximus UK Services Ltd: 3304466/2024 and 3305147/2024 - Judgment (PDF)"
+   "pdf_label": "Dr M Chatukuta v Maximus UK Services Ltd: 3304466/2024 and 3305147/2024 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-b-harrington-v-bpms02-ltd-6019096-slash-2024",
@@ -2903,9 +2957,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-b-harrington-v-bpms02-ltd-6019096-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351122bacb43d6dfd3dcde/Mr_B_Harrington_v_BPMS02_Limited_6019096-2024_Judgment.pdf",
-   "pdf_label": "Mr B Harrington v BPMS02 Ltd: 6019096/2024 - Rule 22 (PDF)"
+   "pdf_label": "Mr B Harrington v BPMS02 Ltd: 6019096/2024 - Rule 22 (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-k-bennett-v-the-central-strapping-company-ltd-6032417-slash-2025",
@@ -2922,9 +2976,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-k-bennett-v-the-central-strapping-company-ltd-6032417-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351037bacb43d6dfd3dcdd/Mr_K_Bennett_v_The_Central_Strapping_Company_Limited_6032417.2025_Judgment_.pdf",
-   "pdf_label": "Mr K Bennett v The Central Strapping Company Ltd: 6032417/2025 - Judgment (PDF)"
+   "pdf_label": "Mr K Bennett v The Central Strapping Company Ltd: 6032417/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/d-scibetta-v-cambridgeshire-and-peterborough-nhs-foundation-trust-6018322-slash-2025",
@@ -2942,9 +2996,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/d-scibetta-v-cambridgeshire-and-peterborough-nhs-foundation-trust-6018322-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351367bacb43d6dfd3dce0/Dianna_Scibetta_v_Cambridgeshire_and_Peterborough_NHS_Foundation_Trust_6018322_2025_RESERVED_JUDGMENT.pdf",
-   "pdf_label": "D Scibetta v Cambridgeshire and Peterborough NHS Foundation Trust: 6018322/2025 - Reserved Judgment (PDF)"
+   "pdf_label": "D Scibetta v Cambridgeshire and Peterborough NHS Foundation Trust: 6018322/2025 - Reserved Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/i-bilal-v-bristol-laboratories-ltd-6043611-slash-2025",
@@ -2961,9 +3015,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/i-bilal-v-bristol-laboratories-ltd-6043611-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351547ea891d5e9ffe2912/Ismail_Bilal_v_Bristol_Laboratories_LTD_6043611_2025_Judgment.pdf",
-   "pdf_label": "I Bilal v Bristol Laboratories Ltd: 6043611/2025 - Partial Strike Out (PDF)"
+   "pdf_label": "I Bilal v Bristol Laboratories Ltd: 6043611/2025 - Partial Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/ms-c-reay-v-ms-r-miguel-6013348-slash-2026",
@@ -2980,9 +3034,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/ms-c-reay-v-ms-r-miguel-6013348-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3522e8ea891d5e9ffe2927/Ms_C_Reay_v_Ms_R_Miguel_6013348_2026_Judgment.pdf",
-   "pdf_label": "Ms C Reay v Ms R Miguel: 6013348/2026 - Judgment with Reasons (PDF)"
+   "pdf_label": "Ms C Reay v Ms R Miguel: 6013348/2026 - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-a-padfield-v-aquevo-ltd-3303724-slash-2025",
@@ -2999,10 +3053,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-a-padfield-v-aquevo-ltd-3303724-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6aa02f18c5796a7a179c6486/Mr_A_Padfield_v_Aquevo_Limited-_3303724-2025-Judgment.pdf",
    "pdf_label": " Mr A Padfield v Aquevo Ltd: 3303724/2025 - Judgment (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/ms-d-teye-v-the-woodlands-school-and-milton-keynes-council-6032827-slash-2025",
@@ -3020,9 +3074,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/ms-d-teye-v-the-woodlands-school-and-milton-keynes-council-6032827-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b33e6591825cd19aaf70f9c/Ms_Diana_Teye_v_The_Woodlands_School___other_6032827.2025_Judgment_.pdf",
-   "pdf_label": "Ms D Teye v The Woodlands School and Milton Keynes Council: 6032827/2025 - Dismissal (PDF)"
+   "pdf_label": "Ms D Teye v The Woodlands School and Milton Keynes Council: 6032827/2025 - Dismissal (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-f-yousafzai-v-sainsburys-and-others-6013963-slash-2026-and-others",
@@ -3039,9 +3093,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-f-yousafzai-v-sainsburys-and-others-6013963-slash-2026-and-others",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3513c7a446f42aadd3dcf4/Mr_F_Yousafzai_-vs-_Sainsbury_s___12_others_-_6013963.2026___12_others_-_Judgment.pdf",
-   "pdf_label": "Mr F Yousafzai v Sainsbury’s and Others: 6013963/2026 and Others - Judgment (PDF)"
+   "pdf_label": "Mr F Yousafzai v Sainsbury’s and Others: 6013963/2026 and Others - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/dr-r-banerjee-v-perspectum-ltd-and-perspectum-group-ltd-3308023-slash-2025",
@@ -3058,10 +3112,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/dr-r-banerjee-v-perspectum-ltd-and-perspectum-group-ltd-3308023-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/69df7903f5069cdc54868814/Dr_R_Banerjee_v_Perspectum_Limited_and_Others-3308023-2025-Judgment.pdf",
    "pdf_label": "Dr R Banerjee v Perspectum Ltd and Perspectum Group Ltd: 3308023/2025 - Interim Relief (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/n-clifford-v-ridge-house-residential-home-ltd-in-creditors-voluntary-liquidation-6027099-slash-2025",
@@ -3078,9 +3132,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/n-clifford-v-ridge-house-residential-home-ltd-in-creditors-voluntary-liquidation-6027099-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3512f1ea891d5e9ffe2911/Nula_Clifford_-vs-_Ridge_House_Residential_Home_Limited__in_Creditors__Voluntary_Liquidation__-_6027099.2025_-_Judgment.pdf",
-   "pdf_label": "N Clifford v Ridge House Residential Home Ltd (in Creditors’ Voluntary Liquidation): 6027099/2025 - Judgment (PDF)"
+   "pdf_label": "N Clifford v Ridge House Residential Home Ltd (in Creditors’ Voluntary Liquidation): 6027099/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mrs-d-haggerstone-v-serco-ltd-6015951-slash-2025",
@@ -3097,10 +3151,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-d-haggerstone-v-serco-ltd-6015951-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6abe1abb943e890cb55e5da0/Mrs_Deborah_Haggerstone_-vs-_Serco_Limited_-_6015951.2025_-_Judgment.pdf",
    "pdf_label": "Mrs D Haggerstone v Serco Ltd: 6015951/2025 - Judgment (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/ms-k-titcomb-and-others-v-rovco-ltd-in-creditors-voluntary-liquidation-and-the-secretary-of-state-for-business-and-trade-1402085-slash-2025-and-others",
@@ -3117,9 +3171,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/ms-k-titcomb-and-others-v-rovco-ltd-in-creditors-voluntary-liquidation-and-the-secretary-of-state-for-business-and-trade-1402085-slash-2025-and-others",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3507c9e3205dbf74fe290e/MS_K_TITCOMB_AND_122_OTHERS_-vs-_1._ROVCO_LTD__IN_CREDITOR_S_VOLUNTARY_LIQUIDATION____2._THE_SECRETARY_OF_STATE_FOR_BUSINESS_AND_TRADE_-_1402085.2025___122_others_-_Judgment.pdf",
-   "pdf_label": "Ms K Titcomb And Others v Rovco Ltd (In Creditor's Voluntary Liquidation) and The Secretary Of State For Business And Trade: 1402085/2025 and Others - Judgment with Reasons (PDF)"
+   "pdf_label": "Ms K Titcomb And Others v Rovco Ltd (In Creditor's Voluntary Liquidation) and The Secretary Of State For Business And Trade: 1402085/2025 and Others - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/s-galbraith-v-cambridge-classics-ltd-3315485-slash-2022",
@@ -3136,9 +3190,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/s-galbraith-v-cambridge-classics-ltd-3315485-slash-2022",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352cafea891d5e9ffe293e/Stuart_Galbraith_V_Cambridge_Classics_Limited__3315485.2022_Strike_out_Judgment_.pdf",
-   "pdf_label": "S Galbraith v Cambridge Classics Ltd: 3315485/2022 - Strike Out (PDF)"
+   "pdf_label": "S Galbraith v Cambridge Classics Ltd: 3315485/2022 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-n-bennetta-v-isg-construction-ltd-in-administration-and-secretary-of-state-for-business-and-trade-6016104-slash-2026",
@@ -3155,9 +3209,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-n-bennetta-v-isg-construction-ltd-in-administration-and-secretary-of-state-for-business-and-trade-6016104-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34fb8fbacb43d6dfd3dcd5/Neil_Bennetta_v_ISG_Construction_Limited__In_Administration____1_Other_-_6016104_2026_-_Judgment__16.12.26.pdf",
-   "pdf_label": "Mr N Bennetta v ISG Construction Ltd (In Administration) and Secretary of State for Business and Trade: 6016104/2026 - Judgment with Reasons (PDF)"
+   "pdf_label": "Mr N Bennetta v ISG Construction Ltd (In Administration) and Secretary of State for Business and Trade: 6016104/2026 - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mrs-t-wild-v-sales-group-support-and-others-6006261-slash-2024",
@@ -3174,10 +3228,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-t-wild-v-sales-group-support-and-others-6006261-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6867a965fe1a249e937cbcb4/Mrs_T_Wild_v_Sales_Group_Support_and_others_6006261_2024_PPH_Judgment.pdf",
    "pdf_label": "Mrs T Wild v Sales Group Support and Others: 6006261/2024 - Strike Out  (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/g-hines-v-rsc-norfolk-ltd-6001249-slash-2026",
@@ -3194,9 +3248,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/g-hines-v-rsc-norfolk-ltd-6001249-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352a971825cd19aaf71003/Gillian_Hines_V_RSC_Norfolk_LTD_6001249.2026_R22_Judgment_.pdf",
-   "pdf_label": "G Hines v RSC Norfolk Ltd: 6001249/2026 - Rule 22 (PDF)"
+   "pdf_label": "G Hines v RSC Norfolk Ltd: 6001249/2026 - Rule 22 (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/m-kwesie-v-willowbrook-healthcare-ltd-6015000-slash-2025",
@@ -3213,9 +3267,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/m-kwesie-v-willowbrook-healthcare-ltd-6015000-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352886783c967acaf71000/Mavis_Kwesie_V_Willowbrook_Healthcare_Limited_6015000.2025_Judgment_.pdf",
-   "pdf_label": "M Kwesie v Willowbrook Healthcare Ltd: 6015000/2025 - Judgment (PDF)"
+   "pdf_label": "M Kwesie v Willowbrook Healthcare Ltd: 6015000/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-n-aslam-v-home-office-6015293-slash-2024",
@@ -3232,9 +3286,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-n-aslam-v-home-office-6015293-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b3527cce3205dbf74fe2940/Mr_Naveed_Aslam_v_Home_Office_6015293.2024_Strike_Out_Judgment.pdf",
-   "pdf_label": "Mr N Aslam v Home Office: 6015293/2024 - Partial Strike Out (PDF)"
+   "pdf_label": "Mr N Aslam v Home Office: 6015293/2024 - Partial Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-n-gohel-v-advanced-plastic-technology-ltd-6013136-slash-2025",
@@ -3251,9 +3305,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-n-gohel-v-advanced-plastic-technology-ltd-6013136-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b352020e3205dbf74fe2930/Mr_N_Gohel_v_Advanced_Plastic_Technology_Limited_6013136-2025_Reserved_Judgment.pdf",
-   "pdf_label": "Mr N Gohel v Advanced Plastic Technology Ltd: 6013136/2025 - Reserved Judgment (PDF)"
+   "pdf_label": "Mr N Gohel v Advanced Plastic Technology Ltd: 6013136/2025 - Reserved Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/g-leonard-v-mws-solids-ltd-dissolved-6000717-slash-2025",
@@ -3270,9 +3324,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/g-leonard-v-mws-solids-ltd-dissolved-6000717-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b351c2c783c967acaf70fe4/Graham_Leonard_v_MWS_Solids_Limited__dissolved__6000717.2026_Strike_out_Judgment__.pdf",
-   "pdf_label": "G Leonard v MWS Solids Ltd (dissolved): 6000717/2025 - Strike Out (PDF)"
+   "pdf_label": "G Leonard v MWS Solids Ltd (dissolved): 6000717/2025 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-j-j-barba-medina-and-ms-s-quist-v-camden-community-football-and-sports-association-3300691-slash-2023-and-3300692-slash-2023",
@@ -3289,10 +3343,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-j-j-barba-medina-and-ms-s-quist-v-camden-community-football-and-sports-association-3300691-slash-2023-and-3300692-slash-2023",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/647f1cf95f7bb7000c7fa58e/Mr_J_J_Barba_Medina___Ms_S_Quist_-v-_Camden_Community_Football_And_Sports_Association_-_3300691-2023___3300692-2023_-_Rule_21_Judgment.pdf",
    "pdf_label": "Mr J J Barba Medina and Ms S Quist v Camden Community Football and Sports Association: 3300691/2023 and 3300692/2023 - Rule 21 (PDF)",
-   "pdf_more": 3
+   "pdf_more": 3,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/news/marine-management-organisation-chief-executive-awarded-mbe-in-kings-new-year-honours",
@@ -3326,9 +3380,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/l-laban-v-n-j-barber-ltd-t-slash-a-minster-cleaning-services-northants-3308694-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b35197abacb43d6dfd3dce6/Lucian_Laban_v_N_J_Barber_Ltd_-_Trading_as_Minster_Cleaning_Services_Northants_3308694.2024_Strike_Out_Judgment.pdf",
-   "pdf_label": "L Laban v N J Barber Ltd T/a Minster Cleaning Services (Northants): 3308694/2024 - Strike Out (PDF)"
+   "pdf_label": "L Laban v N J Barber Ltd T/a Minster Cleaning Services (Northants): 3308694/2024 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-n-norcross-v-dfa-construction-group-ltd-and-mr-k-bashir-6006781-slash-2026",
@@ -3345,9 +3399,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-n-norcross-v-dfa-construction-group-ltd-and-mr-k-bashir-6006781-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34dbebea891d5e9ffe28f7/Mr_N_Norcross_v_DFA_Construction_Group_Limited___Mr_Kwawer_Bashir_-_6006781_2026_-_Judgment.pdf",
-   "pdf_label": "Mr N Norcross v DFA Construction Group Ltd and Mr K Bashir: 6006781/2026 - Judgment with Reasons (PDF)"
+   "pdf_label": "Mr N Norcross v DFA Construction Group Ltd and Mr K Bashir: 6006781/2026 - Judgment with Reasons (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-j-jackson-v-securitas-security-services-uk-ltd-6025747-slash-2025",
@@ -3364,9 +3418,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-j-jackson-v-securitas-security-services-uk-ltd-6025747-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34dac11825cd19aaf70fb9/Mr_J_Jackson_v_Securitas_Security_Services__UK__Ltd_-_6025747_2025_-_Judgment.pdf",
-   "pdf_label": "Mr J Jackson v Securitas Security Services (UK) Ltd: 6025747/2025 - Judgment (PDF)"
+   "pdf_label": "Mr J Jackson v Securitas Security Services (UK) Ltd: 6025747/2025 - Judgment (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/w-moulton-v-r-wall-t-slash-a-banana-bunch-6005917-slash-2026",
@@ -3383,9 +3437,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/w-moulton-v-r-wall-t-slash-a-banana-bunch-6005917-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34da06a446f42aadd3dcdb/Wendy_Moulton_v_Robert_Wall_t.a_Banana_Bunch_-_6005917_2026_-_Judgment.pdf",
-   "pdf_label": "W Moulton v R Wall T/a Banana Bunch: 6005917/2026 - Rule 22 (PDF)"
+   "pdf_label": "W Moulton v R Wall T/a Banana Bunch: 6005917/2026 - Rule 22 (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/c-rose-price-v-n-hadgraft-6025698-slash-2025",
@@ -3402,9 +3456,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/c-rose-price-v-n-hadgraft-6025698-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34d947bacb43d6dfd3dcc7/Casey_Rose-Price_v_Nicola_Hadgraft_-_6025698_2025_-_Judgment.pdf",
-   "pdf_label": "C Rose-Price v N Hadgraft: 6025698/2025 - Strike Out (PDF)"
+   "pdf_label": "C Rose-Price v N Hadgraft: 6025698/2025 - Strike Out (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/f-pysmennyi-v-acclaimed-cleaning-ltd-2402713-slash-2026",
@@ -3421,9 +3475,9 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/f-pysmennyi-v-acclaimed-cleaning-ltd-2402713-slash-2026",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34d865a446f42aadd3dcd9/F_Pysmennyi_v_Acclaimed_Cleaning_Ltd_-_2402713_2026_-_Judgment.pdf",
-   "pdf_label": "F Pysmennyi v Acclaimed Cleaning Ltd: 2402713/2026 - Rule 22 (PDF)"
+   "pdf_label": "F Pysmennyi v Acclaimed Cleaning Ltd: 2402713/2026 - Rule 22 (PDF)",
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mr-h-jones-v-andros-uk-ltd-6002021-slash-2024",
@@ -3440,10 +3494,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mr-h-jones-v-andros-uk-ltd-6002021-slash-2024",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6a733ad1201b38b4dc3c285b/Mr_H_Jones_-vs-_Andros_UK_Limited_-_6002021.2024_-_Judgment.pdf",
    "pdf_label": "Mr H Jones v Andros UK Ltd: 6002021/2024 - Reserved Judgment (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/employment-tribunal-decisions/mrs-j-palin-v-joedan-manufacturing-uk-ltd-6029664-slash-2025",
@@ -3460,10 +3514,10 @@
    "src": "GOV.UK · HM Courts & Tribunals Service, Employment Tribunal",
    "link": "https://www.gov.uk/employment-tribunal-decisions/mrs-j-palin-v-joedan-manufacturing-uk-ltd-6029664-slash-2025",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34f351e3205dbf74fe2902/Mrs_Joanne_Palin_-vs-_Joedan_Manufacturing_UK_LTD_-_6029664.2025_-_Judgment.pdf",
    "pdf_label": "Mrs J Palin v Joedan Manufacturing UK Ltd: 6029664/2025 - Judgment and Remedy (PDF)",
-   "pdf_more": 1
+   "pdf_more": 1,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/cac-outcome-unison-hoyland-hall-ltd",
@@ -3514,6 +3568,23 @@
    "src": "GOV.UK · Cyber & Specialist Operations Command",
    "link": "https://www.gov.uk/government/news/csoc-personnel-recognised-in-new-year-honours-list-2027",
    "first_seen": "2026-12-31",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/israel",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-31",
+   "extent": "UK",
+   "title": "Israel travel advice",
+   "sum": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance). ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/israel",
+   "first_seen": "2026-10-27",
    "pdf_checked": true
   },
   {
@@ -4050,11 +4121,11 @@
    "src": "GOV.UK · Traffic Commissioners for Great Britain",
    "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-east-of-england",
    "first_seen": "2026-12-31",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/695e20f2bd1c076f787e739e/ad_5569_07_January_2026.pdf",
    "pdf_label": "AD - 5569 07 January 2026 (objection deadline 28 January 2026) (PDF)",
    "pdf_size": 325740,
    "pdf_more": 51,
+   "pdf_checked": true,
    "also": [
     {
      "id": "govuk:/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
@@ -5565,6 +5636,14 @@
      "src": "GOV.UK · HM Prison and Probation Service",
      "link": "https://www.gov.uk/guidance/norwich-prison-families-and-significant-others-strategy",
      "date": "2026-12-31"
+    },
+    {
+     "id": "govuk:/guidance/norwich-prison-families-and-significant-others-strategy",
+     "kind": "guidance",
+     "title": "Norwich Prison: Families and significant others strategy",
+     "src": "GOV.UK · HM Prison and Probation Service",
+     "link": "https://www.gov.uk/guidance/norwich-prison-families-and-significant-others-strategy",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -5623,6 +5702,14 @@
    "pdf_more": 51,
    "pdf_checked": true,
    "also": [
+    {
+     "id": "govuk:/guidance/notices-and-proceedings-for-the-east-of-england",
+     "kind": "guidance",
+     "title": "PSV notices and proceedings for the east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/notices-and-proceedings-for-the-east-of-england",
+     "date": "2026-12-30"
+    },
     {
      "id": "govuk:/guidance/notices-and-proceedings-for-the-east-of-england",
      "kind": "guidance",
@@ -5719,6 +5806,14 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-west-of-england",
      "date": "2026-12-31"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-west-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the west of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-west-of-england",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -5779,6 +5874,14 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-north-east-of-england",
      "date": "2026-12-30"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-north-east-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the north east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-north-east-of-england",
+     "date": "2026-12-30"
     }
    ]
   },
@@ -5803,6 +5906,14 @@
    "pdf_more": 51,
    "pdf_checked": true,
    "also": [
+    {
+     "id": "govuk:/guidance/notices-and-proceedings-for-the-north-west-of-england",
+     "kind": "guidance",
+     "title": "PSV notices and proceedings for the north west of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/notices-and-proceedings-for-the-north-west-of-england",
+     "date": "2026-12-30"
+    },
     {
      "id": "govuk:/guidance/notices-and-proceedings-for-the-north-west-of-england",
      "kind": "guidance",
@@ -7508,42 +7619,6 @@
    "pdf_checked": true
   },
   {
-   "id": "leg:uksi/2026/1378/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-24",
-   "extent": "UK",
-   "title": "The Dogger Bank South East and West Offshore Wind Farms (Correction) Order 2026",
-   "sum": "This Order corrects errors in the Dogger Bank South East and West Offshore Wind Farms 2026 (S.I. 2026/577), a development consent order made under the Planning Act 2008, following a request made under paragraph 1(5)(a) of Schedule 4 to that",
-   "tags": [
-    "43.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1378/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1378/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-24"
-  },
-  {
-   "id": "leg:uksi/2026/1380/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-24",
-   "extent": "UK",
-   "title": "The Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution) (Amendment) Order 2026",
-   "sum": "This Order amends the Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution)",
-   "tags": [
-    "32.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1380/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1380/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-23"
-  },
-  {
    "id": "bill:4124",
    "kind": "law",
    "level": "uk",
@@ -7590,6 +7665,42 @@
    "src": "bills.parliament.uk",
    "link": "https://bills.parliament.uk/bills/4129",
    "first_seen": "2026-10-03"
+  },
+  {
+   "id": "leg:uksi/2026/1378/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "The Dogger Bank South East and West Offshore Wind Farms (Correction) Order 2026",
+   "sum": "This Order corrects errors in the Dogger Bank South East and West Offshore Wind Farms 2026 (S.I. 2026/577), a development consent order made under the Planning Act 2008, following a request made under paragraph 1(5)(a) of Schedule 4 to that",
+   "tags": [
+    "43.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1378/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1378/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-24"
+  },
+  {
+   "id": "leg:uksi/2026/1380/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-24",
+   "extent": "UK",
+   "title": "The Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution) (Amendment) Order 2026",
+   "sum": "This Order amends the Mid Yorkshire Hospitals National Health Service Trust (Establishment) and the Pinderfields and Pontefract Hospitals National Health Service Trust and the Dewsbury Health Care National Health Service Trust (Dissolution)",
+   "tags": [
+    "32.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1380/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1380/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-23"
   },
   {
    "id": "leg:uksi/2026/1362/made",
@@ -12304,6 +12415,54 @@
    "pdf_checked": true
   },
   {
+   "id": "bill:4147",
+   "kind": "law",
+   "level": "uk",
+   "status": "proposed",
+   "date": "2026-12-22",
+   "extent": "UK",
+   "title": "Infant (Born Alive) Protection Bill [HL]",
+   "sum": "2nd reading · Lords. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "bills.parliament.uk",
+   "link": "https://bills.parliament.uk/bills/4147",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "bill:4153",
+   "kind": "law",
+   "level": "uk",
+   "status": "proposed",
+   "date": "2026-12-22",
+   "extent": "UK",
+   "title": "Local Elections (Proportional Representation) Bill [HL]",
+   "sum": "2nd reading · Lords. ",
+   "tags": [
+    "2.2"
+   ],
+   "src": "bills.parliament.uk",
+   "link": "https://bills.parliament.uk/bills/4153",
+   "first_seen": "2026-12-10"
+  },
+  {
+   "id": "bill:4158",
+   "kind": "law",
+   "level": "uk",
+   "status": "proposed",
+   "date": "2026-12-22",
+   "extent": "UK",
+   "title": "Citizenship Education Bill [HL]",
+   "sum": "2nd reading · Lords. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "bills.parliament.uk",
+   "link": "https://bills.parliament.uk/bills/4158",
+   "first_seen": "2026-12-10"
+  },
+  {
    "id": "leg:uksi/2026/1374/made",
    "kind": "law",
    "level": "uk",
@@ -12378,54 +12537,6 @@
    "pdf": "https://www.legislation.gov.uk/uksi/2026/1376/made/data.pdf",
    "pdf_label": "the instrument as made (PDF)",
    "first_seen": "2026-12-21"
-  },
-  {
-   "id": "bill:4147",
-   "kind": "law",
-   "level": "uk",
-   "status": "proposed",
-   "date": "2026-12-22",
-   "extent": "UK",
-   "title": "Infant (Born Alive) Protection Bill [HL]",
-   "sum": "2nd reading · Lords. ",
-   "tags": [
-    "55.1"
-   ],
-   "src": "bills.parliament.uk",
-   "link": "https://bills.parliament.uk/bills/4147",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "bill:4153",
-   "kind": "law",
-   "level": "uk",
-   "status": "proposed",
-   "date": "2026-12-22",
-   "extent": "UK",
-   "title": "Local Elections (Proportional Representation) Bill [HL]",
-   "sum": "2nd reading · Lords. ",
-   "tags": [
-    "2.2"
-   ],
-   "src": "bills.parliament.uk",
-   "link": "https://bills.parliament.uk/bills/4153",
-   "first_seen": "2026-12-10"
-  },
-  {
-   "id": "bill:4158",
-   "kind": "law",
-   "level": "uk",
-   "status": "proposed",
-   "date": "2026-12-22",
-   "extent": "UK",
-   "title": "Citizenship Education Bill [HL]",
-   "sum": "2nd reading · Lords. ",
-   "tags": [
-    "55.1"
-   ],
-   "src": "bills.parliament.uk",
-   "link": "https://bills.parliament.uk/bills/4158",
-   "first_seen": "2026-12-10"
   },
   {
    "id": "fsaalert:FSA-FAFA-04-2026",
@@ -16541,24 +16652,6 @@
    "pdf_checked": true
   },
   {
-   "id": "leg:uksi/2026/1377/made",
-   "kind": "law",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-21",
-   "extent": "UK",
-   "title": "The Social Security (Contributions) (Isle of Man) (Amendment) Order 2026",
-   "sum": "This Order amends the Agreement set out in the Schedule to the Social Security (Contributions) (Isle of Man) Order 2026 to give effect to the Exchange of Letters between the Government of the United Kingdom of Great Britain and Northern Ire",
-   "tags": [
-    "55.1"
-   ],
-   "src": "legislation.gov.uk",
-   "link": "https://www.legislation.gov.uk/uksi/2026/1377/made",
-   "pdf": "https://www.legislation.gov.uk/uksi/2026/1377/made/data.pdf",
-   "pdf_label": "the instrument as made (PDF)",
-   "first_seen": "2026-12-21"
-  },
-  {
    "id": "bill:4346",
    "kind": "law",
    "level": "uk",
@@ -16607,6 +16700,24 @@
    "src": "bills.parliament.uk",
    "link": "https://bills.parliament.uk/bills/4080",
    "first_seen": "2026-10-03"
+  },
+  {
+   "id": "leg:uksi/2026/1377/made",
+   "kind": "law",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-21",
+   "extent": "UK",
+   "title": "The Social Security (Contributions) (Isle of Man) (Amendment) Order 2026",
+   "sum": "This Order amends the Agreement set out in the Schedule to the Social Security (Contributions) (Isle of Man) Order 2026 to give effect to the Exchange of Letters between the Government of the United Kingdom of Great Britain and Northern Ire",
+   "tags": [
+    "55.1"
+   ],
+   "src": "legislation.gov.uk",
+   "link": "https://www.legislation.gov.uk/uksi/2026/1377/made",
+   "pdf": "https://www.legislation.gov.uk/uksi/2026/1377/made/data.pdf",
+   "pdf_label": "the instrument as made (PDF)",
+   "first_seen": "2026-12-21"
   },
   {
    "id": "govuk:/guidance/hmpps-public-protection-casework-section-contact-list",
@@ -75606,23 +75717,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/foreign-travel-advice/palestine",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-01",
-   "extent": "UK",
-   "title": "Palestine travel advice",
-   "sum": "",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/foreign-travel-advice/palestine",
-   "first_seen": "2026-10-27",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/notice-ipt-1-insurance-premium-tax",
    "kind": "update",
    "level": "uk",
@@ -76825,23 +76919,6 @@
    "first_seen": "2026-12-01",
    "pdf": "https://assets.publishing.service.gov.uk/media/6b0d9d6f091d49d03c56c294/The_Leatherbarrow_Corporation_Ltd_v_Mrs_L_MacLennan_-_8001609.2025_-_Judgment.pdf",
    "pdf_label": "The Leatherbarrow Corporation Ltd v Mrs L MacLennan: 8001609/2025 - Judgment with Reasons (PDF)",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/foreign-travel-advice/israel",
-   "kind": "record",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-01",
-   "extent": "UK",
-   "title": "Israel travel advice",
-   "sum": "FCDO travel advice for Israel and Palestine. Includes safety and security, insurance, entry requirements and legal differences (Warnings and Insurance). ",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/foreign-travel-advice/israel",
-   "first_seen": "2026-10-27",
    "pdf_checked": true
   },
   {
