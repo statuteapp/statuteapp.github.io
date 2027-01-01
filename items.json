@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T03:42:55.230590+00:00",
+ "generated_at": "2027-01-01T12:32:49.548859+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
@@ -16,97 +16,97 @@
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 284,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 52,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 10,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2027-01-01T03:42:55.230590+00:00",
+   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
    "ok": true,
    "count": 77,
    "error": null,
-   "last_ok": "2027-01-01T03:42:55.230590+00:00"
+   "last_ok": "2027-01-01T12:32:49.548859+00:00"
   }
  ],
  "items": [
@@ -2726,6 +2726,77 @@
    "first_seen": "2026-12-15"
   },
   {
+   "id": "govuk:/guidance/river-thames-current-river-conditions",
+   "kind": "alert",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "River Thames: current river conditions",
+   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Environment Agency",
+   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
+   "first_seen": "2026-10-03",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/guidance/understanding-acs-assessments",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "Understanding ACS assessments",
+   "sum": "When taking the SIA's standard route to ACS approval, you must pass an assessment. This guidance explains the assessment to help you prepare.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Security Industry Authority",
+   "link": "https://www.gov.uk/guidance/understanding-acs-assessments",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/fco-consular-services-abroad-exchange-rates",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "FCDO consular services abroad: exchange rates",
+   "sum": "Rates of exchange issued by the Foreign, Commonwealth & Development Office (FCDO) for consular services provided at British embassies, high commissions and consulates abroad.",
+   "tags": [
+    "43.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/government/publications/fco-consular-services-abroad-exchange-rates",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/a-visual-guide-to-vaccines",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "A visual guide to vaccines",
+   "sum": "These documents show the vaccines, product names and packaging to complement the routine immunisation schedule.",
+   "tags": [
+    "45.2"
+   ],
+   "src": "GOV.UK · UK Health Security Agency",
+   "link": "https://www.gov.uk/government/publications/a-visual-guide-to-vaccines",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true,
+   "pdf": "https://assets.publishing.service.gov.uk/media/6b2925f3e5a4867a05ed2a07/UKHSA_13862_Visual_guide_to_vaccines_poster_update_Jan_27_02_WEB.pdf",
+   "pdf_label": "A visual guide to vaccines for the routine vaccination programme poster (PDF)",
+   "pdf_size": 682917
+  },
+  {
    "id": "govuk:/government/publications/wild-birds-licence-to-kill-or-take-to-prevent-serious-damage-gl42",
    "kind": "guidance",
    "level": "uk",
@@ -2846,10 +2917,10 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/skilled-worker-visa-caseworker-guidance",
    "first_seen": "2027-01-01",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2b9a9a337626e2f3df8d4a/Skilled_worker.pdf",
    "pdf_label": "Skilled Worker caseworker guidance (PDF)",
-   "pdf_size": 541387
+   "pdf_size": 541387,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/uk-emissions-trading-scheme-for-maritime-how-to-comply",
@@ -2883,10 +2954,10 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/workers-and-temporary-workers-guidance-for-sponsors-part-2-sponsor-a-worker",
    "first_seen": "2027-01-01",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2b9d19cca583e1904cd3c9/Sponsor_guidance-part-2-sponsor-a-worker-01-27-v1.0.pdf",
    "pdf_label": "Workers and Temporary Workers: guidance for sponsors part 2: sponsor a worker (PDF)",
-   "pdf_size": 949112
+   "pdf_size": 949112,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/skilled-worker-visa-temporary-shortage-list",
@@ -2922,10 +2993,10 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/dependent-family-members-in-work-routes-immigration-staff-guidance",
    "first_seen": "2027-01-01",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2aa0db934ae15314df8d25/Dependent_family_members_in_work_routes.pdf",
    "pdf_label": "Dependent family members in work routes (PDF)",
-   "pdf_size": 479277
+   "pdf_size": 479277,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/sponsor-a-skilled-worker",
@@ -2942,10 +3013,10 @@
    "src": "GOV.UK · UK Visas and Immigration",
    "link": "https://www.gov.uk/government/publications/sponsor-a-skilled-worker",
    "first_seen": "2027-01-01",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2bdcd5934ae15314df8d9f/Sponsor-a-Skilled-Worker-01-27-v1.0.pdf",
    "pdf_label": "Workers and Temporary Workers: sponsor a skilled worker (PDF)",
-   "pdf_size": 884452
+   "pdf_size": 884452,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/guidance/solicitors-guideline-hourly-rates",
@@ -3081,10 +3152,10 @@
    "src": "GOV.UK · Natural England",
    "link": "https://www.gov.uk/government/publications/birds-licence-to-kill-or-take-them-for-air-safety-purposes",
    "first_seen": "2027-01-01",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/639ae7b0e90e07217ffed2ff/Bird_air_safety_form_CL12.pdf",
    "pdf_label": "Report action taken under this licence (PDF)",
-   "pdf_size": 215693
+   "pdf_size": 215693,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/badgers-licence-to-interfere-with-setts-for-forestry-purposes",
@@ -3173,6 +3244,42 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "A very hopeful day- a smoke-free generation",
+   "sum": "Professor Chris Whitty writes for The Times on the landmark legislation meaning anyone born on or after 1 January 2009 can never legally be sold tobacco",
+   "tags": [
+    "33.4",
+    "21.2"
+   ],
+   "src": "GOV.UK · Department of Health and Social Care",
+   "link": "https://www.gov.uk/government/speeches/a-very-hopeful-day-a-smoke-free-generation",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/news/support-to-give-millions-breathing-space-comes-into-force",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "Support to give millions breathing space comes into force",
+   "sum": "MILLIONS of people will benefit from savings at the pumps, cheaper bus travel and help with rising energy costs as measures to help families come into effect.",
+   "tags": [
+    "30.1",
+    "48.6"
+   ],
+   "src": "GOV.UK · HM Treasury, Prime Minister's Office, No 10",
+   "link": "https://www.gov.uk/government/news/support-to-give-millions-breathing-space-comes-into-force",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/government/news/historic-day-in-fight-against-harms-of-smoking",
    "kind": "update",
    "level": "uk",
@@ -3204,6 +3311,23 @@
    ],
    "src": "GOV.UK · Department for Transport",
    "link": "https://www.gov.uk/government/news/biggest-great-british-rail-sale-yet-4-million-half-price-tickets-on-offer",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/government/publications/employment-rights-bill-factsheets",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "Employment Rights Act 2025: factsheets",
+   "sum": "Further details on the measures included within the Employment Rights Act 2025.",
+   "tags": [
+    "28.1"
+   ],
+   "src": "GOV.UK · Department for Business and Trade, Department for Business, Innovation, Science and Trade",
+   "link": "https://www.gov.uk/government/publications/employment-rights-bill-factsheets",
    "first_seen": "2027-01-01",
    "pdf_checked": true
   },
@@ -3258,23 +3382,6 @@
    "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
    "link": "https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
    "first_seen": "2027-01-01",
-   "pdf_checked": true
-  },
-  {
-   "id": "govuk:/guidance/river-thames-current-river-conditions",
-   "kind": "alert",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-31",
-   "extent": "UK",
-   "title": "River Thames: current river conditions",
-   "sum": "The current conditions affecting boaters on the River Thames and what the warnings mean.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Environment Agency",
-   "link": "https://www.gov.uk/guidance/river-thames-current-river-conditions",
-   "first_seen": "2026-10-03",
    "pdf_checked": true
   },
   {
@@ -6227,6 +6334,14 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
      "date": "2026-12-31"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for London and the south east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -6714,23 +6829,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/foreign-travel-advice/bangladesh",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-30",
-   "extent": "UK",
-   "title": "Bangladesh travel advice",
-   "sum": "FCDO travel advice for Bangladesh. Includes safety and security, insurance, entry requirements and legal differences.",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/foreign-travel-advice/bangladesh",
-   "first_seen": "2026-12-14",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/private-rented-sector-database-data-protection-impact-assessment",
    "kind": "update",
    "level": "uk",
@@ -6768,6 +6866,23 @@
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34d940783c967acaf70fb2/ACMD_Code_of_Practice_February_2025__2026_Update_FINAL_.pdf",
    "pdf_label": "Code of practice for the Advisory Council on the Misuse of Drugs (ACMD) (PDF)",
    "pdf_size": 239134,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/bangladesh",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Bangladesh travel advice",
+   "sum": "FCDO travel advice for Bangladesh. Includes safety and security, insurance, entry requirements and legal differences.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/bangladesh",
+   "first_seen": "2026-12-14",
    "pdf_checked": true
   },
   {
@@ -7899,6 +8014,14 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-west-of-england",
      "date": "2026-12-29"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-the-west-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for the west of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-the-west-of-england",
+     "date": "2026-12-31"
     },
     {
      "id": "govuk:/guidance/applications-and-decisions-for-the-west-of-england",
