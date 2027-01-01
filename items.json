@@ -1,12 +1,12 @@
 {
- "generated_at": "2027-01-01T12:32:49.548859+00:00",
+ "generated_at": "2027-01-01T20:47:09.658584+00:00",
  "scope": "England",
  "sources": [
   {
    "name": "legislation.gov.uk",
    "url": "https://www.legislation.gov.uk/new/data.feed",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 503: Service Temporarily Unavailable",
@@ -16,97 +16,97 @@
    "name": "Bills API",
    "url": "https://bills-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 40,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "GOV.UK",
    "url": "https://www.gov.uk/api/search.json",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 284,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "Bank holidays",
    "url": "https://www.gov.uk/bank-holidays.json",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 26,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "Food Standards Agency",
    "url": "https://api.ratings.food.gov.uk",
    "licence": "OGL v3, attribution",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "police.uk",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 1,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "FSA food alerts",
    "url": "https://data.food.gov.uk/food-alerts",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 52,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "Environment Agency floods",
    "url": "https://environment.data.gov.uk/flood-monitoring",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
-   "ok": true,
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
+   "ok": false,
    "count": 0,
-   "error": null,
+   "error": "TimeoutError: The read operation timed out",
    "last_ok": "2027-01-01T12:32:49.548859+00:00"
   },
   {
    "name": "Police neighbourhood",
    "url": "https://data.police.uk",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 10,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "The Gazette",
    "url": "https://www.thegazette.co.uk",
    "licence": "OGL v3",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 0,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   },
   {
    "name": "Council meetings (Modern.Gov)",
    "url": "https://democracy.slough.gov.uk",
    "licence": "Council open data",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": false,
    "count": 0,
    "error": "HTTPError: HTTP Error 500: Internal Server Error",
@@ -116,11 +116,11 @@
    "name": "Parliament What's On",
    "url": "https://whatson-api.parliament.uk",
    "licence": "Open Parliament Licence",
-   "fetched_at": "2027-01-01T12:32:49.548859+00:00",
+   "fetched_at": "2027-01-01T20:47:09.658584+00:00",
    "ok": true,
    "count": 77,
    "error": null,
-   "last_ok": "2027-01-01T12:32:49.548859+00:00"
+   "last_ok": "2027-01-01T20:47:09.658584+00:00"
   }
  ],
  "items": [
@@ -2743,6 +2743,23 @@
    "pdf_checked": true
   },
   {
+   "id": "govuk:/government/publications/patents-manual-of-patent-practice",
+   "kind": "guidance",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "Patents: Manual of Patent Practice",
+   "sum": "The Manual of Patent Practice explains the Intellectual Property Office's practice under the Patents Act 1977.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Intellectual Property Office",
+   "link": "https://www.gov.uk/government/publications/patents-manual-of-patent-practice",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
    "id": "govuk:/guidance/understanding-acs-assessments",
    "kind": "guidance",
    "level": "uk",
@@ -2791,10 +2808,10 @@
    "src": "GOV.UK · UK Health Security Agency",
    "link": "https://www.gov.uk/government/publications/a-visual-guide-to-vaccines",
    "first_seen": "2027-01-01",
-   "pdf_checked": true,
    "pdf": "https://assets.publishing.service.gov.uk/media/6b2925f3e5a4867a05ed2a07/UKHSA_13862_Visual_guide_to_vaccines_poster_update_Jan_27_02_WEB.pdf",
    "pdf_label": "A visual guide to vaccines for the routine vaccination programme poster (PDF)",
-   "pdf_size": 682917
+   "pdf_size": 682917,
+   "pdf_checked": true
   },
   {
    "id": "govuk:/government/publications/wild-birds-licence-to-kill-or-take-to-prevent-serious-damage-gl42",
@@ -3381,6 +3398,23 @@
    ],
    "src": "GOV.UK · Department for Environment, Food & Rural Affairs",
    "link": "https://www.gov.uk/government/news/professor-madeleine-campbell-reappointed-as-chair-of-the-animal-welfare-committee-along-with-five-committee-members",
+   "first_seen": "2027-01-01",
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/iran",
+   "kind": "record",
+   "level": "uk",
+   "status": "now",
+   "date": "2027-01-01",
+   "extent": "UK",
+   "title": "Iran travel advice",
+   "sum": "FCDO travel advice for Iran. Includes safety and security, insurance, entry requirements and legal differences.",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/iran",
    "first_seen": "2027-01-01",
    "pdf_checked": true
   },
@@ -6342,6 +6376,14 @@
      "src": "GOV.UK · Traffic Commissioners for Great Britain",
      "link": "https://www.gov.uk/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
      "date": "2026-12-31"
+    },
+    {
+     "id": "govuk:/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
+     "kind": "guidance",
+     "title": "Goods vehicle applications and decisions for London and the south east of England",
+     "src": "GOV.UK · Traffic Commissioners for Great Britain",
+     "link": "https://www.gov.uk/guidance/applications-and-decisions-for-london-and-the-south-east-of-england",
+     "date": "2026-12-31"
     }
    ]
   },
@@ -6812,23 +6854,6 @@
    "pdf_checked": true
   },
   {
-   "id": "govuk:/foreign-travel-advice/cuba",
-   "kind": "update",
-   "level": "uk",
-   "status": "now",
-   "date": "2026-12-30",
-   "extent": "UK",
-   "title": "Cuba travel advice",
-   "sum": "FCDO travel advice for Cuba. Includes safety and security, insurance, entry requirements and legal differences. ",
-   "tags": [
-    "55.1"
-   ],
-   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
-   "link": "https://www.gov.uk/foreign-travel-advice/cuba",
-   "first_seen": "2026-12-28",
-   "pdf_checked": true
-  },
-  {
    "id": "govuk:/government/publications/private-rented-sector-database-data-protection-impact-assessment",
    "kind": "update",
    "level": "uk",
@@ -6866,6 +6891,23 @@
    "pdf": "https://assets.publishing.service.gov.uk/media/6b34d940783c967acaf70fb2/ACMD_Code_of_Practice_February_2025__2026_Update_FINAL_.pdf",
    "pdf_label": "Code of practice for the Advisory Council on the Misuse of Drugs (ACMD) (PDF)",
    "pdf_size": 239134,
+   "pdf_checked": true
+  },
+  {
+   "id": "govuk:/foreign-travel-advice/cuba",
+   "kind": "update",
+   "level": "uk",
+   "status": "now",
+   "date": "2026-12-30",
+   "extent": "UK",
+   "title": "Cuba travel advice",
+   "sum": "FCDO travel advice for Cuba. Includes safety and security, insurance, entry requirements and legal differences. ",
+   "tags": [
+    "55.1"
+   ],
+   "src": "GOV.UK · Foreign, Commonwealth & Development Office",
+   "link": "https://www.gov.uk/foreign-travel-advice/cuba",
+   "first_seen": "2026-12-28",
    "pdf_checked": true
   },
   {
